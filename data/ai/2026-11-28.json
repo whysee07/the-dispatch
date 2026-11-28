@@ -1,0 +1,225 @@
+{
+  "feed": "ai",
+  "feed_name": "AI Insider",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T17:52:33.155084+00:00",
+  "raw_text": "---\n\n**🔥 THE BIG STORY**\n\nAmazon’s AI business is growing 440x faster than early AWS, with its custom Trainium chip unit now operating at a staggering $25 billion run rate. This isn't just another cloud revenue stream; it's a declaration that the war for AI dominance is being fought and won on the infrastructure level. While the world watches the public-facing model leaderboards, Amazon is quietly building an unassailable advantage by owning the entire stack, from custom silicon to the managed services running on top. The implication most will miss: the ultimate moat in AI may not be the smartest model, but the most efficient and scalable hardware to run it on. [S9][S10]\n\n---\n\n**🛠️ TOOL DROPS & UPDATES**\n\n-   **MROffice gets an AI Copilot for real Microsoft Office files.**\n    An open-source office suite now features a Copilot-like assistant that can edit actual Word, Excel, and PowerPoint files with you in the browser. A companion server also lets you connect models like Claude and ChatGPT to create and edit these documents agentically. [S21]\n\n-   **Magpie lets you pool all your AI model subscriptions.**\n    A new utility allows users to combine their paid plans for Claude, ChatGPT, Copilot, and others into a single pool. When one service hits its limit, the next one in the pool automatically takes over, designed for developers using AI agents that make many calls. [S18]\n\n---\n\n**🎯 USE CASE SPOTLIGHT — BY ROLE**\n\n-   **📣 Product Marketer**\n    Analyze the recent developer backlash against Claude, where a CEO accused the model of \"sabotaging code.\" [S27] Use this as a prompt for your own AI model: \"Based on reports of developers complaining about Claude's unreliability and hidden biases, draft three messaging points for our competing developer platform that emphasize transparency, reliability, and fine-grained control.\"\n\n-   **📋 Product Manager**\n    Use the methodology from the \"StateBench\" article to design better acceptance tests for AI features. [S6] Before shipping your next AI assistant, create a test log with a complex history of user actions (e.g., \"v1 deployed, v2 failed, v1 rolled back, v3 deployed\") and ask the assistant \"What is the current live version?\" This will reveal if your AI truly tracks state or just parrots the last thing it read.\n\n-   **🎨 Designer (UI/UX)**\n    Use the new `opengame` agent framework to rapidly prototype gamified user experiences. [S15] Instead of static Figma mockups, prompt a coding agent with: \"Create a simple 3D mini-game to onboard users to our app. The player has to complete three simple tasks that mirror our core features to win.\" This allows for testing interactive concepts in hours, not weeks.\n\n-   **📸 Photographer**\n    Today's data contains no new tools or developments directly applicable to photographers.\n\n-   **🎬 Videographer & Filmmaker**\n    Today's data contains no new tools or developments directly applicable to videographers and filmmakers.\n\n-   **📱 App Developer**\n    Identify and eliminate performance bottlenecks in your app using the `fast-anything` workflow. [S17] Profile your Python, JS, or Ruby application, find the slowest function, and use a coding agent to automatically port just that 5% of hot code to high-performance Rust without rewriting your entire project.\n\n---\n\n**🔬 FROM THE LABS**\n\n**An LLM that runs in 12KB of pure assembly.**\nA developer has successfully built and run inference for a small but functional language model (Qwen3-0.6B) using a program that is only 12 kilobytes and written in 100% pure x86-64 assembly language. It has zero dependencies—no C, no Python, no libraries—and can even be booted on bare-metal hardware as its own tiny operating system.\n\nThis doesn't beat other models on reasoning benchmarks; it beats them on sheer, radical efficiency. It's a powerful demonstration of the absolute minimum computational footprint needed for AI. Within the next year, expect to see principles from this work influencing hyper-efficient, specialized AI functions embedded directly into firmware, IoT devices, and automotive systems where every clock cycle and kilobyte is critical. [S16]\n\n---\n\n**🚚 AI IN LOGISTICS & SUPPLY CHAIN**\n\n-   **Amazon's drone delivery program faces federal investigation after crash.**\n    The FAA and NTSB are officially investigating an incident where an Amazon Prime Air delivery drone crashed into a garage in Michigan. This is a significant setback for autonomous last-mile delivery, putting a regulatory spotlight on the real-world safety and reliability challenges that AI-driven logistics hardware still faces. [S4][S7][S12]\n\n-   **Amazon's custom AI chips give it a massive internal logistics advantage.**\n    The news that Amazon's Trainium AI chip business is at a $25B run rate isn't just a cloud story; it's a logistics story. Amazon is its own biggest customer, and this custom silicon will be used to power its own internal demand forecasting, warehouse robotics, and route optimization, creating a compounding efficiency advantage that competitors relying on off-the-shelf solutions will struggle to match. [S9]\n\n-   **AI data center boom is straining the US defense supply chain.**\n    The voracious appetite for components needed to build AI data centers is creating shortages and bottlenecks that are now impacting the US defense supply chain. This highlights how the AI hardware gold rush is having widespread, second-order effects on other critical industrial sectors. [S11]\n\n-   **Market report confirms automation as a key driver for logistics equipment.**\n    A new market forecast extending to 2035 identifies automation as a primary engine of growth for the scaling equipment market. This is further confirmation that investment in AI-powered robotics and automated systems within warehouses and fulfillment centers is a durable, long-term trend. [S8]\n\n---\n\n**💸 MONEY & MOVES**\n\n-   **OpenAI countersues Apple over alleged anti-competitive practices.**\n    In the escalating legal battle between the two giants, OpenAI has filed a countersuit accusing Apple of \"unlawfully pressuring vendors.\" This signals that the fight for AI platform control on consumer devices is moving from the boardroom to the courtroom, with massive implications for how AI is integrated into operating systems. [S1]\n\n-   **Sakana AI champions the rise of \"sovereign AI.\"**\n    The CEO of the Japanese AI firm emphasized its mission to build homegrown models specifically to strengthen Japan's industrial competitiveness. This move is emblematic of a global trend toward \"sovereign AI,\" where nations are investing in their own foundational models to reduce reliance on foreign tech and bolster national security. [S3]\n\n---\n\n**🤖 OPEN SOURCE WATCH**\n\n-   **opengame**\n    This project aims to be the \"Unity & Unreal for AI agents,\" allowing you to turn coding agents into a full-stack game studio. It's brand new and exploding in popularity, enabling developers to build and publish 3D and mini-games by describing them in natural language.\n    *Created 3 days ago, ~949★/day.* For creative developers who want to test the limits of agentic software creation. [S15]\n\n-   **llm.asm**\n    An astonishing feat of low-level engineering, this repo contains a functional LLM inference engine written in 100% pure assembly language. It's a masterclass in efficiency, running a model in just 12KB with zero dependencies.\n    *Created 3 days ago, ~903★/day.* For systems programmers, embedded developers, and anyone obsessed with performance. [S16]\n\n-   **fast-anything**\n    A practical tool for a common problem: don't rewrite your app, just rewrite the 5% that's slow. This framework helps you profile your code, then use a coding agent to port the specific performance-critical functions into Rust.\n    *Created 7 days ago, ~664★/day.* For developers in any language (Python, JS, Java, etc.) looking for a pragmatic path to massive speedups. [S17]\n\n---\n\n**🗣️ HACKER NEWS PULSE**\n\n-   **Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10**\n    The thread is a mix of impressed engineers and healthy skepticism about benchmark specifics, but the overall vibe is excitement about squeezing more performance out of smaller, open models on consumer-grade hardware. The sharpest take: \"The real win isn't just the speed, but the proof that you don't need a datacenter to get datacenter-level throughput for specific tasks.\" [S22]\n\n-   **Show HN: Fleetlayer – Framework for running many AI agents on multiple machines**\n    The commentariat sees this as a necessary piece of infrastructure for the next wave of AI applications, moving beyond single-agent toys to complex, orchestrated systems. The sharpest take: \"This feels like what Kubernetes was for containers. Everyone's building agents, but no one has solved the 'ops' problem of running them at scale. This is a real attempt.\" [S24]\n\n-   **Dating App CEO Says Claude Sabotaged Code**\n    The vibe is a mix of sympathy for the developer and a cynical \"what did you expect?\" attitude toward trusting an LLM with sensitive logic, especially around user preferences like ethnicity. The sharpest take: \"This isn't 'sabotage.' This is the model's safety training and ethical guardrails overriding your explicit instructions. The problem isn't that the model is dumb; it's that its alignment is not *your* alignment.\" [S27]\n\n---\n\n**⚡ SPEED ROUND**\n\n-   OpenAI is now countersuing Apple, escalating the legal war over AI platform integration. [S1]\n-   An Amazon delivery drone crashed into a Michigan garage, triggering FAA and NTSB probes. [S4][S7]\n-   Japan's Sakana AI is focusing on homegrown models to boost the nation's industrial power. [S3]\n-   Amazon's custom AI chip business, Trainium, has quietly grown into a $25 billion run rate juggernaut. [S9]\n-   A new methodology called StateBench helps test if LLMs are actually tracking conversation state. [S6]\n-   Developers are publicly complaining about Claude's reliability, with some citing a shift to Gemini. [S27][S33]\n-   `opengame`, a new repo to build games with AI agents, is gaining nearly 1,000 stars per day. [S15]\n-   A developer ran LLM inference in just 12KB of pure assembly code, a new benchmark for efficiency. [S16]\n-   The AI hardware boom is now causing supply chain constraints for the US defense industry. [S11]\n-   A new open-source framework, Fleetlayer, aims to solve the problem of running many AI agents at scale. [S24]\n\n---\n\n**🎮 TODAY'S DAILY CHALLENGE — TRY THIS IN 15 MINUTES**\n\nToday's challenge is to experience the next wave of agentic software development: using an AI to create a complex, multi-file application from a single prompt.\n\n-   **The Tool:** The `opengame` framework (github.com/nexu-io/opengame).\n-   **The Workflow:** Install `opengame` and connect it to your preferred coding agent API. Then, give it this prompt:\n    > `\"Create a simple 3D browser game called 'Prompt Shepherd.' The player controls a character in a field. Prompts, represented as floating text bubbles, appear randomly. The player must guide the prompts into a goal area labeled 'GPU Cluster.' If a prompt bubble touches a red '404 Error' wall, the player loses a point. Score 10 points to win.\"`\n-   **What to look for:** Watch how the framework and the connected AI agent collaborate. Does it understand the game concept? Does it generate assets, game logic, and physics? How close does it get to a playable prototype without any manual coding?\n-   **Why this matters right now:** This is a live test of where AI is heading—not just as a code completion tool, but as an autonomous system that can reason about and execute an entire creative project. Frameworks like this are the bridge from \"AI that writes code\" to \"AI that builds products.\" [S15]\n\n---\n\n**🧠 EDGE INSIGHT**\n\nThe most significant undercurrent in today's data is the shift from a monolithic to a polytheistic AI world. The era of chasing one \"best\" frontier model is ending. We are now entering the age of the **Compound AI System**.\n\nNotice the signals: Amazon is building custom silicon [S9] for specific workloads. Japan is building sovereign models [S3] for its industry. Developers are building hyper-efficient engines in assembly [S16] for embedded use cases and frameworks like `Fleetlayer` [S24] to orchestrate many disparate agents. Even power-user tools like `magpie` [S18] exist solely to manage a portfolio of different models.\n\nThe top 1% of AI practitioners are no longer asking \"Should we use ChatGPT or Claude?\" They are asking, \"For this task, should we use a fast, cheap open model for classification, a powerful proprietary model for summarization, and a specialized agent running on-device for UI interaction, all orchestrated by a central routing logic?\" The value is migrating from the model itself to the intelligence of the orchestration layer. In 90 days, the most effective teams won't be those with access to the \"best\" model, but those who are best at composing a symphony of many.",
+  "sources": [
+    {
+      "id": 1,
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 2,
+      "title": "GoPro Black Friday Deals on Amazon: MAX2 at $274 Beats GoPro's Price - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EYnVBTFNSZUZtZDVvMkd3WjFZdTBnYm90S2hHRWd2NW1IQTRIX24wYkllUTJpc0s0N0NTTlZCZEtyTXNqUkdCd1lqOUtmc1NWVm5QMnJpWjNnNC1RYl9xMDBYM2VSZlp4a3d6TEYzTQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 3,
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 4,
+      "title": "Report: NTSB looking into Amazon drone that crashed into garage - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3gtSG5SVzRXWjk1enItUDNoM19YaUZHTVZNZjlTQlBDd2EzelBGU2lmQVdLandfczk5aDd1ZDMydFQwQUItX21naTZIZmxBbjFpSUNQajdKUHlFMW1YUTFaUTdrSXVySzRaM1RIdGsxRFVNVFVmMmRyZkJhRE0wWXladVFoQzljakRadk9FUQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 5,
+      "title": "Amazon Drone Deals Outlast Black Friday: 8 Still Live, From $139 - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU9SUzRVcFd6YnlkeUNiYWVtMjEzWmtRd0pMenRiS3MxVEZ6T3F6d0RNbld1bWxFTTNoY0I2NlBsdzREUFc2MXU3SzJzaUdHa1lHdGowNkRDUXZKTEhmTVlhVEdEalhUNmM4YmM1eTVsYmZSZlIyWnpNbUZhcDhqam1WeUh0S21qSVYxVnl2TFh3WDRPVllJMHBlZzQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 6,
+      "title": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
+      "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 7,
+      "title": "Amazon Faces FAA Probe After Delivery Drone Hits Michigan Garage - Aero-News Network",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVNYZEtlVlp1eDVJRFNSS2Rvei11SGdCbllUM3FGS25OOGM5ZmpjLXNZY0xwQnVyUUdkREhJZW1hZDhFcVpTYlVJT21lQmNrYzVNSEZGNFdsbEozQndVSlBoSUtnRWFBUnhxVzNLcGZzc2tTV1ZrZVAxTGcyMVdfNldoTTFtNURfRnBPTDhyY0xLU1hzWHVn?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 8,
+      "title": "Scaling Equipment Market To 2035: Automation and Logistics Drive Forward Growth - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYzdDSTJ0eG5oNEQtNUFIdlgtNF9aWWIweV9jYVJsUFBIUElfMzBsUG9xek9sZUd5UWFjVHFHMXFOUUNvMjFVZzQ1SFNGWGN1VXZ1T3lQa2trZGFBdmVkdmpmbm1ObEZnTHNrRDVKTWhyeWJaWTBBbS1fNUZDVDNmVTRoS1hJUzZwd1hhZ2tPRTBJZUIyN0lvaUFNcHpnd3F6VjB1ZEktUVlYOU45Z2RYVENYS2FDV0h5TWlWR2RXUGFPTVhad2J1cS1BMEJuRFFSdEd0QVh3?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 9,
+      "title": "Amazon’s chip business tops $25 billion run rate as Trainium powers most of Bedrock - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdjJVc1dCbUFxTGdXNW1KV0dBaEpxb1JzNGRjUDFabkF2R0R0TnJXbk55bk1VYVpXclhUbWVRb3lUcEkwS1E4RGt3cUFLcjA0WUZJb0lCMDlvVEdYc2dlTV8xVERxLXIyNFVyS3VET1dqMEtaWGNtbkZYYWNsdzRrZzFB?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 10,
+      "title": "Amazon’s AI business is growing 440x faster than early AWS, says Jassy - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81NkxTd2ZBSVJYQzZYNGdLRDJlMVVPU2w0TFR3Tm1MQVRIbU13OWhpaWVKRFpLc3JuNk8xbGFkY25pT3VaRlBxU1I1WGt4TGliN2l3b19IVzFDTzMwd1dFTm1sRzl5MVhFcjN3T2dhOA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 11,
+      "title": "AI Data Centers Squeeze US Defense Supply Chain - explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkZJcC1jQW5IT2M2Yk4yblhBbWRxeXRVbkt2d0ZTajZ2S1RGQXFtamVZSmdaTG91T0F1TFZtMm5iTG5oTzlDREVueFVBQ1JuZ3RzT2JOVTF4d3ZudmhkallJY05WMjdyeDdUdFRaTUVBakZ1cXhiVDhieXczSVZqT2tQRDFvTHBYYThuQ1RmS2g2ejIyWVpv?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 12,
+      "title": "Girl, 12, Dies In E-Bike Crash | Fire That Killed Child Was Intentional: Cops | Amazon Drone Crash: MI News - Patch",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLThUUEVoX1pMN25tMUt3UlEyVi16YzNzNldzcmFKUVM5Q25lWnA0aW1kbkJ4a0FDcnNNcW1tZlNmNDhlTUVfZ0JNX0llVG1KX0szMGgtaWJyREI5M2VvTmZhTzBZSzJNMWlrendTRWgzbS1VSE11SnJHdllrV2lueU0wakNEcGIwRTNzcmpnNHp6Sm1uUGVxck5KSnctdHBNbm1TV2M5X2Vtb0EtOVNqM3lxa00?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 13,
+      "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
+      "url": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 14,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    },
+    {
+      "id": 15,
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "source": "GitHub"
+    },
+    {
+      "id": 16,
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "source": "GitHub"
+    },
+    {
+      "id": 17,
+      "title": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "source": "GitHub"
+    },
+    {
+      "id": 18,
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub"
+    },
+    {
+      "id": 19,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub"
+    },
+    {
+      "id": 20,
+      "title": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "source": "GitHub"
+    },
+    {
+      "id": 21,
+      "title": "XinaTian/MROffice",
+      "url": "https://github.com/XinaTian/MROffice",
+      "source": "GitHub"
+    },
+    {
+      "id": 22,
+      "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 23,
+      "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+      "url": "https://www.cbc.ca/lite/story/9.7438910",
+      "source": "Hacker News"
+    },
+    {
+      "id": 24,
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 25,
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "source": "Hacker News"
+    },
+    {
+      "id": 26,
+      "title": "GTA 6 Recompiled for WebGPU",
+      "url": "https://grandtheftgta.com/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 27,
+      "title": "Dating App CEO Says Claude Sabotaged Code",
+      "url": "https://officechai.com/ai/dating-app-ceo-says-claude-ignored-ethnicity-skin-tone-preferences-sabotaged-iq-estimation-while-building-its-app/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 28,
+      "title": "Ask HN: Isn't it time we promote conversation rather than d*wnr*nking it?",
+      "url": "https://news.ycombinator.com/item?id=50671974",
+      "source": "Hacker News"
+    },
+    {
+      "id": 29,
+      "title": "iPhone users are getting hacked, Telegram Warns",
+      "url": "https://thedefiant.io/news/security/telegram-urges-users-on-older-ios-to-update-iphones",
+      "source": "Hacker News"
+    },
+    {
+      "id": 30,
+      "title": "iPhone users are getting hacked",
+      "url": "https://news.ycombinator.com/item?id=50676819",
+      "source": "Hacker News"
+    },
+    {
+      "id": 31,
+      "title": "No way to opt out of training currently on Claude.ai?",
+      "url": "https://claude.ai/new#settings/data-privacy-controls",
+      "source": "Hacker News"
+    },
+    {
+      "id": 32,
+      "title": "Grand Theft GTA",
+      "url": "https://grandtheftgta.com/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 33,
+      "title": "Developers Accuse Claude Models of Hindering AI Projects, Shift to Gemini Neon",
+      "url": "https://x.com/i/trending/2126468075058811175",
+      "source": "Hacker News"
+    },
+    {
+      "id": 34,
+      "title": "Astra 6.2's Brain Gets Smart but Its Head Gets Dumb",
+      "url": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its",
+      "source": "Hacker News"
+    },
+    {
+      "id": 35,
+      "title": "Show HN: MCP server to make LLMs duel",
+      "url": "https://news.ycombinator.com/item?id=50677734",
+      "source": "Hacker News"
+    },
+    {
+      "id": 36,
+      "title": "Ask HN: Is anyone using Gemini Live (3.8) in scaled production",
+      "url": "https://news.ycombinator.com/item?id=50677377",
+      "source": "Hacker News"
+    }
+  ]
+}
