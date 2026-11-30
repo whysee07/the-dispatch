@@ -1,0 +1,567 @@
+{
+  "feed": "brief",
+  "feed_name": "Daily Brief",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T23:26:52.852589+00:00",
+  "raw_text": "Alright, settle in. Grab a coffee, or something stronger. It's Monday, November 30, 2026, and the world's still spinning, mostly off its axis. Here’s the rundown from your favorite news junkie.\n\n***\n\n**Money Talk**\n\n- **Nvidia CEO gets grilled as China AI fears mount.**\n  Jensen Huang is in the hot seat this week, facing House panels over concerns his company’s AI chips are making their way to China. The U.S. government is screaming \"heightened risks\" to businesses operating there, while Beijing's pushing for AI self-sufficiency. This isn't just a chip spat; it's a proxy war for who owns the future. [S2][S3][S12][S19]\n\n- **Anthropic's stock rockets after CEO calls for AI curbs and hints at crypto breakthrough.**\n  Claude maker Anthropic jumped above $100 for the first time, fueled by CEO Dario Amodei's essay proposing AI legislation and an apparent \"bombshell\" encryption breakthrough. Talk about playing both sides: demand guardrails, then drop a tech that makes everyone else nervous. Classic Silicon Valley. [S5][S15]\n\n- **Trump's new tariffs face legal challenge.**\n  Just when you thought trade wars were getting boring, a law firm that beat Trump's last round of \"liberation day\" tariffs is now looking to sue over his *new* proposed duties. Get ready for more lawyer-speak and market jitters if they pull this off. [S4]\n\n- **UK households told to fix energy prices before January hike.**\n  Chancellor John Healey's making a rare intervention, advising people to lock in energy rates before a \"substantial\" price cap increase hits in January. Meanwhile, some lower-income Scots in higher council tax bands are getting a £100 energy payment. Sounds like a band-aid on a bullet wound, but hey, at least someone's getting a hundred quid. [S9][S10]\n\n- **Labour's public sector pay cap sparks union clash.**\n  Millions of UK public sector workers, from nurses to prison officers, are staring down real-terms wage cuts next year thanks to Labour's proposed 2.4% pay rise limit. Unions are calling it \"disgraceful\" amid the cost of living crisis, meaning we're probably heading for another round of strikes and political theater. [S13]\n\n***\n\n**World Lore**\n\n- **Spain swings hard right in snap election.**\n  The conservative Popular Party just won Spain’s election, with whispers of the far-right Vox party possibly co-holding national power for the first time since Franco. This means a sharp turn in foreign policy, from \"leftist icon\" to \"right-wing poster child,\" overnight. Europe, keeping it spicy. [S23][S27][S30]\n\n- **Xi hosts Kim in Beijing for a state visit.**\n  North Korean leader Kim Jong Un is in China at President Xi Jinping's invitation, a meeting expected to deepen their already cozy cooperation. Given everything else happening, it's a solid reminder that some alliances are tighter than a drum, no matter what the West thinks. [S25]\n\n- **Former Syrian general arrested in Lebanon for war crimes.**\n  Bassam al-Hassan, a Syrian general wanted for crimes against humanity and involved in the disappearance of an American journalist, has been nabbed in Lebanon. Good riddance, but let's see if this actually leads to justice or just more diplomatic wrangling. [S21]\n\n- **Duterte's \"drug war\" trial begins at ICC.**\n  Former Philippine President Rodrigo Duterte is finally facing the music at the International Criminal Court for his brutal \"war on drugs.\" The big question: can this restore any faith in international justice, or is it just another lengthy legal saga? [S24]\n\n- **Estonia shuts Russian border over alleged sabotage.**\n  Estonia is playing hardball, closing its border with Russia for six months, citing alleged Russian sabotage. They say it could reopen if Russia stops its \"aggressive acts\" against European countries. Strong move, Tallinn. Let's see if Moscow even blinks. [S31]\n\n***\n\n**Tech Tea**\n\n- **Anthropic claims to have cracked quantum encryption.**\n  Hold my beer, they said. Anthropic, fresh off a stock surge, has allegedly developed an algorithm that can break a widely used standard for post-quantum cryptography. This is a massive, \"holy sh*t\" moment for data security and cyber warfare. The AI world is panicking, and rightfully so. [S15][S36][S37][S47]\n\n- **AI CEOs plead for guardrails amid safety fears.**\n  Anthropic's Dario Amodei wants legislative principles, while OpenAI's Sam Altman and Greg Brockman are calling for \"limits on superintelligence.\" Everyone's suddenly super worried about AI's \"significant harm\" potential *after* they've built it. It’s like throwing a party, serving all the questionable drinks, and then asking everyone to please be responsible. [S5][S14][S18][S42]\n\n- **Nvidia reportedly eyeing board shake-up after Huang scandal.**\n  Following the whole Jensen Huang/Chinese spy \"Alice Huang\" drama, Nvidia is reportedly looking at \"sweeping changes\" to its board. Clearly, someone needs to clean house after that geopolitical-corporate clusterbomb. [S43]\n\n- **New USB exploit offers root on Linux from a plug-in.**\n  Just in time for holiday tech gifting, \"Usb2shell\" promises root access on Linux just by plugging in a USB. Because nothing says \"Merry Christmas\" like instant system compromise. Always good to remember that convenience is often the enemy of security. [S40]\n\n- **OpenAI's latest model solves a historical art mystery.**\n  While everyone else is losing their minds over AI safety and encryption, OpenAI's new model quietly identified the obscure French nobleman behind an anonymous 1808 sketchbook. AI: simultaneously cracking the world's most secure crypto and nerding out on art history. Multifaceted, I'll give it that. [S44]\n\n***\n\n**Creator Szn**\n\n- **AI marketing shifts from speed to smarts.**\n  The marketing world is done with just *more* creative, *faster* campaigns. Now it's about \"decision intelligence\" – using AI to inform *better* business decisions. Turns out, endlessly spitting out content without a brain behind it is just noise. Who knew? [S56][S58]\n\n- **Brands re-evaluating the \"manosphere\" after midterms.**\n  Looks like the \"toxic tropes\" and \"macho messaging\" that brands were banking on are getting a rethink. Young men are apparently drifting from the Trump-era masculinity vibe, forcing a \"recalibration.\" Good, maybe we can go back to selling things based on quality, not insecurity. [S60]\n\n- **Holiday 2026 sees brands pull back on owned channels.**\n  This holiday season, retailers are apparently less focused on their own physical stores and e-commerce sites compared to last year. Maybe they've realized the cost of owning the entire customer journey isn't worth it, or maybe they just ran out of ideas. [S59]\n\n***\n\n**Supply Lines**\n\n- **DHL opens massive new healthcare logistics hub in Australia.**\n  DHL is flexing its muscles down under, launching its largest healthcare logistics facility in Australia. This is a big play to corner the market on pharma and medical device transport in the region. [S76]\n\n- **Egyptian startup Trella bags $22M pre-Series C funding.**\n  Middle Eastern logistics platform Trella just closed a $22 million pre-Series C round. It's great to see capital flowing into solving real-world supply chain problems in emerging markets, especially with so much global trade traversing the region. [S91][S92][S93]\n\n- **Paccurate promises smarter packaging, less empty space.**\n  VC-backed Paccurate is tackling the Jenga puzzle of LTL loading with software that optimizes packaging efficiency. Less empty space means fewer trucks, lower costs, and happier environmentalists. Now if only it could load my moving boxes… [S61]\n\n- **Ocean freight reliability hits new lows, again.**\n  Global liner schedule reliability dropped another 3.7% in October, now sitting at a dismal 46.9%. Port congestion remains elevated, basically screwing up everything. Almost 3 million TEUs of capacity were \"unavailable\" to shippers last month due to delays. This is not just a ripple; it's a tsunami of headaches. [S64][S71][S74]\n\n- **Mumbai airfreight in chaos as carriers divert.**\n  Air cargo out of Mumbai is facing \"serious supply chain disruption\" because so many freighters are avoiding the city due to \"hub relocation\" bottlenecks and capacity restrictions. If you're waiting on anything coming out of India, prepare for disappointment. [S72]\n\n- **Cargo thieves infiltrate trucking companies.**\n  CargoNet is warning that criminals are posing as drivers and dispatchers, exploiting legitimate hiring practices to steal freight. During holiday staffing shortages, this adds another layer of risk to an already stretched industry. Trust nobody, verify everything. [S65]\n\n***\n\n**Speed Round**\n\n- The Supreme Court is reviewing AR-15 bans this week, which could totally redraw firearm regulations.\n- East Midlands Railway is going into public ownership in May, signaling more nationalization for UK rail.\n- The FBI just launched a new program specifically targeting AI-powered cyberattacks.\n- Automattic, the company behind WordPress, is quietly shedding more employees this month.\n- Poland's PM says the UK's G20 presidency should be a \"line in the sand\" for global AI action.\n- Cyber Monday deals are still kicking, meaning your wallet is probably feeling lighter than a helium balloon.\n- Uzbekistan's Sindarov is now leading the World Chess Championship after back-to-back wins.",
+  "sources": [
+    {
+      "id": 1,
+      "title": "CNBC's The China Connection newsletter: World after Nvidia",
+      "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 2,
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 3,
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 4,
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 5,
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 6,
+      "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 7,
+      "title": "East Midlands Railway to enter public ownership in May",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 8,
+      "title": "Some Scots in higher council tax bands to get £100 energy payment",
+      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 9,
+      "title": "Some Scots in higher council tax bands to get £100 energy payment",
+      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 10,
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 11,
+      "title": "Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 12,
+      "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 13,
+      "title": "Millions of public sector workers face wage cut under Labour’s 2.4% pay rise limit",
+      "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 14,
+      "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 15,
+      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 16,
+      "title": "Exclusive: New FBI program targets AI cyberattacks",
+      "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+      "source": "Axios"
+    },
+    {
+      "id": 17,
+      "title": "What's at stake in the Supreme Court's review of AR-15 bans",
+      "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
+      "source": "Axios"
+    },
+    {
+      "id": 18,
+      "title": "Anthropic CEO delays model training, urges AI guardrails",
+      "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+      "source": "Axios"
+    },
+    {
+      "id": 19,
+      "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+      "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+      "source": "Axios"
+    },
+    {
+      "id": 20,
+      "title": "What a wobbling stock market means for Fed rate hikes",
+      "url": "https://www.axios.com/2026/11/30/ai-fed-rates-monetary-policy",
+      "source": "Axios"
+    },
+    {
+      "id": 21,
+      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+      "source": "NPR World"
+    },
+    {
+      "id": 22,
+      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+      "source": "NPR World"
+    },
+    {
+      "id": 23,
+      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "source": "NPR World"
+    },
+    {
+      "id": 24,
+      "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "source": "NPR World"
+    },
+    {
+      "id": 25,
+      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "source": "NPR World"
+    },
+    {
+      "id": 26,
+      "title": "The U.S. Can Work With Small Powers to Counter China",
+      "url": "https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 27,
+      "title": "Spain Lurches Right in Snap Elections",
+      "url": "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 28,
+      "title": "Inside Ukraine’s Underground War",
+      "url": "https://foreignpolicy.com/2026/11/30/ukraine-war-operation-veles-tunnels-underground-pipelines/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 29,
+      "title": "The Inevitability of (Worrying Way Too Much About) American Decline",
+      "url": "https://foreignpolicy.com/2026/11/30/america-decline-geopolitics-power-nixon-bush-clinton/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 30,
+      "title": "Spain’s Rightward Turn Will Mean a Very Different Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 31,
+      "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
+      "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 32,
+      "title": "Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh",
+      "url": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 33,
+      "title": "Fact check: Old far-right videos falsely linked to Spain vote",
+      "url": "https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 34,
+      "title": "Ulay: From art heist to performance art",
+      "url": "https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 35,
+      "title": "Germany: Trier shuts Christmas market over security threat",
+      "url": "https://www.dw.com/en/germany-trier-shuts-christmas-market-over-security-threat/a-80099995?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 36,
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "Hacker News"
+    },
+    {
+      "id": 37,
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "ItaliaCiv",
+      "url": "https://italiaciv.it/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 44,
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 45,
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 46,
+      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+      "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 47,
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge"
+    },
+    {
+      "id": 48,
+      "title": "The best Cyber Monday deals we’ve found so far",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 50,
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge"
+    },
+    {
+      "id": 51,
+      "title": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
+      "url": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 52,
+      "title": "The 8 Best Cyber Monday Deals on Expert-Tested Laptops (2026): Up to $800 Off",
+      "url": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 53,
+      "title": "Best Amazon Device Cyber Monday Deals I’ve Found (2026): Kindles, Echo Speakers",
+      "url": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 54,
+      "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
+      "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 55,
+      "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
+      "url": "https://www.wired.com/gallery/best-standing-desks/",
+      "source": "Wired"
+    },
+    {
+      "id": 56,
+      "title": "Why AI-powered marketing needs decision intelligence",
+      "url": "https://digiday.com/sponsored/why-ai-powered-marketing-needs-decision-intelligence/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 57,
+      "title": "Nextdoor, Critical Mass and Ziff Davis, Inc. are among this year’s Work/Life Awards winners",
+      "url": "https://digiday.com/announcement/awards/nextdoor-critical-mass-and-ziff-davis-inc-are-among-this-years-work-life-awards-winners/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 58,
+      "title": "Adobe, Nectar and PMG are among this year’s Digiday AI Awards finalists",
+      "url": "https://digiday.com/media/adobe-nectar-and-pmg-are-among-this-years-digiday-ai-awards-finalists/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 59,
+      "title": "D+ Research: Brands’ focus on owned channels wavers for the 2026 holiday season",
+      "url": "https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 60,
+      "title": "Brands bet big on the manosphere — but are now recalibrating after midterms",
+      "url": "https://digiday.com/marketing/brands-bet-big-on-the-manosphere-but-are-now-recalibrating-after-midterms/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 61,
+      "title": "Cutting the cardboard: VC-backed Paccurate seeks packaging efficiency",
+      "url": "https://www.freightwaves.com/news/cutting-the-cardboard-vc-backed-paccurate-seeks-packaging-efficiency",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 62,
+      "title": "Autonomous Trucks: Why Driverless Tech Isn’t Ubiquitous (Yet)",
+      "url": "https://www.freightwaves.com/news/autonomous-trucks-why-driverless-tech-isnt-ubiquitous-yet",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 63,
+      "title": "The “Boring” Freight Market: Shippers’ Dream, Carriers’ Calm",
+      "url": "https://www.freightwaves.com/news/the-boring-freight-market-shippers-dream-carriers-calm",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 64,
+      "title": "Ocean Freight: The ONE Metric Impacting Your Supply Chain Most",
+      "url": "https://www.freightwaves.com/news/ocean-freight-the-one-metric-impacting-your-supply-chain-most",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 65,
+      "title": "CargoNet warns cargo thieves are getting hired by trucking companies to steal freight",
+      "url": "https://www.freightwaves.com/news/cargonet-warns-cargo-thieves-are-getting-hired-by-trucking-companies-to-steal-freight",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 66,
+      "title": "BJ’s launches first wave of SKU reset",
+      "url": "https://www.supplychaindive.com/news/bjs-launches-first-wave-of-sku-reset/875522/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 67,
+      "title": "How Lego is leveraging automation with its latest Portugal factory",
+      "url": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 68,
+      "title": "Leaders say AI is making room for a new kind of procurement team",
+      "url": "https://www.supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 69,
+      "title": "Navigating uncertainty: How to improve supply chain resilience in 2027",
+      "url": "https://www.supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 70,
+      "title": "How to choose a 3PL provider for warehousing",
+      "url": "https://www.supplychaindive.com/spons/how-to-choose-a-3pl-provider-for-warehousing/875429/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 71,
+      "title": "Liner schedule reliability – Gemini leads, but MSC closes in",
+      "url": "https://theloadstar.com/schedule-reliability-figures-gemini-leads-but-msc-closes-in/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 72,
+      "title": "Mumbai airfreight rates soar as freighters divert from airport bottlenecks",
+      "url": "https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 73,
+      "title": "Yang Ming set to join 24,000 teu club with order for six",
+      "url": "https://theloadstar.com/yang-ming-set-to-join-24000-teu-club-with-order-for-six/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 74,
+      "title": "Three million teu of box ship capacity unavailable to shippers last month",
+      "url": "https://theloadstar.com/three-million-teu-of-box-ship-capacity-unavailable-to-shippers-last-month/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 75,
+      "title": "EXCLUSIVE: DP World delays and rising charges ‘could put hauliers out of business’",
+      "url": "https://theloadstar.com/dp-world-delays-and-rising-charges-could-put-hauliers-out-of-business/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 76,
+      "title": "DHL opens largest Australian healthcare logistics facility - mhdsupplychain.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNnd5Vm9HZEZkMTg5RjRmM1o4ajFrMmx5U0l1YTU0bmhIOUk0TzZsYTliRkkxXzhsTkE1U1U3UFJjNWNVQ0FQeFQ5NmNlV1Q4TDhPTWhydXpFQzZKWHNKOXN6OEpidm12S00zeHZvOW84Vkh2WndKV3c2UFNVVkxOekhxbHNIVUtrSEVHU1FITkxzcG5pRWd0OUx5RWdCc255MkE?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 77,
+      "title": "DHL (XTRA:DHL) Names Barbara Eleota Hillebrand Gori CEO From January 2027 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkVPQU9QLUVvMmtKdGhFcE9QX184V3F4UlJSWkRfSTZFZTB0dnJFcHUyeGVsVHpQQVZRSlpwYXUzcDRjS214YkV5bm03U1VRdGZzVmhKa0hKRkdIS3p1dnVzTFVCeHE2dmlDRFhYbDJpWl9lQ3ZyVjFfSl91UU9fdUduX0xfbEdKWmR4TTdBalhsYzZvVEE?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 78,
+      "title": "Amazon, DHL and Locus Robotics: Robotic Picking Is Approaching a Turning Point - Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUltbzMxOFlnNFJGNzJobW1NdjNuWThRd3ZxeWE4STBCeUp3TDI3ZmJnUWw0eTNhQjRYTm5Xd1ZZREl3VE9vVktCT1ZuaUt6OHJONGM2cmpzNzNTRk1uakdHQzBjWk9LMXlzMDJKZkZHU1pMRlAxcTRQTFlxRXdFLUVWUDVEa01ZY1dJbTBVUGZNRmRUZzk3MHVZclFHMkZkQWc1WHhQTFE4UU85YVRoRDcwM2QwMWRiU3FnLQ?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 79,
+      "title": "DHL and Equity Bank join forces to unlock African SME export growth - The Mt Kenya Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMm9LRkI2OXZ4VUNBZlRsTWtKdjQxUE5ad0stNUExMjlDZnFUdFNPeHh1UzZZVndJRFlQc0NabmRPRlpXazF2Wnd5WVRSUjNkSGQ3VnZTMFQyR0dsSmF3ZTdLTGFqZ2VhRHBHbXZIaGtHN2htUHdjZnUwc2tZeEpmdTV3?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 80,
+      "title": "DHL Express U.S. CEO Weighs Holiday Rush and Tariff Pressures - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmZyZlZzUGFxbGEwVWxudHBNOUxzT2Q5eEhsUzE0cldreFdJLXBtRGl4ZUstZlpKR3pfUkxDOVZUR3FoX3gtTDU1S2NMb1huX3dGQWVnYkFheV9WMkFfQkJFYnZNVlBXNE1ZWjRmTndtU3FDelJYbXB5RmRncWpwNHN6bTlCNzR5VTNEVEg1cUNJV25Na0s2VnlxN0l4RGRhM2ZWT1FB?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 81,
+      "title": "When to ship gifts in 2026: USPS, UPS and FedEx holiday shipping deadlines - KY3",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHRMNkZqN2V3bHBRNGxNNFlORVpnWjh0NThYZEFNUFJiUElFTTFzREZnakI2eS1MNzg2bUhlQnBGa1VPWmc1LU5COGI5cHRwTWdGZGFLTkhLLXM5ZHBVS1RiRFpNanBCN21xSFlZSzVBZWNqNGJKV3hQSjZab0JvR3FCUGhjWnQwWnZGeGtSZnJNd0FPeWt4MDdn?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 82,
+      "title": "Arrive by Christmas? USPS, FedEx release deadlines for holiday shipping - FOX 8 News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0pzTnNFOWtVSWhsVlQ0Y1lnUTFwc3duVFc4R3YwUWVpUlgyaTlBSnBoQTNjU001UHRzNXFvd2xRREU0LUk3ajFqNUo5VUtTZkNsYno1TkdOYXY5Rl9xUjNfYTJUS1hVRzZDeFREc2JSNnI4Uy1ZMWItWko5YnR0YlUtQXRhMkV6a0pscF9adEhpcUhmc0c2alln0gGfAUFVX3lxTE5zRFFnLUNYekFGNEhpeVR5eUo2aUpsUnJ3RlhJUm5ma1FsemZraGduZVVKcEpUYkJiX3kxR3l3WHc4UExOV3VNYVdDbEtDVlFTcXlNQjFhRHlWMGNkYmVybUUzN2dSd2kzZU8wcTdfdXVJQTZkTTI1ck5ybUhjZk5OVjJyZVliZDFnYm5LVVUxVUpBWkktOUw4VGU0TlhRNA?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 83,
+      "title": "Shipping holiday gifts? Here are the 2026 Christmas delivery deadlines - KKTV",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjNJRENrNXhvNnA2REp2Yl9PRkxjYnRfeW1jNktxV3g2cHdySnM3QzRrV3B6SWVxQnNOSjg5ak9iZTdtZDRjQnZFOEN1R2FudWZtMkNlV20tTnkxTHZCdjkxVVdvYUw5aWJydGxGVllxZnlPOGp4LU53dFdxUEdEWVNFNTNMemwyaUVMR2NpSW1KNlVTMWhUenVWWVN2WkHSAbMBQVVfeXFMT3hTanF3Yl9CTTN5MV9xRk5BTXhBLTZZQW5zUmdObnB5T1RBMDFtWkRualFFZzVBczJPSzZTWmtuV0l0cmdrakU4VmtUMldESEZMU0dNVXFWLVgtU0x3alFOREtwbXN6UnZydmQ4Mkt1d3ZFMllpc0l3V2pHWmFoY2RidTBueDI1RDhZVDJ4MEVkU3J2ZmpRNlJtODB0LUVxM2NObEllbkdWVmdCcVNYLWZHNkk?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 84,
+      "title": "UPS and FedEx Raise Key Shipping Fees Faster Than Base Rates for 2027 - Distribution Strategy Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc1lvM3dfMUU1Z0J4YnVyRzRKRnZSUXJSVWJ6b2RWZEVJRUV6aXBzX1YyNXAzYnQ0Z05TaklobmZSR0lXdXAzNEhfZWtWWXdERVFMaGVsTHAyNHBxbmpnZ0x3bmQ2Nlk1dElVZ0VfRmM0ZndZTWRMcl84VmxZeXpOZHhpVHJ5c0w4bDAyUFdzTzlYcGlSa04yeVV4MFRHRHFlQkpVN0U1bWk1VDhKSTlJMw?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 85,
+      "title": "FedEx Opens New Data & AI GCC Office In Chennai - BW People",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ3k0dm51aU9sTmNmS1M4OXVLOU1xYUhpSlB5VEswa0dYVXQzeGxRdi1RQjIwLUwxYTBWTkpwX2tNM0ZUMFZFb0gtUkhwbHRQVjdnalZFMFB3V095dFJXOElraFdYVU5ObmxwMmRucW5ERzZBbUJvbG5KVFczSGhmRm1kWTZQcTNoMnVuMA?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 86,
+      "title": "How an Amazon package moves through Fresno's FAT1 and DSJ5 - thebusinessjournal.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YaDBnRFBzWDl2TTh5eFNDam80SGZnQU5MTlFHX3RpZ0JEbFpKWFkzWWdIQjcxVExKVllETWxmSi1Vb2pZbFZRUERMT3pYZDl6VmJxS3JwaUZ3ZTBlcnJWQjRQVjNGQmN5MVJmWU5XYTBOcmQ1bnJjVkVRNA?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 87,
+      "title": "Amazon's Etna fulfillment center works through Cyber Monday rush - 10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUWN3eDFIMXd5eGZDUFBjdU9WM1NxNVRTb0ROSkFLVHlrLUd1Rjg2cFVqa1lsNjBXTDV4RGFsZDdQYm5kUmUxTGJvWWRva0dVVk41dS1oOU5Nb1ZRTnRQSHZ4R0d6RmhqcklpWkVuQlgtU2pzUHJJUklscnFPQUUzUlZpM0RVMGN0VUEzY3F6OTZ3cTNQSEQ1ak9DdktuMVJ4X3UxM1REcEdJTXNhNFVrR3I5QndBbU9sdHNRbV9YN3dUUjV4Y05hWWtuUzZMVks1cVhpRmRoUEdJQQ?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 88,
+      "title": "‘Best delivery of news’: Missing French bulldog Remy is home after Amazon driver recognizes him - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON25vMGllUmRNeEluVW96UE9DcE4zRVNiSXAwMnJPMWZsdG5hWDBNY3JuOWNCWUdxNDBaQW8zWVFQR2dzUFdxY1JMcEJuZVRZR2FGRWRCcUJIQWtUMEdZRGI5UzRVOGZWa01QcXRLcmdGSWFGZzFqODZqbzVqbjd2WXktRnlQVjNBOFFveWlhejY2RG5UVkRWUzhad1M4S01nbE1VeVduRDk2U0k5OVB5Rnlrd19KYzFZLW9ITXVBc29VUU1oRmMzcEk1SEFDbVZrVVE?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 89,
+      "title": "Amazon's Etna fulfillment center works through Cyber Monday rush - 10tv.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVBLdENRMmxBVnRJNElnN2owX0szcWJaSXNmZ21KYTIyQjRpaXBTMlRRbHZDd3RPaE1HQ1ZxOGc1NFFKaXljRTdtZ3hJWUdlRUZsVGRlbFNKTGV2X0VKUFpMc2RGckFCZTgwQ2s1U0tnR2p3V1NDR0tZc2VRLW5BZjhWdzY1azFiWG4wLXcxOGNySEdGZVBiVTJrN1JPWGpMUk5QYXp5X3gyc0NtSjA4eVg4ZDRPclVBOG9peXVZOTBkYlhxV3JaeXNjMUgwMGVNNEE?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 90,
+      "title": "Amazon Fulfillment Center in Pontiac hit with Cyber Monday orders - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFV0S1FwUnZuZEdFdmNpVGZFLXlOZUc5VktDTGdsTUdQMF9NZm9hTFJqdlIwdHNOWEpqU1h1RC03XzNJaTNaSTJiTUNnY0lfb19wWWtIekxBMUNheGZSWUo4Y2VZT1dSMVZiMGxscVhhZEk2aWRvM094eDctR2FsQk1qUWFzQ0wxUVZRaw?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 91,
+      "title": "Egyptian logistics startup Trella raises $22m pre-Series C funding round - - Disrupt Africa",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjlWVjhLU2hZejFHR2J4a2dXQTU5WTZtby1wa1F0WFhuVWtSTmF3OUNyeGh1WXR2V0t2N0JCdklfVVFtZ2RhZ05WS2luSHZpRDhyZjlRVG5uNHNjSHRqczk1Rk44czlmemxYUmY0Y1VvRGkwM19STkNXSkVmYzhVcUpZclpQM290TWl6ZFJWSjJ2WUtvMjNtNHFqbGJtQ0hGc2txUkszREVxMzdkWlE?oc=5",
+      "source": "Logistics Startups"
+    },
+    {
+      "id": 92,
+      "title": "Egypt’s Trella Raises $22M In Pre-Series C Funding Round - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeVBubXJIRFZJdFROR0J6c3VCV3p1QnFnODdLcU9La0JEUnRldjJVdzkzNFNTSHN3ZEc3OVlTZlhRN3NIb3U2cmVOUExvNTZPRUdVNUlrcXJTLTRaSDlrakxxbVQza3BHVWZBVmdvWUtVdlI3YzdBYWZrRTk3bmFvZmNQTkdHT3ZiWTZUQkptSHBBTjlCZHlyREQ1QVdsUFJwRFU2NHBqbnJ6TXEzY010aEpEa2U4Ym5QTGkxQ2hmNDB1MEtjdlhPVHhCVHpGb3FUY0JmdHdsaw?oc=5",
+      "source": "Logistics Startups"
+    },
+    {
+      "id": 93,
+      "title": "Egyptian Logistics Startup Trella Raises USD 22M Pre-Series C Led By Beltone VC & Verod-Kepple - waya.media",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ21CWFZrOTZUTlozQ2tWazRFTGxSNzhuX05qXzRfanVTZG5Mc0ZwdFlRVjZ4a2NHS2Q2X0dueUt3Q3pENS1vNUNZUXltSGI3WmdtTzF5RU5ndElNSFh1Wi0xOEpvaDM1T1VSSkZVXzFCRC16SDhWNDBRYUR5RDdiMjQwejY0a21iY0pVLWZwVmFPamVRVjUwR3BUQ0JKOHNRaTk1T0RKNzhnbGltU3MzbjZn?oc=5",
+      "source": "Logistics Startups"
+    }
+  ]
+}
