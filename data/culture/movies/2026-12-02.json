@@ -1,0 +1,46 @@
+{
+  "section": "movies",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:17:34.636745+00:00",
+  "tonight": {
+    "title": "Avengers: Doomsday",
+    "meta": "2026 · Science Fiction · 2h 31m",
+    "why": "Grab your scuba gear and pray for a strong digestive tract, because this aquatic nightmare delivers the ultimate test of survival. It is high-concept claustrophobia at its absolute wettest.",
+    "where": [],
+    "geo": "world",
+    "poster": "https://image.tmdb.org/t/p/w500/6SrvLAaMnFRt8qIjFhBmCtC4qQc.jpg"
+  },
+  "releases": [
+    {
+      "title": "Street Fighter",
+      "take": "A nostalgic 1993 beat-em-up trip that promises glorious fist-flying chaos, provided it remembers to drop a few quarters.",
+      "score": 64,
+      "geo": "world"
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "take": "Panem's bleakest arena returns to remind us that televised teen slaughter never truly goes out of style.",
+      "score": 77,
+      "geo": "world"
+    },
+    {
+      "title": "Whalefall",
+      "take": "An hour of oxygen inside a giant mammal makes for a deeply visceral, incredibly soggy father-son bonding session.",
+      "score": 69,
+      "geo": "world"
+    }
+  ],
+  "critic": {
+    "title": "Spider-Man: Brand New Day",
+    "blurb": "Whalefall reinvents the man-versus-nature thriller by literally trapping its hero in the belly of the beast, offering a breathless, high-stakes dive into grief and oxygen deprivation. It is a wildly original cinematic claustrophobia trip you simply cannot miss this weekend.",
+    "where": ""
+  },
+  "services": [
+    "Netflix",
+    "Prime Video",
+    "Max",
+    "Apple TV+",
+    "JioHotstar",
+    "MUBI"
+  ]
+}
