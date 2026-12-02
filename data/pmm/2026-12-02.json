@@ -1,0 +1,519 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:13:05.355498+00:00",
+  "raw_text": "☕ THE LEAD\n**Amazon’s new open-weight model isn't just about code—it's enterprise corporate defense.**\nAWS just dropped its first internally developed open-weight model, Ergo, with a very specific pitch: keeping corporate \"exhaust\"—the sensitive data and prompts employees feed into AI—out of the hands of proprietary model labs [S65]. For enterprise buyers terrified of leaking proprietary logic to third-party tech giants, Amazon is cleverly positioning Ergo as a homegrown, secure alternative that protects intellectual property [S65][S66]. It's a textbook move from a cloud behemoth realizing that data sovereignty is the ultimate wedge in the B2B market. While rival labs fight over raw intelligence benchmarks, AWS is selling the corporate equivalent of a locked filing cabinet. The winner here is any enterprise tech stack that wants the power of open-weight models without the paranoia of leaking its own playbook. Remember this: when everyone else is racing to be the smartest AI, the smartest business play is often promising to keep your customers' secrets safe.\n\n📣 QUICK HITS\n**Google opens the kimono on AI search traffic.**\nPublishers worldwide can finally view clicks from AI Overviews and AI Search in Search Console, offering long-awaited transparency after months of plummeting traditional referral traffic [S24][S71]. It's a peace offering, but publishers will still have to prove those clicks actually convert [S24].\n\n**The creator economy hits a measurement ceiling.**\nThe Interactive Advertising Bureau officially dropped plans to establish a universal measurement currency for brand-creator deals, opting instead to just define a basic \"view\" [S3]. If you're building attribution models for creator campaigns, you're still flying half-blind.\n\n**TikTok Shop wins the turkey-and-spend holiday crown.**\nLegacy retailers like Best Buy and Ulta finally dove headfirst into TikTok Shop storefronts for Black Friday, reporting major sales surges from live selling sessions and creator partnerships [S4]. What started as social commerce experiments are now core revenue drivers for retail giants.\n\n**Meta launches app number twelve for the calendar year.**\nIn case you were worried Mark Zuckerberg had too much free time, Meta rolled out an App Store listing for \"IRL,\" a local event discovery app designed to help users find hangouts and get offline [S12][S56]. Good luck getting Gen Z to close the main app, but hey, building dozen-app portfolios is a lifestyle.\n\n🎯 THE PMM DESK\n**Dovetail turns user research chats into instant shareable proof.**\nCustomer insights platform Dovetail just rolled out a chat feature that automatically builds highlight reels from raw customer interview transcripts based on simple conversational prompts [S5]. For PMMs drowning in user research, the ability to spin up a \"positive feedback from the last month\" reel on the fly is a massive win for cross-functional storytelling.\n\n**Skims drafts retail royalty for global scale.**\nSkims tapped former J. Crew CMO Julia Collier—who also previously served as senior VP of marketing for the shapewear brand—to step into its first-ever official global CMO role [S21]. As Skims scales internationally, having a veteran who knows the exact DNA of the brand's early positioning is a masterclass in executive continuity.\n\n🧠 PMM 101\n**The concept:** Voice of Customer (VoC) Activation\nWhat it is: Taking raw, unfiltered customer quotes, interview clips, and behavioral data and translating them into sharp, persuasive assets for sales, product, and leadership teams. It bridges the gap between what users actually say and how your company talks about itself.\nWhy it matters: If your product messaging lives in a silo, it quickly turns into generic corporate fluff that completely misses what keeps your target buyers up at night.\nSee it today: Dovetail solving this workflow bottleneck by letting teams spin up highlight reels directly from chat [S5].\nTry it: Pull three raw Slack messages or customer interview quotes this week and weave them directly into your next product launch slide deck instead of writing polished marketing copy.\n\n🧩 PRODUCT CORNER\n**Disney and Hulu officially collapse into a single streaming app.**\nDisney has officially merged Hulu’s entire content catalog directly into Disney+, consolidating its primary streaming footprint into one unified destination [S72]. It’s a textbook PM consolidation play that cuts down app-switching friction and shores up retention by making the content library impossible to out-browse.\n\n🔧 TOOL DROP\n**Brightstream** — An audience intelligence and activation platform designed to ensure research findings don't get garbled as they pass through strategy, content, and execution [S11].\nBest for: Brand strategists and agency researchers · Free tier: No · Honest take: If your audience insights always turn into a game of marketing telephone by the time they hit execution, this workflow bridge is worth a look [S11].\n\n⚡ SPEED ROUND\n🛒 Google reported that US consumer search interest for \"deals\" hit a five-year high this Black Friday [S13].\n📈 Searches for online order return policies skyrocketed over 5,000% year-over-year, signaling peak post-purchase anxiety [S13].\n🚀 SpaceX and Nvidia revealed the massive chip architecture powering Elon Musk’s upcoming Starmind satellite constellation [S49].\n🎬 Best Buy brought physical 4K UHD and Blu-ray films back to most of its retail stores after ditching them just a few years ago [S48].\n🎵 YouTube rolled out its 2026 recaps complete with generative AI narratives designed to map user viewing patterns without feeling creepy [S76].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 2,
+      "title": "TurboTax Full Service Coupons This December 2026",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 3,
+      "title": "Future of TV Briefing: The creator economy isn’t getting a measurement currency for brand deals anytime soon",
+      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-the-creator-economy-isnt-getting-a-measurement-currency-for-brand-deals-anytime-soon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 4,
+      "title": "TikTok Shop shines during the Black Friday weekend",
+      "url": "https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 5,
+      "title": "Create highlight reels in chat",
+      "url": "https://dovetail.com/changelog/create-highlight-reels-in-chat/",
+      "source": "Dovetail"
+    },
+    {
+      "id": 6,
+      "title": "Product Marketing Awards 2026:  Your winners",
+      "url": "https://www.productmarketingalliance.com/product-marketing-awards-2026-your-winners/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 7,
+      "title": "The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking",
+      "url": "https://blog.hubspot.com/marketing/ai-fact-checking-for-writers",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 8,
+      "title": "Be brief. Be brilliant. Be gone.",
+      "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 9,
+      "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "source": "Teresa Torres"
+    },
+    {
+      "id": 10,
+      "title": "Why ad exchanges are making room for bidders",
+      "url": "https://digiday.com/media-buying/why-ad-exchanges-are-making-room-for-bidders/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 11,
+      "title": "New platform Brightstream aims to ensure research stays true through the marketing workflow",
+      "url": "https://digiday.com/media-buying/brightstream-aims-to-ensure-research-findings-stay-true-through-the-marketing-workflow/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 12,
+      "title": "Meta announces twelfth new app of 2026",
+      "url": "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 13,
+      "title": "Google shares insights into 2026 Black Friday trends",
+      "url": "https://www.socialmediatoday.com/news/google-shares-insights-into-2026-black-friday-trends/876093/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 14,
+      "title": "Google launches new data tools amid AI shift",
+      "url": "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 15,
+      "title": "YouTube reveals top trends of 2026",
+      "url": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 16,
+      "title": "Threads expands communities features",
+      "url": "https://www.socialmediatoday.com/news/threads-expands-communities-features/876079/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 17,
+      "title": "Why mobile’s biggest holiday opportunities come after the shopping rush",
+      "url": "https://digiday.com/sponsored/why-mobiles-biggest-holiday-opportunities-come-after-the-shopping-rush/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 18,
+      "title": "News Networks Share Coverage Plans for Severe Weather in Los Angeles Area",
+      "url": "https://www.adweek.com/tvnewser/news-networks-share-coverage-plans-for-severe-weather-in-los-angeles-area/",
+      "source": "Adweek"
+    },
+    {
+      "id": 19,
+      "title": "Are employees retailers’ best brand ambassadors?",
+      "url": "https://www.marketingdive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/876025/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 20,
+      "title": "Chris Jansing to Depart MS NOW After Nearly 30 Years",
+      "url": "https://www.adweek.com/tvnewser/chris-jansing-to-depart-ms-now-after-nearly-30-years/",
+      "source": "Adweek"
+    },
+    {
+      "id": 21,
+      "title": "Skims hires familiar face for first CMO as brand scales globally",
+      "url": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 22,
+      "title": "BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort",
+      "url": "https://www.marketingdive.com/news/bowflex-eyes-a-rebound-with-fourth-wall-breaking-ad-from-maximum-effort/875918/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 23,
+      "title": "The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers’ spend should go",
+      "url": "https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 24,
+      "title": "Google expands AI search click data to publishers globally",
+      "url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 25,
+      "title": "AMC Merry About Best Christmas Ever, Including Revenue and Sponsor Growth",
+      "url": "https://www.adweek.com/convergent-tv/amc-merry-about-best-christmas-ever-including-revenue-and-sponsor-growth/",
+      "source": "Adweek"
+    },
+    {
+      "id": 26,
+      "title": "Beyond the Usual Suspects: Ryan Schinman Rethinks Celebrity Partnerships",
+      "url": "https://www.adweek.com/brand-marketing/beyond-the-usual-suspects-ryan-schinman-rethinks-celebrity-partnerships/",
+      "source": "Adweek"
+    },
+    {
+      "id": 27,
+      "title": "Inflation Hasn’t Scared Consumers From Holiday Spending—Yet",
+      "url": "https://www.adweek.com/commerce/inflation-hasnt-scared-consumers-from-holiday-spendingyet/",
+      "source": "Adweek"
+    },
+    {
+      "id": 28,
+      "title": "Don&#8217;t Let AI Write Your First Draft",
+      "url": "https://www.adweek.com/brand-marketing/dont-let-ai-write-your-first-draft/",
+      "source": "Adweek"
+    },
+    {
+      "id": 29,
+      "title": "Burger King Boss Tom Curtis Hit the Road to Eat With Customers. Here&#8217;s What They Told Him.",
+      "url": "https://www.adweek.com/brand-marketing/burger-king-boss-tom-curtis-hit-the-road-to-eat-with-customers-heres-what-they-told-him/",
+      "source": "Adweek"
+    },
+    {
+      "id": 30,
+      "title": "Turning Passion Into a Media Business ft. Amanda Hirsch &amp; Mark Mullett",
+      "url": "https://www.adweek.com/brand-marketing/turning-passion-into-a-media-business-ft-amanda-hirsch-mark-mullet/",
+      "source": "Adweek"
+    },
+    {
+      "id": 31,
+      "title": "Understand Where the Customer Is (Not Where You Want Them to Be) ft. Shachar Scott",
+      "url": "https://www.adweek.com/brand-marketing/understand-where-the-customer-is-not-where-you-want-them-to-be-ft-shachar-scott/",
+      "source": "Adweek"
+    },
+    {
+      "id": 32,
+      "title": "Fuse Media Acquires mitú, Adding Social Reach to Its Streaming Business",
+      "url": "https://www.adweek.com/media/fuse-media-acquires-mitu/",
+      "source": "Adweek"
+    },
+    {
+      "id": 33,
+      "title": "20% Off Brooks Promo Code | December 2026",
+      "url": "https://www.wired.com/story/brooks-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 34,
+      "title": "Office Depot Coupons: $20 Off December 2026",
+      "url": "https://www.wired.com/story/office-depot-promo-codes/",
+      "source": "Wired"
+    },
+    {
+      "id": 35,
+      "title": "HostGator Coupon Codes: 76% Off Hosting in December 2026",
+      "url": "https://www.wired.com/story/hostgator-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
+      "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
+      "source": "Wired"
+    },
+    {
+      "id": 37,
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 38,
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 39,
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 40,
+      "title": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
+      "url": "https://www.wired.com/gallery/best-samsung-phones/",
+      "source": "Wired"
+    },
+    {
+      "id": 41,
+      "title": "Congress passed a giant infrastructure bill",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "source": "The Verge"
+    },
+    {
+      "id": 42,
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "source": "The Verge"
+    },
+    {
+      "id": 43,
+      "title": "Itch.io announces indie game festival after Steam cancellation",
+      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+      "source": "The Verge"
+    },
+    {
+      "id": 44,
+      "title": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
+      "url": "https://www.wired.com/story/best-google-pixel-phone/",
+      "source": "Wired"
+    },
+    {
+      "id": 45,
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge"
+    },
+    {
+      "id": 46,
+      "title": "7 Best Android Phones of 2026, Tested and Reviewed",
+      "url": "https://www.wired.com/gallery/best-android-phones/",
+      "source": "Wired"
+    },
+    {
+      "id": 47,
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 48,
+      "title": "Best Buy is selling physical movies in stores again",
+      "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 50,
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 51,
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge"
+    },
+    {
+      "id": 52,
+      "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+      "url": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+      "source": "Wired"
+    },
+    {
+      "id": 53,
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 54,
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source": "The Verge"
+    },
+    {
+      "id": 55,
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "source": "Wired"
+    },
+    {
+      "id": 56,
+      "title": "Meta is launching a new app to help you find local events",
+      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+      "source": "The Verge"
+    },
+    {
+      "id": 57,
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 58,
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 59,
+      "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+      "url": "https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 60,
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 61,
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 62,
+      "title": "Wrapped 2026: the annual app recaps are back again",
+      "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+      "source": "The Verge"
+    },
+    {
+      "id": 63,
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 64,
+      "title": "Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)",
+      "url": "https://www.wired.com/story/travel-tuesday-deals-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 65,
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 66,
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "source": "Wired"
+    },
+    {
+      "id": 67,
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 68,
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 69,
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 70,
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "source": "Wired"
+    },
+    {
+      "id": 71,
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 72,
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 73,
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 74,
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 75,
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 76,
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "source": "Wired"
+    },
+    {
+      "id": 77,
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 78,
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 79,
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 80,
+      "title": "If You Only Read One Book About Shitty Men, Make It This",
+      "url": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+      "source": "Wired"
+    },
+    {
+      "id": 81,
+      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "source": "Wired"
+    },
+    {
+      "id": 82,
+      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+      "source": "Wired"
+    },
+    {
+      "id": 83,
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "source": "Wired"
+    },
+    {
+      "id": 84,
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 85,
+      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
+      "url": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+      "source": "Wired"
+    }
+  ]
+}
