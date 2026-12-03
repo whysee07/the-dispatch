@@ -1,0 +1,573 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T11:59:44.450155+00:00",
+  "raw_text": "☕ THE LEAD\n**When AI agents hold the credit card, brand loyalty goes out the window.**\nThis Cyber Week, Salesforce estimated that AI agents quietly influenced over $75 billion in global online sales [S14]. To see how these digital proxies actually behave, Dentsu gave Meta’s Muse and OpenAI’s Dot direct credit card access to shop across major retailers like Walmart, Target, and Amazon [S3]. The resulting shopping sprees revealed an uncomfortable truth for brand marketers: autonomous agents don’t care about your emotional storytelling, your festive claymation characters, or your clever holiday ad campaigns. They optimize strictly for parameters like price, stock availability, and shipping speed. If your product page isn’t structured for machine readability, your brand essentially ceases to exist in the agentic checkout flow. The winners of this shift will be brands that master machine-to-machine commerce, while traditional top-of-funnel brand loyalty takes a backseat to algorithmic inclusion. Remember this: optimization for AI buyers is the new SEO. [S3]\n\n📣 QUICK HITS\n**OpenAI leaves the door wide open for ads in its always-on assistant.**\nAs OpenAI rolls out its autonomous agent, Dots, to ChatGPT Plus users, leadership hasn't ruled out monetization through ads [S24, S88]. The big open question for marketers is how sponsored recommendations will work when an AI assistant is making the purchasing decisions on your behalf [S24]. [S24, S88]\n\n**GTA 6 is breaking streaming records, but brands are ghosting.**\nGrand Theft Auto 6 has raked in billions and generated hundreds of millions of watch hours, but brand safety fears are keeping major sponsors away from creator-led gameplay [S12]. CreatorIQ reports the game out-earned Chipotle's full-year earned media value by 25% in under two weeks, proving attention and brand dollars are currently living in entirely different universes [S12]. [S12]\n\n**Reddit becomes a full-funnel playground for holiday retail.**\nBrands like Levi’s, Sephora, Dick’s Sporting Goods, and Target are ditching single-format holiday pushes in favor of full-funnel Reddit campaigns [S11]. Tactics range from running claymation films and shoppable long-form posts to interactive gift-finder quizzes across targeted subreddits [S11]. [S11]\n\n**Instagram starts enforcing strict AI content disclosure rules.**\nMeta is cracking down on realistic, artificial intelligence-generated content by limiting the organic reach of posts that lack proper labels [S18, S20]. The platform is putting the direct responsibility on creators and brands to flag synthetic media before the algorithm buries it [S20]. [S18, S20]\n\n🎯 THE PMM DESK\n**Product Marketing Alliance drops its 2026/27 salary benchmarks.**\nThe annual salary report is live, breaking down median earnings, regional variances for the US and Europe, and the specific responsibilities tied to higher pay across every seniority level [S5]. For PMMs job-hunting or gunning for an internal promotion, it’s a necessary data-backed reality check against the 25th, median, and 75th percentiles [S5]. [S5]\n\n**Google Meet rolls out a unified 'Capturing' badge.**\nMeet has combined separate indicators for recording, transcription, and note-taking into a single top-right badge that expands briefly at launch and sits discreetly during calls [S59]. For PMMs positioning enterprise communication tools, clean UI changes like this highlight how platforms are racing to reduce cognitive load as automated meeting assistants become standard [S59]. [S59]\n\n🧠 PMM 101\n**The concept:** Value-Based Pricing Page Structure\nWhat it is: A pricing page audit framework that moves your packaging tiers away from arbitrary feature lists (\"vibes\") and ties them directly to distinct buyer personas and measurable business outcomes [S28]. It requires treating your pricing page as a core messaging asset rather than a static spreadsheet [S28].\nWhy it matters: When multiple internal teams treat your pricing page like a orphan asset, prospective buyers end up confused about which tier actually solves their specific pain point [S28].\nSee it today: Product Marketing Alliance published a framework this week urging teams to audit their pricing pages using objective criteria instead of guesswork [S28].\nTry it: Open your product's pricing page today and check if a first-time visitor can identify their exact persona and matching plan within five seconds.\n\n🧩 PRODUCT CORNER\n**Google supercharges its live voice AI model to speak ahead of users.**\nGoogle launched Gemini 4 Live, featuring a massive jump in response speed and a new \"proactive video\" capability for developers to analyze live camera feeds [S73]. The technical leap shifts voice assistants from reactive query-answer tools to continuous, context-aware collaborators that can anticipate user needs [S73]. [S73]\n\n🔧 TOOL DROP\n**Chui** — An AI meeting assistant that handles notes alongside scripts, live help, and a voice keyboard [S34].\nBest for: Remote workers and sales reps juggling heavy meeting loads · Free tier: Trial [S34] · Honest take: Useful feature set, but entering an extremely crowded market where differentiation requires more than just standard transcription. [S34]\n\n⚡ SPEED ROUND\n🤖 Salesforce predicts AI agents will influence $75.8 billion of global online sales during Cyber Week [S14].\n🍸 Don Julio and DoorDash tapped Lil Jon and Big Sean for a last-minute holiday delivery campaign [S22].\n🚗 Waymo is expanding its autonomous robotaxi service for teenagers to six additional cities [S63].\n🎶 A viral matchmaking tool lets Spotify listeners find their unofficial \"Audio Twin\" based on listening habits [S65].\n📊 Twitch CEO Dan Clancy is stepping down from his post after nearly four years leading the platform [S76].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)",
+      "url": "https://www.wired.com/gallery/best-white-elephant-gifts-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 2,
+      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 3,
+      "title": "What happened when an agency gave AI agents access to a credit card to holiday shop",
+      "url": "https://www.marketingbrew.com/stories/holiday-shopping-agentic-behavior-study-results-dentsu?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 4,
+      "title": "Triton Digital Launches Video Podcast Advertising Capabilities",
+      "url": "https://www.adweek.com/programmatic/triton-digital-launches-video-podcast-advertising-capabilities/",
+      "source": "Adweek"
+    },
+    {
+      "id": 5,
+      "title": "Product Marketing Salary Report 2026/27",
+      "url": "https://www.productmarketingalliance.com/product-marketing-salary-report-2026-27/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 6,
+      "title": "Conversational ads: What they are and how they work",
+      "url": "https://blog.hubspot.com/marketing/conversational-ads",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 7,
+      "title": "CLIPZO",
+      "url": "https://www.producthunt.com/products/clipzo",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 8,
+      "title": "Lexi's World",
+      "url": "https://www.producthunt.com/products/lexi-s-world",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "Free Agents: Alicia Tillman on the One Word She Sees In Every CMO Job Spec",
+      "url": "https://www.adweek.com/brand-marketing/free-agents-alicia-tillman-on-the-one-word-she-sees-in-every-cmo-job-spec/",
+      "source": "Adweek"
+    },
+    {
+      "id": 10,
+      "title": "For Geico, the ‘e’ in GEO stands for entertainment",
+      "url": "https://digiday.com/marketing/for-geico-the-e-in-geo-stands-for-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 11,
+      "title": "Brands and retailers are taking a full-funnel approach to Reddit holiday advertising this BFCM",
+      "url": "https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 12,
+      "title": "GTA 6 is a creator-marketing juggernaut, but brand safety fears keep sponsors cautious",
+      "url": "https://digiday.com/media/gta-6-is-a-creator-marketing-juggernaut-but-brand-safety-fears-keep-sponsors-cautious/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 13,
+      "title": "Media Briefing: The anatomy of publishers’ Google AI click-data dilemma",
+      "url": "https://digiday.com/media/media-briefing-the-anatomy-of-publishers-google-ai-click-data-dilemma/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 14,
+      "title": "The case for and against brands blocking AI agents",
+      "url": "https://digiday.com/marketing/the-case-for-and-against-brands-blocking-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 15,
+      "title": "Meta announces AI upgrades to Facebook Dating",
+      "url": "https://www.socialmediatoday.com/news/meta-announces-ai-upgrades-to-facebook-dating/876235/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 16,
+      "title": "Instagram implements algorithm opt-out for US teens",
+      "url": "https://www.socialmediatoday.com/news/instagram-implements-algorithm-opt-out-for-us-teens/876234/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 17,
+      "title": "Snapchat expands AI-powered bot assistance to all advertisers",
+      "url": "https://www.socialmediatoday.com/news/snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876233/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 18,
+      "title": "Facebook expands AI disclosures",
+      "url": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 19,
+      "title": "How CPG brands use AI to produce campaign-ready assets at scale",
+      "url": "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 20,
+      "title": "Instagram expands enforcement of AI content labels",
+      "url": "https://www.socialmediatoday.com/news/instagram-expands-enforcement-of-ai-content-labels/876230/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 21,
+      "title": "Saturday Airing of Macy&#8217;s Thanksgiving Day Parade Still Delivered for NBCUniversal",
+      "url": "https://www.adweek.com/convergent-tv/saturday-airing-of-macys-thanksgiving-day-parade-still-delivered-for-nbcuniversal/",
+      "source": "Adweek"
+    },
+    {
+      "id": 22,
+      "title": "Don Julio, DoorDash tap Lil Jon and Big Sean to assist last-minute gift-givers",
+      "url": "https://www.marketingdive.com/news/don-julio-doordash-tap-lil-jon-and-big-sean-to-assist-last-minute-gift-giv/876115/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 23,
+      "title": "With Super Bowl 61, Disney builds new template for tentpole advertising",
+      "url": "https://www.marketingdive.com/news/with-super-bowl-61-disney-builds-new-template-for-tentpole-advertising/876080/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 24,
+      "title": "OpenAI hasn’t ruled out ads in ‘dots’, its always-on AI assistant",
+      "url": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 25,
+      "title": "How to plan a marketing campaign with AI: Step by step",
+      "url": "https://blog.hubspot.com/marketing/ai-campaign-planning",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 26,
+      "title": "Tuesday, Nov. 24 Daily Cable News Ratings: Gutfeld! Leads the Primetime Demo",
+      "url": "https://www.adweek.com/tvnewser/tuesday-nov-24-2026-daily-cable-news-ratings/",
+      "source": "Adweek"
+    },
+    {
+      "id": 27,
+      "title": "Ally’s CMO on women’s sports and marketing that moves at the speed of bots",
+      "url": "https://www.marketingdive.com/news/allys-cmo-on-womens-sports-and-marketing-that-moves-at-the-speed-of-bots/875638/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 28,
+      "title": "How to audit your pricing page  on something that’s not ✨ vibes ✨",
+      "url": "https://www.productmarketingalliance.com/how-to-audit-your-pricing-page/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 29,
+      "title": "Muse Charm",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 30,
+      "title": "Aera",
+      "url": "https://www.producthunt.com/products/aera-browser",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 31,
+      "title": "ArcDemo",
+      "url": "https://www.producthunt.com/products/arcdemo",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 32,
+      "title": "Reverbot",
+      "url": "https://www.producthunt.com/products/reverbot",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 33,
+      "title": "Waku Agent",
+      "url": "https://www.producthunt.com/products/waku-one",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 34,
+      "title": "Chui: AI Meeting Notes",
+      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 35,
+      "title": "Dark Studio",
+      "url": "https://www.producthunt.com/products/dark-studio",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 36,
+      "title": "siliXon",
+      "url": "https://www.producthunt.com/products/silixon",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 37,
+      "title": "The 8 Best TV Shows to Stream Right Now (December 2026)",
+      "url": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/",
+      "source": "Wired"
+    },
+    {
+      "id": 38,
+      "title": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
+      "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+      "source": "Wired"
+    },
+    {
+      "id": 39,
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge"
+    },
+    {
+      "id": 40,
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "source": "Wired"
+    },
+    {
+      "id": 41,
+      "title": "Bose Promo Code: 40% Off for December 2026",
+      "url": "https://www.wired.com/story/bose-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 42,
+      "title": "20% Off Sephora Promo Code | December 2026",
+      "url": "https://www.wired.com/story/sephora-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 43,
+      "title": "Meta Quest Promo Codes and Coupons for December 2026",
+      "url": "https://www.wired.com/story/meta-quest-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 44,
+      "title": "B&H Photo Promo Codes and Deals This December 2026",
+      "url": "https://www.wired.com/story/bh-photo-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 45,
+      "title": "SteelSeries Coupon Codes: 15% Off in December 2026",
+      "url": "https://www.wired.com/story/steelseries-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 46,
+      "title": "Hostinger Promo Code: 85% Off for December 2026",
+      "url": "https://www.wired.com/story/hostinger-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 47,
+      "title": "Vitamix Promo Codes and Deals: $25 Off + Free Shipping",
+      "url": "https://www.wired.com/story/vitamix-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 48,
+      "title": "Top Tuft & Needle Promo Codes for December 2026",
+      "url": "https://www.wired.com/story/tuft-and-needle-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 49,
+      "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
+      "url": "https://www.wired.com/story/sony-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 50,
+      "title": "20% Off Samsung Promo Code | December 2026",
+      "url": "https://www.wired.com/story/samsung-promo-codes/",
+      "source": "Wired"
+    },
+    {
+      "id": 51,
+      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 52,
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source": "The Verge"
+    },
+    {
+      "id": 53,
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 54,
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 55,
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "source": "Wired"
+    },
+    {
+      "id": 56,
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "source": "The Verge"
+    },
+    {
+      "id": 57,
+      "title": "The iPhone Duo might have more hinge issues",
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "source": "The Verge"
+    },
+    {
+      "id": 58,
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 59,
+      "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "source": "The Verge"
+    },
+    {
+      "id": 60,
+      "title": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
+      "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
+      "source": "Wired"
+    },
+    {
+      "id": 61,
+      "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+      "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
+      "source": "Wired"
+    },
+    {
+      "id": 62,
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 63,
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 64,
+      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 65,
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 66,
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 67,
+      "title": "Flock to lay off 28% of its staff",
+      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 68,
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "source": "Wired"
+    },
+    {
+      "id": 69,
+      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+      "url": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+      "source": "Wired"
+    },
+    {
+      "id": 70,
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 71,
+      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 72,
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 73,
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge"
+    },
+    {
+      "id": 74,
+      "title": "Xbox is cracking down on achievement stacking",
+      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "source": "The Verge"
+    },
+    {
+      "id": 75,
+      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
+      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 76,
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 77,
+      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "source": "The Verge"
+    },
+    {
+      "id": 78,
+      "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+      "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
+      "source": "Wired"
+    },
+    {
+      "id": 79,
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 80,
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 81,
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 82,
+      "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
+      "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
+      "source": "Wired"
+    },
+    {
+      "id": 83,
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 84,
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "source": "Wired"
+    },
+    {
+      "id": 85,
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 86,
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 87,
+      "title": "France’s Last Orcas Are Still Waiting to Be Rescued",
+      "url": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/",
+      "source": "Wired"
+    },
+    {
+      "id": 88,
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 89,
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 90,
+      "title": "Creeps Are Using Open-Source Intelligence Tools to Stalk and Harass Their Dates",
+      "url": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
+      "source": "Wired"
+    },
+    {
+      "id": 91,
+      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+      "url": "https://pumpup.com",
+      "source": "Hacker News"
+    },
+    {
+      "id": 92,
+      "title": "Chui: AI Meeting Notes",
+      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 93,
+      "title": "Waku Agent",
+      "url": "https://www.producthunt.com/products/waku-one",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 94,
+      "title": "Dark Studio",
+      "url": "https://www.producthunt.com/products/dark-studio",
+      "source": "Product Hunt"
+    }
+  ]
+}
