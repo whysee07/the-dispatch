@@ -1,0 +1,124 @@
+{
+  "section": "music",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:16:36.104792+00:00",
+  "genres": [
+    "Rock",
+    "Indie",
+    "Pop",
+    "House",
+    "Indie Indian",
+    "Bollywood",
+    "Desi hip-hop"
+  ],
+  "news": [
+    {
+      "title": "Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad",
+      "source": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/",
+      "age": "2d"
+    },
+    {
+      "title": "Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Faces Tough Questions From Appeals Judge",
+      "source": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-news/drake-kendrick-lamar-umg-not-like-us-defamation-appeal-1235670106/",
+      "age": "2d"
+    },
+    {
+      "title": "What Artists Can Learn From Dr. Hex’s Return to the Indian Metal Scene",
+      "source": "Rolling Stone India",
+      "url": "https://rollingstoneindia.com/dr-hex-riju-dasgupta-comeback-indian-metal/",
+      "age": "2d"
+    }
+  ],
+  "tracks": [
+    {
+      "title": "Scala",
+      "artist": "Everything But The Girl",
+      "why": "A masterclass in sophisticated, nocturnal electronic pop driven by Tracey Thorn's timeless vocals.",
+      "genre": "Pop",
+      "geo": "world"
+    },
+    {
+      "title": "Worthy: Your Vicious Omen",
+      "artist": "DJ Sabrina The Teenage DJ",
+      "why": "An intoxicating, sample-heavy house epic built for late-night dancefloor escapism.",
+      "genre": "House",
+      "geo": "world"
+    },
+    {
+      "title": "Loose",
+      "artist": "Osees",
+      "why": "A ferocious, high-octane Stooges cover that shreds with unmatched garage-rock energy.",
+      "genre": "Rock",
+      "geo": "world"
+    },
+    {
+      "title": "Can You Hear It",
+      "artist": "Delaney Bailey",
+      "why": "Intimate bedroom indie storytelling that packs an emotional gut-punch.",
+      "genre": "Indie",
+      "geo": "world"
+    },
+    {
+      "title": "25 In 26",
+      "artist": "Reble",
+      "why": "A slick crossover track showcasing the sharp evolution of South Asian hip-hop sounds.",
+      "genre": "Desi hip-hop",
+      "geo": "india"
+    },
+    {
+      "title": "Himalayan Sequence",
+      "artist": "Gini x Raman Negi",
+      "why": "A gorgeous indie-folk blend rooting regional mountain storytelling into modern alternative arrangements.",
+      "genre": "Indie Indian",
+      "geo": "india"
+    }
+  ],
+  "charts": {
+    "global": [
+      {
+        "title": "Not Like Us",
+        "artist": "Kendrick Lamar"
+      },
+      {
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter"
+      },
+      {
+        "title": "BIRDS OF A FEATHER",
+        "artist": "Billie Eilish"
+      },
+      {
+        "title": "Good Luck, Babe!",
+        "artist": "Chappell Roan"
+      },
+      {
+        "title": "APT.",
+        "artist": "ROSÉ & Bruno Mars"
+      }
+    ],
+    "india": [
+      {
+        "title": "Tauba Tauba",
+        "artist": "Badshah & Karan Aujla"
+      },
+      {
+        "title": "Softly",
+        "artist": "Karan Aujla"
+      },
+      {
+        "title": "Winning Speech",
+        "artist": "Karan Aujla & Ikky"
+      },
+      {
+        "title": "Husn",
+        "artist": "Anuv Jain"
+      },
+      {
+        "title": "Pehle Bhi Main",
+        "artist": "Vishal Mishra & Raj Shekhar"
+      }
+    ]
+  }
+}
