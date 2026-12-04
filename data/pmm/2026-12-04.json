@@ -1,0 +1,507 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T18:18:36.311839+00:00",
+  "raw_text": "☕ THE LEAD\n**ChatGPT ads hit a $3B run rate just as OpenAI’s broader revenue growth hits a wall.**\nOpenAI’s advertising business has quietly tripled since August to a staggering $3 billion run rate, a massive monetization sprint that coincides with the company sitting roughly 20% below its Q4 revenue targets [S12]. As AI search engines and conversational assistants thoroughly rewrite the discovery funnel, tech giants are aggressively building out direct monetization layers before agentic shopping assistants completely disintermediate traditional search traffic. For marketers, this means the walled gardens of conversational AI are maturing from experimental brand safety tests into primary performance channels at breakneck speed. The winners here are early-adopting performance brands willing to fund the conversational ad ecosystem, while the losers are legacy publishers watching high-intent discovery vanish inside chat interfaces. Remember this transition: when user growth slows down, the chat window inevitably becomes a billboard [S12].\n\n📣 QUICK HITS\n**TikTok Shop blows past $1 billion in holiday sales.**\nPurchases inside the app between Black Friday and Cyber Monday surged over 85% year-over-year, driven by more than 10 million U.S. customers transacting directly on the platform [S19].\n\n**Brands replace traditional TV spots with festive microdramas.**\nA growing pack of 13 major brands—including Crocs, Superdrug, and Anthropologie—are bypassing standard holiday ads this season to pilot episodic, story-driven microdramas built to sell products before Christmas [S18].\n\n**AI-generated \"slop\" floods LinkedIn.**\nA new report from GPTZero reveals that over 40% of LinkedIn posts are now flagged as AI-generated, giving the professional network twice the artificial content density of other major social platforms [S21].\n\n**Ulta snaps up the NFL’s first beauty retail partnership.**\nThe beauty giant is officially linking arms with football culture, planning major activations at Super Bowl 61 as it aggressively shifts its brand positioning toward lifestyle and sports marketing [S4].\n\n🎯 THE PMM DESK\n**Ericsson’s VP of PMM shares the hard-won positioning lessons from enterprise tech.**\nWhen product teams hand over half-baked features with wild eyes, product marketers have to anchor their messaging in what is actually ready to ship today rather than roadmap aspirations. The sharp takeaway for any PMM is that preserving credibility with your sales team and buyers matters more than trying to out-hype an unreleased product spec [S5].\n\n**NVIDIA’s developer marketing leader warns against marching into technical communities with all the answers.**\nDrawing on her background in anthropology, Stephanie Rubenstein notes that trying to sell developers by declaring you have all the solutions is a fast track to getting ignored. The PMM takeaway is that earning developer trust requires studying their cultural norms and treating them like a distinct tribe rather than just another target persona [S11].\n\n🧠 PMM 101\n**The concept:** Cultural Prototyping\nWhat it is: Cultural prototyping is the practice of deeply studying an audience’s internal tribal language, behaviors, and social norms before building your messaging, ensuring you don’t march into their ecosystem sounding like an out-of-touch outsider. It replaces generic corporate jargon with authentic contextual awareness.\nWhy it matters: If your messaging ignores how a specific community actually communicates and builds trust, you will be instantly tuned out as marketing noise.\nSee it today: NVIDIA’s developer marketing approach, which relies on anthropological insights to understand developer culture rather than barking top-down product features [S11].\nTry it: Spend 30 minutes reading unfiltered community discussions on Reddit or Discord where your target buyers hang out, and rewrite one product benefit using their exact phrasing instead of internal company vocabulary.\n\n🧩 PRODUCT CORNER\n**Vibe-coding startups bolt on Google Ads to solve their growth bottlenecks.**\nPlatforms like Replit and Emergent are integrating direct ad-buying tools into their AI coding environments to help creators quickly monetize their generated apps [S70]. But PMs should watch the spam risks closely, as low-friction creation paired with automated ad distribution can easily flood platforms with low-quality utilities [S70].\n\n🔧 TOOL DROP\n**1send** — Let your app, or your AI agent, send email in one call [S29].\nBest for: Developers and technical product teams building agentic workflows · Free tier: Not specified · Honest take: A hyper-niche developer utility that solves a very specific plumbing problem for autonomous AI agents [S29].\n\n⚡ SPEED ROUND\n🛒 Retailers like Target and Sephora are racing to launch conversational in-app AI assistants to claw back control of the purchase funnel from third-party agents [S17].\n📺 YouTube TV is raising its base plan price by another $7, pushing the monthly bill even higher for cord-cutters [S78].\n🔒 Major U.S. banks were caught sharing sensitive customer data, including Social Security numbers, with ad-tracking code on platforms like Reddit and X [S72].\n🕶️ Snap has officially confirmed initial customer shipments for its latest AR Specs glasses, though early reviewer feedback remains deeply mixed [S20].\n🎮 Valve’s abrupt cancellation of its February Steam Next Fest has left indie game developers scrambling to rewrite their launch marketing timelines [S44].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 2,
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "source": "The Verge"
+    },
+    {
+      "id": 3,
+      "title": "Why Adobe’s first F1 deal embodies the brand’s new approach to sports",
+      "url": "https://www.marketingbrew.com/stories/adobes-f1-sports-sponsorship?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 4,
+      "title": "Ulta deepens ties to sports culture as NFL’s first beauty retail partner",
+      "url": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 5,
+      "title": "James Weaver, VP of PMM at Ericsson,  shares three lessons that sharpened his positioning",
+      "url": "https://www.productmarketingalliance.com/3-positioning-lessons-from-ericsson/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 6,
+      "title": "CRM with email automation for movers, explained",
+      "url": "https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 7,
+      "title": "Propello",
+      "url": "https://www.producthunt.com/products/propello-2",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 8,
+      "title": "Doodle 1.0 for Windows",
+      "url": "https://www.producthunt.com/products/doodle-5",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "Influencers are changing holiday marketing: What advertisers need to know",
+      "url": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 10,
+      "title": "How to find keywords in Google Analytics 4 (GA4 guide)",
+      "url": "https://blog.hubspot.com/marketing/find-keywords-google-analytics",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 11,
+      "title": "How to earn developer trust, according to  an anthropologist-turned-product marketer",
+      "url": "https://www.productmarketingalliance.com/developer-marketing/how-to-earn-developer-trust/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 12,
+      "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI&#8217;s Growth Stalls",
+      "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+      "source": "Adweek"
+    },
+    {
+      "id": 13,
+      "title": "How do you market a Hunger Games movie in these times?",
+      "url": "https://www.marketingbrew.com/stories/hunger-games-sunrise-on-the-reaping-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 14,
+      "title": "Ads of the Week: 7 Campaigns That Caught Our Eye, From Spotify to Apple",
+      "url": "https://www.adweek.com/creativity/ads-of-the-week-7-campaigns-that-caught-our-eye-from-spotify-to-apple/",
+      "source": "Adweek"
+    },
+    {
+      "id": 15,
+      "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
+      "url": "https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 16,
+      "title": "Brands look to first-party sports data to back up sponsorship outlays",
+      "url": "https://digiday.com/marketing/brands-look-to-first-party-sports-data-to-back-up-sponsorship-outlays/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 17,
+      "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
+      "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 18,
+      "title": "Future of Marketing Briefing: Brands are using Christmas to pilot microdramas",
+      "url": "https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 19,
+      "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
+      "url": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 20,
+      "title": "Snap confirms initial shipments of Specs glasses",
+      "url": "https://www.socialmediatoday.com/news/snap-confirms-initial-shipments-of-specs-glasses/876378/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 21,
+      "title": "More than 40% of LinkedIn posts flagged as AI-generated",
+      "url": "https://www.socialmediatoday.com/news/more-than-40-of-linkedin-posts-flagged-as-ai-generated/876372/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 22,
+      "title": "Muse Charm launches in the US",
+      "url": "https://www.socialmediatoday.com/news/muse-charm-launches-in-the-us/876365/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 23,
+      "title": "LinkedIn report sourced from AI-generated personas",
+      "url": "https://www.socialmediatoday.com/news/linkedin-report-sourced-from-ai-generated-personas/876362/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 24,
+      "title": "Why the post-click experience is performance marketing’s next frontier",
+      "url": "https://digiday.com/sponsored/why-the-post-click-experience-is-performance-marketings-next-frontier/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 25,
+      "title": "How Wrapped-style recaps became a brand phenomenon",
+      "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 26,
+      "title": "Experiential Observability",
+      "url": "https://www.producthunt.com/products/experiential-labs",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 27,
+      "title": "Loupe",
+      "url": "https://www.producthunt.com/products/loupe-7",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 28,
+      "title": "MiniMax M4",
+      "url": "https://www.producthunt.com/products/minimax",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 29,
+      "title": "1send",
+      "url": "https://www.producthunt.com/products/1send",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 30,
+      "title": "Duospot",
+      "url": "https://www.producthunt.com/products/duospot",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 31,
+      "title": "Deeta",
+      "url": "https://www.producthunt.com/products/deeta",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 32,
+      "title": "Trotta Mail",
+      "url": "https://www.producthunt.com/products/trotta",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 33,
+      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "source": "The Verge"
+    },
+    {
+      "id": 34,
+      "title": "Jensen Huang’s Testimony Was an Embarrassment",
+      "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+      "source": "Wired"
+    },
+    {
+      "id": 35,
+      "title": "Uncrustables Is the Nvidia of Snacks",
+      "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "source": "The Verge"
+    },
+    {
+      "id": 37,
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 38,
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 39,
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 40,
+      "title": "The Kindle is finally a great gadget",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "source": "The Verge"
+    },
+    {
+      "id": 41,
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge"
+    },
+    {
+      "id": 42,
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 43,
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 44,
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "source": "The Verge"
+    },
+    {
+      "id": 45,
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge"
+    },
+    {
+      "id": 46,
+      "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+      "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+      "source": "Wired"
+    },
+    {
+      "id": 47,
+      "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
+      "url": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
+      "source": "Wired"
+    },
+    {
+      "id": 48,
+      "title": "Googlebooks now let you remap Caps Lock",
+      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "source": "Wired"
+    },
+    {
+      "id": 50,
+      "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
+      "url": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
+      "source": "Wired"
+    },
+    {
+      "id": 51,
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "source": "Wired"
+    },
+    {
+      "id": 52,
+      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+      "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+      "source": "Wired"
+    },
+    {
+      "id": 53,
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 54,
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 55,
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 56,
+      "title": "Surfshark Promo Codes: 87% Off | December 2026",
+      "url": "https://www.wired.com/story/surfshark-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 57,
+      "title": "30% Off Canon Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 58,
+      "title": "Hoka Coupon Codes: 30% Off in December 2026",
+      "url": "https://www.wired.com/story/hoka-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 59,
+      "title": "Disney Plus Discount Codes: 52% Off December 2026",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "source": "Wired"
+    },
+    {
+      "id": 60,
+      "title": "Lenovo Coupon Codes: 15% Off in December 2026",
+      "url": "https://www.wired.com/story/lenovo-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 61,
+      "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
+      "url": "https://www.wired.com/story/verizon-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 62,
+      "title": "Adidas Promo Code | 60% Off | December 2026",
+      "url": "https://www.wired.com/story/adidas-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 63,
+      "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/vistaprint-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 64,
+      "title": "Alo Discount Code: 20% Off December 2026",
+      "url": "https://www.wired.com/story/alo-yoga-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 65,
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 66,
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 67,
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 68,
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 69,
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 70,
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 71,
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "source": "Wired"
+    },
+    {
+      "id": 72,
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 73,
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 74,
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 75,
+      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "source": "Wired"
+    },
+    {
+      "id": 76,
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 77,
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 78,
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 79,
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "source": "Wired"
+    },
+    {
+      "id": 80,
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 81,
+      "title": "MiniMax M4",
+      "url": "https://www.producthunt.com/products/minimax",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 82,
+      "title": "Trotta Mail",
+      "url": "https://www.producthunt.com/products/trotta",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 83,
+      "title": "1send",
+      "url": "https://www.producthunt.com/products/1send",
+      "source": "Product Hunt"
+    }
+  ]
+}
