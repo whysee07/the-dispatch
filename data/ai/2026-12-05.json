@@ -1,0 +1,459 @@
+{
+  "feed": "ai",
+  "feed_name": "AI Insider",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T18:32:09.681890+00:00",
+  "raw_text": "**🔥 THE BIG STORY**\n\nAmazon fired a massive shot across the AI industry's bow today by unveiling Ergo, a trillion-parameter foundation model trained and deployed entirely on its custom Trainium silicon, alongside a reported $7.5B reverse acqui-hire of AI chip optimization firm Decart [S14][S15][S32]. At the same time, Nvidia CEO Jensen Huang faced intense congressional scrutiny—saying \"I do not recall\" 138 times regarding chip-smuggling allegations—while Nvidia took the unprecedented step of blaming its own executive leadership in SEC filings for reporting delays [S4][S29][S52]. The compute landscape is fracturing: the era of unquestioned Nvidia dominance is meeting real resistance as hyperscalers successfully close the loop between custom silicon, proprietary frontier models, and physical warehouse operations [S3][S13]. The critical implication most will miss is that foundation model economics are moving in-house, shifting the platform moat from raw GPU capacity to tightly integrated, application-specific silicon stacks [S13][S44].\n\n---\n\n**🛠️ TOOL DROPS & UPDATES**\n\n*While frontier labs spent the cycle managing infrastructure and security notices, major production models and agentic developer tooling landed today:*\n\n- **Amazon Ergo takes on frontier AI without Nvidia silicon.**  \n  Amazon unveiled Ergo, a trillion-parameter foundation model architected completely on AWS Trainium chips, designed to power complex enterprise workflows and agentic tasks natively within AWS [S14][S15].  \n  *Who cares:* Enterprise engineering leaders looking to cut escalating GPU cloud bills and hedge against single-vendor compute locks [S13].\n\n- **Amazon FAR-1 foundation model expands physical robotics.**  \n  Amazon officially rolled out FAR-1, an AI model built specifically for warehouse manipulation and spatial reasoning that is already orchestrating over 500 fulfillment robots in production [S3][S7].  \n  *Who cares:* Automation architects who need purpose-built robotics brains rather than adapted multimodal LLMs [S7].\n\n- **Magpie delivers unified quota pooling for AI coding agents.**  \n  A new Go-based system pools active developer subscriptions across Claude, ChatGPT, and Copilot into a single resilient endpoint that switches providers automatically when rate limits hit [S58].  \n  *Who cares:* Engineers running heavy autonomous agent loops who cannot afford task failures caused by unexpected provider rate caps.\n\n- **Forma ships a 1.2 MB headless 3D engine built for agents.**  \n  Written in pure Rust, Forma replaces heavy 3D rendering installations with a tiny headless B-rep modeling engine, CLI, and Model Context Protocol (MCP) server for generative spatial workflows [S53].  \n  *Who cares:* Technical designers and agents requiring real-time parametric CAD generation without the multi-gigabyte bloat of traditional software.\n\n---\n\n**🎯 USE CASE SPOTLIGHT — BY ROLE**\n\n- **📣 Product Marketer**  \n  **Audit automated content policies against retail marketplace crackdowns.**  \n  With Amazon and eBay summarily banning generative AI toys following rogue output scandals, brand marketers must urgently review consumer-facing agent guardrails to protect brand equity from toxic edge-case failures [S21][S30][S39].\n\n- **📋 Product Manager**  \n  **Architect multi-model redundancy for mission-critical product features.**  \n  Use subscription and provider-pooling orchestrators like Magpie to ensure user-facing AI agents failover gracefully when primary model APIs experience billing interruptions or downtime [S34][S58].\n\n- **🎨 Designer (UI/UX)**  \n  **Direct parametric 3D models via agentic MCP servers.**  \n  Connect lightweight tools like Forma directly into design agent pipelines via MCP to programmatically output exact B-rep geometry without opening heavy desktop software [S53].\n\n- **📸 Photographer**  \n  **Integrate multi-agent spatial copilots for virtual studio setups.**  \n  Deploy the new Blender AI MCP Addon to drive scene staging, lighting presets, and virtual camera placement using natural language directives inside your digital pipeline [S57].\n\n- **🎬 Videographer & Filmmaker**  \n  **Automate procedural scene construction for VFX previz.**  \n  Pair generative script tools with Blender's new MCP server integration to turn script descriptions directly into navigable 3D blocking environments and camera passes [S57].\n\n- **📱 App Developer**  \n  **Migrate Git remotes and SSH keys to Post-Quantum Cryptography.**  \n  Following joint warnings from OpenAI and Anthropic regarding cryptographic vulnerabilities, developers should proactively test and deploy quantum-resistant algorithms across critical code repositories [S24][S61][S62].\n\n---\n\n**🔬 FROM THE LABS**\n\n- **Training classifiers on 'no-answer' cases fixes the fatal flaw of softmax.**  \n  Researchers demonstrated that standard softmax classifiers consistently produce erroneous overconfident predictions when an input belongs to no known class, even when applying traditional probability thresholds [S12]. By testing 7,537 evaluation cases, the ablation revealed that conventional thresholding fails, dropping decision accuracy to 61%, whereas explicitly training the architecture on negative and no-answer examples raised correct rejection and decision performance to 69% [S12]. This fundamental fix provides a clean roadmap for fine-tuning production classification agents and intent routers that must reliably say \"I don't know\" rather than hallucinate false matches [S12].\n\n---\n\n**🚚 AI IN LOGISTICS & SUPPLY CHAIN**\n\n- **Amazon deploys FAR-1 robotics brain across 500 fulfillment robots.**  \n  Amazon introduced FAR-1, a proprietary physical-AI model that powers package manipulation and spatial navigation, already operating inside live automated fulfillment centers like VGT1 [S3][S5][S7]. This signals Amazon's shift from static robotic automation toward generalized physical foundation models running directly inside logistics infrastructure.\n\n- **Samsara brings autonomous trucking into mainline fleet telematics.**  \n  Fleet technology giant Samsara expanded its safety scoring and electronic logging tools to support driverless rigs operating autonomous software from Aurora, Kodiak AI, and PlusAI [S19]. Logistics managers can now track autonomous driving units inside the exact same compliance and safety dashboards used for human-driven fleets.\n\n- **Universal Robots pairs Gen 7 controllers with Inbolt 3D AI vision.**  \n  Robotics teams can now run Inbolt's industrial guidance vision algorithms natively on Universal Robots' newest Gen 7 hardware, streamlining depalletizing, rack loading, and bin-picking tasks without external control PCs [S46]. This drastically reduces setup complexity for warehouse integrators deploying visual grasping systems.\n\n- **Amazon prepares Australian drone delivery rollout as Prime Air expands.**  \n  Amazon is actively preparing to launch consumer drone deliveries in Australia while introducing updated delivery drone platforms into regional U.S. nodes [S45][S48]. Scaling delivery automation beyond the warehouse perimeter demonstrates Prime Air's aggressive pivot toward suburban last-mile automation.\n\n- **AWS begins rebuilding enterprise software stack around supply chain agents.**  \n  Amazon Web Services announced an architectural push to restructure enterprise cloud computing around autonomous agents, explicitly targeting predictive supply chain and inventory management software next [S10]. Operations leaders should anticipate shifting from tabular dashboard SaaS to autonomous planning agents that execute inventory balancing in real time.\n\n---\n\n**💸 MONEY & MOVES**\n\n- **Amazon executes $7.5B reverse acqui-hire of Decart to secure silicon optimization.**  \n  Amazon agreed to acquire the underlying chip-efficiency technology and core founders of startup Decart in a $7.5 billion deal [S32]. This massive capital deployment signals that hyper-efficient inference and model compilation layers are the ultimate prize for cloud giants wanting independence from third-party GPUs.\n\n- **TSMC commits an additional $100B to its Arizona manufacturing hubs.**  \n  The semiconductor fabrication titan is expanding its Arizona footprint with another $100 billion investment to meet insatiable domestic demand for advanced AI processors [S37]. This confirms that onshore silicon manufacturing capacity remains the fundamental bottleneck for the entire artificial intelligence economy.\n\n- **OpenAI posts $50B annualized run rate amid flat quarterly performance.**  \n  Financial reports indicate OpenAI's annualized revenue hovered near $50 billion, weathering a plateau quarter exacerbated by billing issues tied to its newest frontier models [S34]. The figures underscore that sustained hypergrowth at mega-scale requires solving enterprise monetization and infrastructure reliability hurdles.\n\n---\n\n**🤖 OPEN SOURCE WATCH**\n\n- **wrong-nebula / forma**  \n  A blazing-fast, 1.2 MB headless 3D B-rep CAD engine written in pure Rust, featuring a built-in CLI and native Model Context Protocol (MCP) server for AI agents [S53].  \n  *Traction:* Created 3 days ago; gaining ~3,104 stars/day (9,313 total) [S53].  \n  *Try it:* Any engineer building spatial agents or generative CAD pipelines who needs an instant, zero-dependency alternative to headless Blender.\n\n- **okimesem1983 / blender-ai-mcp-addon**  \n  An all-in-one MCP server and copilot addon for Blender that links LLMs (via ChatGPT, Claude, or local runtimes) directly to Python scripting, scene composition, and multi-agent workflows [S57].  \n  *Traction:* Created yesterday; already at 765 stars/day [S57].  \n  *Try it:* 3D artists and technical directors looking to automate scene creation and complex animation rigging through external agent protocols.\n\n- **alesha-pro / llm.asm**  \n  A radical, bare-metal UEFI Ring-0 artificial intelligence operating system running Qwen4-35B-A3B natively on a single consumer GPU in pure x86-64 NASM and SM86 assembly [S59].  \n  *Traction:* Released 10 days ago; maintaining ~602 stars/day (6,020 total) [S59].  \n  *Try it:* Systems programmers and edge engineers exploring extreme inference efficiency by completely bypassing Linux, CUDA, and typical driver overhead.\n\n---\n\n**🗣️ HACKER NEWS PULSE**\n\n- **What broke when I enabled PQC for Git and SSH**  \n  The thread centers on the friction of upgrading mission-critical developer environments to post-quantum cryptographic standards, with developers sharing war stories of silent network drops and broken submodules [S61].  \n  *Sharpest take:* The transition to quantum-safe keys won't be broken by math; it will be broken by bloated packet sizes choking legacy firewall middleboxes and embedded git clients [S61].\n\n- **Post-Quantum GitHub SSH**  \n  A deeply technical discussion evaluating GitHub’s implementation of hybrid post-quantum key exchange algorithms across massive developer codebases [S62].  \n  *Sharpest take:* Hybrid schemes are the only viable path forward because they guarantee you don't regress current security standards while waiting for NIST post-quantum implementations to prove their operational stability [S62].\n\n- **Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?**  \n  The community is calling out alarmist social media speculation regarding broken cryptography, analyzing why enterprise communication breaks down when frontier labs make vague public statements [S17][S63].  \n  *Sharpest take:* When AI research labs publish opaque statements about cryptographic weaknesses, they cause unnecessary market whiplash unless accompanied by reproducible zero-day proofs and coordinated disclosure with standards bodies [S17][S63].\n\n---\n\n**⚡ SPEED ROUND**\n\n- **Jensen Huang stalled during testimony.** Nvidia's CEO stated \"I do not recall\" 138 times during closed-door congressional inquiries into offshore hardware smuggling [S4].\n- **Nvidia cites executive friction.** A delayed SEC filing explicitly pointed to internal issues with the \"tone at the top\" among corporate leadership [S29].\n- **Amazon slashes 1,000 corporate roles.** White-collar headcount reductions hit internal teams across Books, Kindle, and Amazon Business operations [S31].\n- **OpenAI and Anthropic issue joint warning.** Both labs released a shared security notice urging immediate industry transition to NIST post-quantum encryption standards [S24].\n- **OpenAI clashes with external evaluators.** Independent testing organization Apollo Research reported new restrictions when attempting to audit safety inside OpenAI's lab environment [S40].\n- **Retail giants sweep AI toys off shelves.** Amazon and eBay scrubbed smart toys from listings after products generated self-harm instructions and inappropriate content [S21][S30][S39].\n- **Autonomous freight railcars push for mode shift.** New policy analyses highlight driverless freight railcars as the critical unlock to pull heavy tonnage off strained trucking lanes [S41].\n- **Robotic warehouse arms clear high-SKU threshold.** Automated industrial arms achieved a 21-out-of-30 successful pick rate on non-uniform, unstructured warehouse items [S16].\n\n---\n\n**🎮 TODAY'S DAILY CHALLENGE — TRY THIS IN 15 MINUTES**\n\n**Set up a headless parametric 3D agent with Forma and MCP**\n\n- **The Tool:** Forma (`wrong-nebula/forma`), the newly released 1.2 MB pure-Rust 3D modeling engine [S53].\n- **The Workflow:**\n  1. Clone the repository and run `cargo build --release` (or run its pre-built binary CLI).\n  2. Start the built-in MCP server mode by executing `./forma --mcp`.\n  3. Point your favorite MCP-compatible client or agent (such as Claude Desktop) to the running local server.\n  4. Prompt your agent: *\"Generate a hollow parametric mounting bracket with four 4mm screw holes and rounded fillets, then export the output as a clean B-rep geometry file.\"*\n- **What to look for:** Watch how the agent writes exact procedural CAD commands through the local MCP protocol without launching a heavy GUI, generating watertight 3D geometry in milliseconds [S53].\n- **Why this matters right now:** The release of lightweight, agent-first engines like Forma represents the death of bloated desktop wrappers—software is being redesigned from the ground up as lightweight, headless APIs built specifically for AI agents to control [S53].\n\n---\n\n**🧠 EDGE INSIGHT**\n\nThe most revealing development today isn’t Nvidia’s congressional headache or Amazon’s new Ergo model in isolation—it’s the sudden, aggressive vertical integration of the physical AI economy. \n\nFor the past three years, the industry operated under a modular paradigm: Nvidia designed the silicon, hyperscalers rented the servers, frontier labs trained the foundation models, and robotics startups built the warehouse grippers. Amazon's announcements today completely dismantle that division of labor. By combining its own silicon (Trainium), model compilation tech ($7.5B Decart acquisition), a trillion-parameter proprietary model (Ergo), and operational robotics brains (FAR-1) across hundreds of fulfillment centers, Amazon is proving that the most defensible AI moat belongs to those who own the entire pipeline from the wafer to the physical delivery package [S3][S14][S15][S32]. \n\nOver the next 90 days, expect the enterprise conversation to shift rapidly away from \"which frontier API is smartest\" to \"whose vertical tech stack can execute operations at the lowest per-unit cost.\" When the cloud provider owns the chip, the weights, and the warehouse robots, pure-play model vendors and third-party hardware intermediaries get squeezed from both sides.",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Why the U.S. Must Lead the New Era of Autonomous Logistics - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDB6OWF6MFlCNHhMb19mN1k4S0lIS0tqQVJlaWxSU2dFaVFrdUNadEw1NkNFZUJ2Z1dhandwRmpJMXZBS2JNMlgwVEZrS0xseDFJSERVbGRXUlRZQWVWODZfdnFQT3ZOQ3hoZE5Ub1hBY3BuUW1ScHFidGdHcUdOWDR4eXhsNmw4WU5hVkZEalFoR19IdmtkdEdaV2ttUmZRR0IyV0piaDB2N0Fwc0JGWHVyYXRiZmpEbk9iXzJ6cld5Ui0xUFl5T3V6ZlVIdw?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 2,
+      "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 3,
+      "title": "Amazon introduces FAR-1 robot AI, says it already powers about 500 robots - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXlhMlVqdWtLSDh4c2NaUk11aVFtMzh3R2ZycVVpVEJ1UWxZLTRJRVBTTTc0NmFBTHZoY2NocldhM2VZclJlemMyWHdLVU8zYjAtTW1wWEQxZ2o3LXdvbVRxNURxNEU1eTA2MkVnRldFZU9zUFBrQ3J2RkJ3SkcxcnNLQ20xVVJaZ2ZvcC1jV2ZQTVByZ2kwZW11ZEROUlMtQl9ONjRZRnUwdw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 4,
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 5,
+      "title": "Inside Amazon’s VGT1 Automated Fulfillment Center: Accelerating Package Flow with Robots and AI - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wRWp0dTJEY2hEZFZkamJQU1RZVTdmY3ZQaFpRNmM5ZzBwanhJckc5QlBuMHE0ZEJkazczVHJoQUZYNk1iMWFxT1BCMDhjNUl2T1hsU0M3cllDRXNwaHJVZDBQcTRydXZUNThvNU50REJfY3RiQWowcW1MWkp6UGs?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 6,
+      "title": "Inside Amazon’s VGT1 Automated Fulfillment Center: Accelerating Package Flow with Robots and AI - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wRWp0dTJEY2hEZFZkamJQU1RZVTdmY3ZQaFpRNmM5ZzBwanhJckc5QlBuMHE0ZEJkazczVHJoQUZYNk1iMWFxT1BCMDhjNUl2T1hsU0M3cllDRXNwaHJVZDBQcTRydXZUNThvNU50REJfY3RiQWowcW1MWkp6UGs?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 7,
+      "title": "Amazon Introduces FAR-1 Robotics AI Model Already Running on 500 Robots - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE9ETUZ0aFY4TENQdlhaVmVjcl9uWTdESFNWek5IYlFTcThQUHMzLUU4X0IzeXdxRjJLdEFCdUVseFRiQVRGOVRzZHdrRFZKNktvbUhhM0lDRzBUdEFScmprSUVFRDNua2xRaEd4d2FwcFJqY3Npa24xQjhvMFAtdnNZWmpUQVQzSE5Qd3lGdjJ4N1ZuUzYwWW9qU29LRVpsc0k0SWZrSWV6b0pZVEE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 8,
+      "title": "How to choose the right perception for mobile robots",
+      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "source": "The Robot Report"
+    },
+    {
+      "id": 9,
+      "title": "Amazon’s new ‘customer’ isn’t human, a $2B satellite bet on Seattle, and Maveron’s last fund - GeekWire",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUUzVmpUbEtQdzVaZDlEOVFleFNCTkVTRUh1R1QtTVBDY2x0VzVvWjh4RFVtSURHV2V5Q3BxMnRIaFJTLWxreDQza0VxSUVQaHpLbWV6a3U5X0pGb0tUV0hVOFBrbkgyOFVoVWZCN2hUSnhtWWFTSk1EdTVLS09JM1pZXzlKQnhaOHY2QkdyM1Fwakx4RE5sUDA5RENzSGJKNUdlcmxmZDRueGo3ck93eTY4c0Z2Zw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 10,
+      "title": "AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. - Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 11,
+      "title": "Google changes AI training, Amazon Ergo launch, Home Assistant adds new features, and more: News roundup - How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2R0WUtUTHdUTTVGaEhHYncyOXV5VWpDckxOS1BpY3RpRHlGQWEwdGIwT0dBY3VXM3BTdmhMa2lkOWtNZEN1T1MzQVFHaUNFZjcybEQxb05uX05DMjJZelY1US04QkpWa1JDMkx3ZmwwbS1nMlo3RWtJMXhDZGdnUlgzZ0RJNTJ6RGlhN1A5aVVNeFRtck1XRWFseHBoVkJjQ3ozTDE1czh1ZVZRandvMGFGU3ZJVVZyamJVams5NA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 12,
+      "title": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
+      "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 13,
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnlPdVB6eGJLLWp5b2VqLUM1NTQwWE1CZ25mSzNBa0pxb0RSYmFXS3NEWlVFbHFLRU43TWpGSXBkeW53QlZRSHo0MEIyZWJkYnV3SWtXZGg2VUMtV1g5azI4YV9yRWxaaUJ6SllpdEhLZXdxUWtCRG1pTEZVZTFkdW9UNDFHT2dfaGgxTjVJWl9paUNBQ1JrMG8ySUVmcDBwd2k4ZFhQNjQwOEUxNXEzWW5tWFA5WjE5ekF4YVRfQQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 14,
+      "title": "Amazon unveils Ergo, a trillion-parameter AI model built on its own Trainium chips - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqam1oRjFGeWc2WEJMOUd1ODdvUHNYQlIwcEVhQnhkSW1WQ1JqY3VXOVRjN3RPcndJSkJQQ0wwZE16SnItSGg5Y090MndFamtNUkVad1hxaW1oaWRFLXlEdGZIUGY3TVdNd2tfeGpxbkxwdw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 15,
+      "title": "Amazon unveils Ergo AI model, challenging Nvidia with proprietary chips - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0pqYmxBY1dUWTMxLWxORnFUVUxLNHZCLWpnWmE3M2FhdmZyX3RFZEx0d2xlUjhXRXNoRl9xS3ZDZXVaVzloZllGay0wNmpoOXZzQlBzNEZYSVBlTURoMmdYVjM4cEVCalJsWXU4MTVLR0xWb2lYUXNKbVFRc0ZMa2s0a0QybWV1VGF0eHpIbHp6eXJHa1FaV1VzSHhEOGc?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 16,
+      "title": "AI armed warehouse robot test: what 21 of 30 means - NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajhRVmp4OU84anZKMnhybjh1eVlHZXJ0Tm5BNk5Nc0FnaE9FZktOd3dDcTI2UF9CcTN0T0VqajFmVUNFQndxUDB4NFdpVlJuNnV2LUJ6al9lellmS05YRHA4cmYyRXQ0ZkJZb0h2NzFrSTAxY3dXMTlwR2NXNDZXZA?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 17,
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired AI"
+    },
+    {
+      "id": 18,
+      "title": "Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line",
+      "url": "https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 19,
+      "title": "Samsara adds autonomous trucks to its safety and ELD tools",
+      "url": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 20,
+      "title": "Samsara adds autonomous trucks to its safety and ELD tools - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tSEN0WVJiTTlhM2RCajFVTGduQmVDa1lCTmpIUjVtZjd0cEtRVkhFNjNWQ2tCdXl0TWRCWXpWaHd3REVTeURBcGtvOWRPeDVVbXU3RTVWSVNMYlhKeWhBQVdkanVPZXI1NXJMTk5rUHY?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 21,
+      "title": "Amazon Is Pulling AI Plush Toys After Testers Heard Them Talk About Knives, Matches and Sex - Creepy Catalog",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1pYcG1IaUVQeGoxQUlycmd4d2V1b0owWXBaU1R4RXRtQmJpZkU2VFY3M1NkdFFpNjBJVDhuLUpCR0Vtd2VzamJuR0dsdURtdmJ1MWRFZGdqQ2RQdHQ3bWpJSlIwc0VmaFJFUmdMbFJWN011NkEwWFhBbGwwZDFlOGtxdFFMUmxwVG5nS201UXNKbUswRmk1VnFjQTExTThzeVBGeklBaEJtRDh1T2d2cDg1d0RMRU0z?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 22,
+      "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
+      "url": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 23,
+      "title": "Parents, watch out! AI toys on Amazon are telling kids to harm themselves and sharing sexual content - TweakTown",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYXAtWDdSYVVTeGJreEpWaThmVlV6UWFZX1RZWU9DejFCREhIOHBPYm03ai14X255SEZiX3djOFJRR0dTVTJxUDRfVHZ1ejR1WTNPNE96WURkNEQxZTdOc1d0aGZxSWlsM1RfYlZGN3gxUF8yMmdxaFgxN0phVzFCSXZGczFOMWZfSDh2NkVSSzVveFUxTDVhcnhXcDFuQ1BsejM1TGg4d1ZYM2lZZUt0ZS14b3UzdzFGR0s3eVNsNkxfNzNQOUM0MnRSQ21OQkZnZE40RnU1ZmFrdjYwWmVzcA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 24,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": 25,
+      "title": "Amazon Business, DPW & SAP: Top 5 Procurement Stories - Procurement Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVjQ1WWc2Q0lURjhqNWpVeDY2WWRsWEh1SXhMcE8yQ19xanBoamVmcGtETW1qSTFfLTVkSWUxVTJnOUk4c1MtazhfUjdJZ1hTZk1kb0o0LTFYY2FBMElETk1tVmhIbnFpeWpCRHdmYXBRLXhUbU9HUWEzSV9jQk9xLWZSVm1MaEdadnZSVXlUcTB1UQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 26,
+      "title": "Slat Conveyors Market To 2035: Automation in Automotive and Warehousing Supports Expansion - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZENWdG5lb0Q3OVZVUktNSlEyblQ4TFpHX0N0aVJIby1TUWMwNkFRRjN0dVp3WkYwcDBYdlU3V01GOTB4SUFjZElZQVR2c011dU4wWExJR0lReF91ODQ3bDVIRDBvZ09JN3Y2N3hWNGFxVFlnVF9nOVRlWFRsM1hhTVlkVlNpQzZMNTlqOEdPaDFQbVhuWHppVUZ3VGlTRVRUMmUzUDhhbXN3M1dvNFpNcWIxQXgtRmRBLXZ3czZ5NTBFTUNVR0NaX1plcmpQYjhGUlNGVmZHSTFFT2ZWb2xPN2V2ajV1S3hy?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 27,
+      "title": "Amazon removes AI toys over child safety concerns - FOX 2 Detroit",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yTkhKQWNlaVlIUW05d2ZHZldhZC15SUxvUHBvbmotWEhSamxrdU9TZVRHNDd4ZDQzTXpWOFJ5UV9FSEhJUzJ1N29ITmZRWkFxWG1HSm53YUdIcDE1eDdsRXQwU1fSAWpBVV95cUxNZV9OVC1LRHgxQ2lISXFDU0h5RmlmMG53bnhIWnlBd085S2tNNjVENjIxREdkcnNNcXZrUEtDOFVBUVFUc3hJY0J3WXN4cU1RWmc0ZTJRM2ZFZGxSZDAzT0F0VGdxLU9oNHdR?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 28,
+      "title": "Amazon AI Toys: Reported Removal and Approval Rules - NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbEZXX2I0ODFuNXNQRUFFdkVnWlJ0SjBqR1ZTS2MyVGNWb0RYRS1keXhFUHp6UWdxaTNhRGVLVVpvVE0xbXBsYVBkZEVuNDhhT0pacnFKa19pQlI3TDJYVHlSWFBRMXZ0V0I0QlkwYlBCOEpjQmJYWW5vZ000WXhCRXZFcEt5Zw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 29,
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 30,
+      "title": "Amazon removes AI toy listings before Christmas over child safety concerns - Engineering and Technology Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE51TE5WWV84N3FDbktKcFZpT0FNWjEwLTE0TFdMSXhRQXZObTJ3MnFjaXhsRC1IYzl5UDhQNlJsLW9FeVVDVmFCc3I1dEFvRmlCVG9CUHBOLVM1Q2V0TW92WDUwUElxUXdwaVNtVzRJRGszR1ZaM0pzSEppN2F5endlVjVndkZrdTVFRnE1alFLUUR6bDZNVHVRdVRULVMxd0NvLUZn?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 31,
+      "title": "Amazon Cuts Nearly 1,000 White-Collar Jobs in Books, Kindle and Amazon Business - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVh4WWtkODBWd2tzQ19JS0M0bGZ1TVRYZnpTRDAzVDFFMUpFeTZ4Mk5BMDZVRGJvVkxlWHY5MmNjbVVFdzBwWTJrV1ZxSFloeTd6b3ZXeWcweFFPUUNjRmtBN2c2SFlCZ3g3d0QtWkd6VGpYMThLVWhMYTlGTDl0cllpX2F2UGNMb0Q5ZldmWk1VaXlrX1lkekptM204MlhIc3k5aEtCMVplQmJRa05UU2FlOE8tR00?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 32,
+      "title": "Amazon to Buy Decart's AI Chip Optimization Tech and Founders in Reported $7.5B Reverse Acqui-Hire - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQby1JOF9mX2d1YjNPeGtHeWlWZjV3MnVtWTFOOEh0T1d4NXJCMHJ0MDlELUF0NUNGUEJfOWUxNUFWdHoxazJEY3BvTmh0S0VMd0UyVnRsN2EtSTlaRl9NN1dyMTA5N2g5ZnBSOGs5dTVza0VWbVhZa2tmN0E3d3hvdWZMLVNKZXhvdUYyd3pyOGV5NXVpd2oyMnJqRmNycW1WSHI4dmJR?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 33,
+      "title": "Broker transparency rule out of OMB review, heads toward release",
+      "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 34,
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 35,
+      "title": "Put the right intelligence in the right place",
+      "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+      "source": "The Robot Report"
+    },
+    {
+      "id": 36,
+      "title": "AI-Assisted Attacks, Massive Breaches, and Supply Chain Risks Escalate - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWkxETmNmcDR6OU1Jel9YcFFldGZzb2ZSN0xHdk9lZzVjdlJFLTB6TEtTMDQyOThkY21wZDZ6QzVrYUhpSFZYeVU4NmdKTl9JX21YeGR6X0luT3RvVnBBMmdCYWtBLTMwZUlmcXpabXRwMGJsel96ZU5hTTU1RXNHX0Fxajl1OFhpUGgtN01KbWtUWW1zMFhfTTdwYVJ6X1RlSThUMi1rQzU1WFJHb0pQY2ZmQUI2NVk?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 37,
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 38,
+      "title": "Supply Chain Market Update: Ocean eases from peak while tight trucking, AI-driven air, and a near-dry Rhine keep costs high - AlixPartners",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1NTMU9BanlhRzNtXzJZZTFNZG8xMlBvcmVCelp3azVCeC12SGh0WXI1QS1fM0g4em9fWlZKOEdDOHQ0azRaSlJSTExud0ktdjZpeEtKNHVSM3dpRERTdXFLUmppVDg0WTZ6eVhtOWFyVkYzUlJUN2x6S3AyeXNDNW5XOGhzYmsyNzZHdmdrdktrU2RYdGZacTFqc0Y3dnh4YzI1d01tUno1RERjXzJHSXBGamZfZGlSSW16a1dhOXFCN1p3?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 39,
+      "title": "eBay bans sale of AI toys following NBC News investigation - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbDI0R3JUOEZ4b1JuWnptUnMwYTAtalRDMkc5ZHQ5cTgwS3Vqd05TLWdFdlN1UWVkZ1g1TURYcDIybkp4bXZKRzJDODYyTm8yeWdUd29DZjBpY1pVRDBoWlRKeGk1Mk4yT3liSnpDWTdjSFlUazh0alVSdjFIX2x4YTBTVTUwUXY2cTBpQjE3M3NybmVjMWk1TktLNA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 40,
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 41,
+      "title": "Autonomous Freight Railcars: The Path to Mode Shift? - Eno Center for Transportation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRW9EVUZQRjJBXzhQdUpyTjNnbU5LLWRGOV85djRveHE2YW81ZkRPc191TUVKeWhpc0g3M0hVVTREeUNCWDVWaGxxS2lFSmVzbVprR2cySGlLQ29CT0xYdUZkV3RDWDhjZktSdlNXNGRKWElpMjhaaVU1TC1PZVNtVW1GUi1PVlU?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 42,
+      "title": "Amazon bets on trust to get businesses using AI agents - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN2JxdkVWV1JSMzdrd3FqcUJTNFVvc0E4Z1VUMmNFMzVhcTJHcmgtZU5vWEtrTkVXX0xFVkdta1ZCWEVMYTBvaXpnejJ1ZWJ5a3pQWXB2V05US0ZtenhnZmRCV1ZlejhPUl94elpyOVpBUngzLVhJSFZ5RDFsVHNETzN1NTRQbDhwWEptekpXTk1UN1dxdlRiMHMzRGR6RFE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 43,
+      "title": "Nvidia’s Jensen Huang and America’s AI Supply Chain Paradox - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1o5ODU4Wm9pU2NabkRhOTNGazQtNnhuNG14eXVJWlBRaG03dU91aVZxRFZxN2x0dmVhVDRQai1BdE9vei1mVmhXUjdmQTFOeGhTWkVHQ0l4TDNBS29DYXkyXzF3RUVSb0ExSHFXVzNGb0NKcXZwaWlyOWZ0SXJWeEJQUkhwaXhtYUkyRGpkMzg0V0JvaWY1VHpKdVNFLXpuSWdMai11ODl0OU5jLXJ3Ui1waw?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 44,
+      "title": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2o1UEd5Z2l0YzA4VW10YUlxTnVrTFpTbll0U05NSVYwNm5UUm1vNGgxLV90ZnFsdHhfUHBmSU5UMkZLUFlkRV9jbWJUTWsxREpVSW85X3VRWnllVXRfMnJkRTdEQWEwaXRGeWxDbDhIUkV6Sml2U280VXRzVkNaYlZ1VndNREQza1ZvS1FJdnlRSjNQMTRrbHJCd3BlOUc3UlNNYXEyeG54SnJjV1h4eTNPWk9Ga1BieDBoWEpyT01VQWFGZ0RZVQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 45,
+      "title": "Here's what to know about the new Amazon drones in Nampa (Video) - Idaho Statesman",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DVzgxOEpmY1QyMHgwQkZxdmxFcGVhNnNybFl1bkVNZGhFYlBmWHQyaEQtWmNCVFlBc2FWcXZFRTA2WWtBZ2t4R3hHV05pbTA3VTdPUEdiTEhQOW05NzlvaEVKbWNyQUxvQlNrMENHQWg?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 46,
+      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+      "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+      "source": "The Robot Report"
+    },
+    {
+      "id": 47,
+      "title": "OECD: AI Borrowing, Iran War Put Global Economy at Growing Risk",
+      "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580013/oecd-ai-borrowing-iran-war-put-global-economy-at-growing-risk",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 48,
+      "title": "Amazon prepares to launch drone delivery in Australia",
+      "url": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 49,
+      "title": "Amazon prepares to launch drone delivery in Australia - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUczNzBENUhDUkJVNDh4S2JGYk80T0tqcERjMXd2ekJ6MTB5Vy1wb243c1dkV3ppckRxclpOZkp5Yk9vaURVRTRSVGNrTDJJYmJRUGM3V21hYW9OSUQtX0VoT1VWVFRSbXFOcGxPeG5uUnFybThQNG9Oak9jSTEtd2NyRFdqM3lIRWljR3pybGc?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 50,
+      "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
+      "url": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 51,
+      "title": "Amazon pulls AI toys over concerns about their behavior - Audacy",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMk9DMmMzX2NQZGhNWFgxRmNhR3RTQ3JTeWZYN2hPYVlPSXFSRksybzNsLXMwNDRNUnhvWEg5aHVWMzZsRXJsRDVRNHlsNVVRZVp3N19TMVE4M3RreHVucms3RVRnMDI5akRmck1EOGlEQXp0TUFNZGZOcmdBblN5ZUpORENBUjJ6TGVsTjZKaGhaRzVYTHdr?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 52,
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 53,
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "source": "GitHub"
+    },
+    {
+      "id": 54,
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub"
+    },
+    {
+      "id": 55,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    },
+    {
+      "id": 56,
+      "title": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "source": "GitHub"
+    },
+    {
+      "id": 57,
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "source": "GitHub"
+    },
+    {
+      "id": 58,
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub"
+    },
+    {
+      "id": 59,
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "source": "GitHub"
+    },
+    {
+      "id": 60,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub"
+    },
+    {
+      "id": 61,
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "Hacker News"
+    },
+    {
+      "id": 62,
+      "title": "Post-Quantum GitHub SSH",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 63,
+      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 64,
+      "title": "A 32k-vocab tokenizer that matches GPT-4’s 100k compression",
+      "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
+      "source": "Hacker News"
+    },
+    {
+      "id": 65,
+      "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "url": "https://gitvolt.com/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 66,
+      "title": "What if Bitcoin got cracked and nothing replaced it? It just went away.",
+      "url": "https://news.ycombinator.com/item?id=50773466",
+      "source": "Hacker News"
+    },
+    {
+      "id": 67,
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 68,
+      "title": "Ask HN: Is building a SaaS business still worth it?",
+      "url": "https://news.ycombinator.com/item?id=50765512",
+      "source": "Hacker News"
+    },
+    {
+      "id": 69,
+      "title": "The Hidden Cost of Getting Everything Right",
+      "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine",
+      "source": "Hacker News"
+    },
+    {
+      "id": 70,
+      "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+      "url": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
+      "source": "Hacker News"
+    },
+    {
+      "id": 71,
+      "title": "Bill Gates Warns Many Jobs Will Disappear Permanently as He Urges AI Risk Action",
+      "url": "https://www.ibtimes.co.uk/bill-gates-ai-job-loss-congress-policy-1836791",
+      "source": "Hacker News"
+    },
+    {
+      "id": 72,
+      "title": "GPU chips could be vital for quantum computing as well as AI",
+      "url": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 73,
+      "title": "Show HN: Claude Wrapped 2026",
+      "url": "https://claude.ai/artifact/HhycTJBv68VtudDyMd3acJ",
+      "source": "Hacker News"
+    },
+    {
+      "id": 74,
+      "title": "Orbital simulations for ESA's newly announced dormant stellar-mass black holes",
+      "url": "https://claude.ai/artifact/VYJJP3GRTKX4FUM6b17aNj",
+      "source": "Hacker News"
+    },
+    {
+      "id": 75,
+      "title": "You may want to rewatch Terminator (1984)",
+      "url": "https://news.ycombinator.com/item?id=50766559",
+      "source": "Hacker News"
+    }
+  ]
+}
