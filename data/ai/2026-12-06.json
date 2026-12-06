@@ -1,0 +1,309 @@
+{
+  "feed": "ai",
+  "feed_name": "AI Insider",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T18:23:31.523996+00:00",
+  "raw_text": "---\n\n**🔥 THE BIG STORY**\n\nAmazon has mounted a direct assault on the AI hardware and model landscape, launching frontier-grade open-weight models that run natively on its custom Trainium chips [S5][S20][S21]. By pairing purpose-built models like the Ergo coding engine and the Chronos-3 forecasting architecture directly with proprietary silicon, AWS is demonstrating that enterprise AI workloads can effectively sidestep the Nvidia hardware tax [S5][S8][S17]. Meanwhile, unexpected joint defensive posturing from OpenAI and Anthropic over emerging cryptographic vulnerabilities underscores how frontier model security is becoming an urgent matter of national critical infrastructure [S25]. The implication most operators are missing: cloud providers are no longer just landlords for GPU clusters—they are vertically integrating silicon and open-weight models to make proprietary infrastructure the true moat [S5][S22].\n\n---\n\n**🛠️ TOOL DROPS & UPDATES**\n\n- **Google Gemini API unlocks runtime mid-conversation system prompt updates.**  \n  Developers can now dynamically alter system instructions and agent constraints within active sessions without resetting context memory or restarting conversations [S39].  \n  *Who cares and why:* Agent engineers building complex multi-step pipelines who need models to change operational personas on the fly without paying token-reloading latency penalties [S39].\n\n- **Amazon Ergo debuts as an open-weights coding powerhouse on AWS silicon.**  \n  Amazon launched Ergo, an open-weights model fine-tuned for enterprise software engineering and optimized specifically for AWS Trainium infrastructure [S7][S8][S20].  \n  *Who cares and why:* Engineering leaders looking to slash inference spend by running frontier-grade code assistance directly on dedicated AWS silicon without closed-source API lock-in [S8][S20].\n\n- **Amazon ships Chronos-3 for text-guided time-series forecasting.**  \n  The newly released 1.5-billion-parameter foundation model enables operators to steer quantitative time-series projections using natural language context prompts [S17].  \n  *Who cares and why:* Data scientists and supply chain planners who want to feed unstructured qualitative factors—like promotions or macro disruptions—directly into mathematical demand curves [S17].\n\n- **Google rolls out Gemini 4 Live for ultra-low-latency interactions.**  \n  Google expanded its production model portfolio this week with the general release of Gemini 4 Live, targeting multimodal real-time response loops [S7].  \n  *Who cares and why:* Product teams building live voice, screen-sharing, and interactive consumer interfaces that demand immediate conversational response times [S7].\n\n---\n\n**🎯 USE CASE SPOTLIGHT — BY ROLE**\n\n- **📣 Product Marketer**\n  - **Audit commercial creative assets for anti-AI platform crackdowns.**  \n    With Tidal scrubbing 29 million synthetic tracks and YouTube cutting off subscription payouts for purely AI-generated audio, marketing teams must audit campaign soundtracks to guarantee assets use human-assisted or licensed compositions rather than fully synthetic output [S12][S27].\n\n- **📋 Product Manager**\n  - **Implement subscription pooling fallbacks to eliminate agent rate-limit churn.**  \n    Leverage multi-plan pooling patterns (as popularized by the open-source Magpie framework) to design redundancy layers across Claude, ChatGPT, and coding models, preventing mission-critical internal tools from stalling during API outages [S32].\n\n- **🎨 Designer (UI/UX)**\n  - **Automate 3D scene mockups using lightweight MCP geometry engines.**  \n    Connect design tools to autonomous 3D servers using tools like Forma or Blender MCP bridges, allowing natural language prompts to programmatically generate B-rep geometry and rapid spatial blockouts [S28][S31].\n\n- **📸 Photographer**\n  - **Harden asset provenance against over-aggressive synthetic detection tools.**  \n    Because commercial detection vendors like Pangram acknowledge AI detectors are fundamentally fallible, photographers delivering commercial work must preserve complete camera EXIF data and cryptographic authenticity chains to avoid false platform strikes [S4].\n\n- **🎬 Videographer & Filmmaker**\n  - **Generate parametric pre-visualization environments via headless DCC pipelines.**  \n    Integrate headless Blender MCP tools to translate shooting scripts directly into spatial 3D set blockouts and camera angle templates before loading production-heavy assets [S28][S31].\n\n- **📱 App Developer**\n  - **Build stateful multi-agent state machines with dynamic system instructions.**  \n    Use the new Gemini API mid-conversation updates to switch an agent's identity from intake triage to technical execution within a single thread, simplifying runtime orchestration [S39].\n\n---\n\n**🔬 FROM THE LABS**\n\n- **Shared GPU co-location proves inference and training can run simultaneously.**  \n  Engineers demonstrated using NVIDIA Multi-Process Service (MPS) to co-locate active LLM inference (running Qwen3.8-27B) alongside a heavy Vision Transformer (ViT) training workload on four L40S GPUs [S6].  \n  *What it beat:* The standard industry practice of isolating training and inference into physically separate compute clusters, which leaves valuable compute idle during training data-loading pauses [S6].  \n  *Why it matters:* Yielding only a 1.8× latency hit on time-to-first-token and a 12.9% dip in training throughput, this setup allows internal platform teams to serve live production inference directly from active training clusters, slashing operational hardware costs over the next 6–12 months [S6].\n\n---\n\n**🚚 AI IN LOGISTICS & SUPPLY CHAIN**\n\n- **Amazon orchestrates 5,000 robots with packaging AI at Las Vegas mega-facility.**  \n  Amazon's Las Vegas fulfillment center has scaled to 5,000 coordinated warehouse robots guided by packaging AI algorithms, resulting in a 50% increase in inventory density and optimized carton packing [S23][S24]. For supply chain operators, this proves that multi-agent robotic coordination has moved past pilot programs into core production infrastructure to combat rising facility footprint costs [S23][S24].\n\n- **Amazon releases Chronos-3, enabling text-conditioned time-series forecasting.**  \n  The 1.5B parameter Chronos-3 model allows inventory analysts to guide numerical forecasting models with textual context—such as supplier delays or marketing events—directly inside time-series loops [S17]. This represents a breakthrough for demand planners trying to inject real-world context into rigid mathematical projections [S17].\n\n- **Cross-border freight pushes for binational digital customs integration.**  \n  New research proposes tearing down the digital wall along the U.S.–Mexico border with unified, automated customs inspection platforms to alleviate physical trucking congestion [S13]. Logistics tech teams building cross-border brokerage tools must prepare for unified data-exchange standards across international checkpoints [S13].\n\n- **Divergence between spot rates and tender rejections signals freight procurement shift.**  \n  Carriers and shippers are seeing an unprecedented structural decoupling between spot freight rates and rejection rates, signaling that automated procurement algorithms and shifting shipper routing guides are fundamentally disrupting classical pricing indices [S19].\n\n---\n\n**💸 MONEY & MOVES**\n\n- **Amazon challenges Nvidia's margins with Trainium-powered frontier models.**  \n  Amazon proved that its newly released models—including Ergo and Chronos-3—can train and deploy efficiently on its proprietary Trainium silicon rather than Nvidia accelerators [S5][S20][S21].  \n  *What this signals:* Hyperscalers are actively breaking the third-party GPU monopoly to recapture infrastructure gross margins [S5][S20].\n\n- **Streaming platforms coordinate aggressive commercial pushback against pure AI media.**  \n  Tidal announced it is scrubbing 29 million AI-generated songs and banning synthetic uploads, while YouTube is cutting off subscription pool payouts for fully synthetic music [S12][S27].  \n  *What this signals:* The commercial distribution spigot for zero-marginal-cost synthetic media is shutting down as consumer platforms protect rights-holder relationships [S12][S27].\n\n- **Enterprise security budgets pivot toward AI reverse-engineering defenses.**  \n  RevEng.AI highlighted increased capital interest in AI platforms that deconstruct binary executables to safeguard software supply chains against automated exploits [S16].  \n  *What this signals:* As code generation agents proliferate, enterprise venture dollars are shifting toward automated binary analysis and algorithmic verification [S16].\n\n---\n\n**🤖 OPEN SOURCE WATCH**\n\n- **wrong-nebula/forma**  \n  A 1.2 MB pure-Rust rewrite of headless Blender designed specifically for AI agents, packing a full 3D B-rep modeling engine, CLI, and MCP server [S28].  \n  *Traction:* Created 4 days ago (2026-12-02), gaining ~2,746 stars/day (10,985 total) [S28].  \n  *Who should try it:* Developers building spatial computing agents or CAD workflows who need lightweight 3D manipulation without loading bloated graphics suites [S28].\n\n- **okimesem1983/blender-ai-mcp-addon**  \n  An AI copilot and MCP server integration for Blender offering scene analysis, visual chat, and automated Python scripting that interfaces with ChatGPT, Claude, and Gemini [S31].  \n  *Traction:* Created 2 days ago (2026-12-04), gaining ~774 stars/day (1,548 total) [S31].  \n  *Who should try it:* Technical directors and 3D animators seeking to automate repetitive scene setups and shader authoring using local or frontier LLM agents [S31].\n\n- **alesha-pro/llm.asm**  \n  A bare-metal UEFI Ring-0 AI operating system that bypasses Linux, CUDA, and standard OS layers to run Qwen4-35B-A3B directly on an RTX 3090 at 150 tok/s in pure assembly [S33].  \n  *Traction:* Created Nov 25, 2026, gaining ~574 stars/day (6,318 total) [S33].  \n  *Who should try it:* High-performance systems programmers and edge engineers exploring maximum hardware efficiency beyond CUDA overhead [S33].\n\n---\n\n**🗣️ HACKER NEWS PULSE**\n\n- **Cryptography rumors are getting more specific** (247 points | 152 comments)  \n  *Thread vibe:* High technical tension as practitioners dissect potential mathematical vulnerabilities in public-key discrete logarithm cryptography [S36].  \n  *Sharpest take:* While frontier AI labs and federal agencies are actively coordinating on theoretical vulnerabilities, panic-deprecating current cryptographic algorithms before formal peer review is counterproductive [S25][S36].\n\n- **Mid-conversation system instructions in the Gemini API** (20 points | 3 comments)  \n  *Thread vibe:* Quiet enthusiasm from production developers who build stateful AI pipelines [S39].  \n  *Sharpest take:* Mutating system prompts mid-thread eliminates the memory overhead and latency of having to replay entire conversation transcripts into brand-new agent contexts [S39].\n\n- **Matching GPT-4's 100k tokenizer compression with a 32k vocabulary** (14 points | 0 comments)  \n  *Thread vibe:* Deep engineering interest in tokenization efficiency [S40].  \n  *Sharpest take:* Slashing vocabulary size to 32k while retaining the compression ratios of 100k tokenizers significantly shrinks embedding layer parameters, making local models much faster on edge hardware [S40].\n\n---\n\n**⚡ SPEED ROUND**\n\n- **OpenAI and Anthropic issue an unprecedented joint statement** clarifying that newly probed cryptographic attack vectors do not pose an immediate danger to national security infrastructure [S25].\n- **Tidal purges 29 million fully AI-generated tracks** and initiates an outright ban on synthetic music uploads across its entire streaming service [S12].\n- **YouTube withholds subscription payouts from pure AI audio**, allowing synthetic songs to exist on the platform but barring them from royalty sharing [S27].\n- **Amazon yanks eight AI-connected toy brands** from its store to comply with New York’s comprehensive five-year statutory ban [S18].\n- **Qwen4 and Gemini 4 Live officially roll out**, continuing rapid iteration across open-weight and proprietary multi-modal model lines [S7].\n- **The \"Forward Deployed Engineer\" surges as tech's fastest-growing role**, driven by startups embedding engineers directly with enterprise customers to deploy production AI agents [S9].\n- **Pangram's CEO warns against treating AI detection as infallible**, explicitly stating that algorithmic detectors cannot be relied upon with absolute certainty [S4].\n- **OpenRouter routes legacy API calls to modern models**, redirecting requests for older endpoints directly to GPT-4.1 mini and GPT-4o systems [S45].\n- **A2a-gateway delivers an ultra-fast Rust proxy** for Agent-to-Agent (A2A) and MCP 2.0 communication, processing nearly 1,000 RPS on just 13.5 MB of RAM [S41].\n\n---\n\n**🎮 TODAY'S DAILY CHALLENGE — TRY THIS IN 15 MINUTES**\n\n**Dynamically Swap an Agent's Operational Identity Mid-Thread via the Gemini API**\n\n- **Tool:** Google Gemini API",
+  "sources": [
+    {
+      "id": 1,
+      "title": "DJI Amazon Deals: A '6% Off' Mini 5 Pro Bundle Costs $201 More - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNmx5MWg0TW5GQ2p0YkI0Nk04TnNsZmkySzZGa1Fjd2pxa18tSlVmZlEwX0UtTjJNNWt0dWV6LXBwUGlQR29UQm96SWh5RGZCX3dEQ1lLNjhjTjRRWmhXeHo5QzZlaGlfZnBYaXBvQkRNVzk2V055UkhSeVFqaVdXVVlVS1U5WmZ3T1pnVG8zUjk1ajNhTTk0?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 2,
+      "title": "Give Cargo a Voice: Real-Time Supply Chain Visibility - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYVkxaUpyLVcwbG5YZ3M5S0tnQWx6UnZBSEVFTlhkaFhzQ1ZyakZsM05QNWZLMEN3b2x3X2lOVDFDSWdmVDZuZ0FLUnIycmxuZHhReVFQczFvZ29OeUd2SkFHV09qVWFCLXVtSERCMEFQRk1oWjkteHljeVhUbmpmSU9Hd1BNaFJPcEtRTlM2ckNvUXNELVNCSUx2a29lV1VjTzZLN01fRE1JMlpIVHFWSUtlWElNU09yWWdla2FKQUhOSm5Kc0p6LXNZRlU1czdUazVOTHEzUlNPOFRw?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 3,
+      "title": "'A little piece of junk from Amazon': 'SNL' spoofs holiday gift-giving — and where all that plastic ends up - GeekWire",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQndmbXQySkdOYU84S18yU0tWaTZVMzcxWkpSR3pDSXEtbUZvTnEzMjVSanlyRWZ2Wk1pQ1RPNExZVzNzalpFUFRJRmhpVnVnY3hMZy1rZ3F4V0dLWlNSSHRQaHhrMUNBemhKYjZuRjg2Zm4xcllwMlBVUTd0Y1ZjSlRYV0tWSzc0eS1RZVE0YUlyZFpNWnVLQVg4VVV3amVzWG01WFlfWTRscEdfRE9hSm5NXzZUWUxMUWxZdnhmQWFiMExxMWh3bDBpRQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 4,
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 5,
+      "title": "Amazon vs. Nvidia: Can Trainium Chips Threaten Nvidia's AI Dominance? - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGJTM2FDZjdvWXg5SnotWnQ1cEdfNThjM0hRanFfcmgwbVoxelliYzBiaEtCRThSeEdHdW4wcThPSEZxMTE4UVRrR21ndXVOZEdrVlJzZFBudDRHVVpkV1dGb3k0a1BXSlVpbUJqanJWNFdCaklFRFRrcGNXX2N5Y1lRMUtJeUtSZnU0R0R2blZCeFgwN25Ldmpn?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 6,
+      "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+      "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 7,
+      "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFHeEdNUlJ0Qm9VbE9oMUppVnNfQnF0QWQxbU9ZX1hzYnF1cWdZYjYtY1dNTTY0OTVBLVFFSC1LMFlYRDVxVG8tOG5XQzY0eUFYS0I5TmpkY2FCTGxVaW9HUUE0d0w4eDh0MlM2VExJRVhOWWRISl9kR2hFTHlWZnpYeXFiS1V4YktzUA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 8,
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaktic0FobUYzMS13dzFuMnVmNzFPaktMYVo4MGttanJHQVN4ZmhvSmNIRXlYUUpFLThvYVNCcnVLaDBVaHpPdFNwUV9oa2tvQk52d01VNEVOTVR3cUhZZnhYV2NsVFNSM0FQLW9IZTE1OFZkdjlUSFBOdHJCQm96emdjN0gxUG5YYmZwamxBcnZ1TzRjTVE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 9,
+      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 10,
+      "title": "‘We have to have jobs here’: Curley connects Seattle’s budget needs to Amazon’s satellite expansion - MyNorthwest.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YYUY1UXg5SGpnTEhKN3pzRWFjMnFqVC1xc2pRZ25PZ0poM0JCc1ZESElfcVN0OVlMQUhSU0xYUnhYamVIQnZQcXVUalN4d0pjNFpoSWY2Sm9CRXVuMTYxWUg5c0NEUl9r?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 11,
+      "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 12,
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired AI"
+    },
+    {
+      "id": 13,
+      "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 14,
+      "title": "The 30 Under 30 Alums Building An Anti-Amazon - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY3dTUXdjN3FzRENmdmFHWVNIX3hZS0FDcHV0aVU3VjNud1Fob0NyYmVjSXREZVU3bXEtR1YyR3hoU1VURnJxVENDa1FFaEh2bW0wZjU0QmJzd1JmaF9hWkVrUHpNV0lDbFRXSmdpdG80NDlNcGMtWmNIRjZTXzJsOHBKTVRaUzZ5SWJ2YkpiSk55V2VxNWZvVERGUXpwNkhITUpiNWRFU0ltSm8xQ1RJTGcwOG5NaU53Vmg5eHhZQnFJQQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 15,
+      "title": "The 30 Under 30 Alums Building An Anti-Amazon - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY3dTUXdjN3FzRENmdmFHWVNIX3hZS0FDcHV0aVU3VjNud1Fob0NyYmVjSXREZVU3bXEtR1YyR3hoU1VURnJxVENDa1FFaEh2bW0wZjU0QmJzd1JmaF9hWkVrUHpNV0lDbFRXSmdpdG80NDlNcGMtWmNIRjZTXzJsOHBKTVRaUzZ5SWJ2YkpiSk55V2VxNWZvVERGUXpwNkhITUpiNWRFU0ltSm8xQ1RJTGcwOG5NaU53Vmg5eHhZQnFJQQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 16,
+      "title": "RevEng.AI: Interview With Founder And CEO Dr. James Patrick-Evans About AI-Powered Reverse Engineering And Software Supply Chain Security - Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KQU1DWmR6YlJrUmtlMk1ia2hVVTNNRzktY3hubHBreXRFcXBlRDAxdklNdjNZR0psT1UzOHFFa3RfZTBJUVdHV1dXcWwwMVlsZ2pHWDhRS01wZTVMSVJIblVBVHJJeE1vZU5vRVBZckI3OS1PbTJSNTFB?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 17,
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text - MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTU9sOG9Fb3RQSVZoUjEtV2lUMFNnSjZJWnJ6aXVRS0ZDOHBIMlJMTTFPcjhHelNLZHRySHNqdEtQdTd1cGd2RXVEWGVTb3pVZEZsVUdXb2gxWUhXYW9HZXpYOTg3T0hOenB1QXlkbU1xOUg0WXZ2VDhKQzZaWEI1SVZQb3RRdGRQNzBXU2gwTdIBjwFBVV95cUxNTU9sOG9Fb3RQSVZoUjEtV2lUMFNnSjZJWnJ6aXVRS0ZDOHBIMlJMTTFPcjhHelNLZHRySHNqdEtQdTd1cGd2RXVEWGVTb3pVZEZsVUdXb2gxWUhXYW9HZXpYOTg3T0hOenB1QXlkbU1xOUg0WXZ2VDhKQzZaWEI1SVZQb3RRdGRQNzBXU2gwTQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 18,
+      "title": "Amazon Pulls 8 AI Toy Brands After New York’s 5-Year Ban - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdnBqQzNOMGp3eDhkRV9IY1daOWRBOHFYYXhUSV82YzFGaXJHOGpER0JIamZJbjBQNVFXa3BrRjZaOG9CcDkzekdURm1LV182ODVTMWVrLVpjZXY4TENzN09LcjkwdFBJbHh4N1VDQ1pBSFRiX281RkVhTnM4aHRRdGFBd0RXRkZFYk9JNGVTRkFuQWxf?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 19,
+      "title": "Spot and rejection rate separation suggests shipper strategy shift",
+      "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 20,
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXlhcEFSaEZDNi1MOXJTWXlOMWIyWHV0cUM3Z1NJZ3pQc1VrUnVtN1d3SXk2SGpoVjBtY0JFaFh6aUk4aUdSM21iS3VNcmw4U0dJdFA2QjJNYWJJNC1DTXlpWmlPZXF1ZnZuY1lpR0ZqX2ZKSmU2VmxSZmhHNXhpdVJZeExwNWNlaTBhY2VkRUtTbXNjRGdoU1RHVE0?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 21,
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 22,
+      "title": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI - RamaOnHealthcare",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHVFc1VqeExEaXR0dmVOZF9Gc2lZSldqXzZtdGEwUk9QMG5PVm83UWVpRmhNMFFfRThldnNSaEg1WHEtY1NXczN6U0N4Rms3NlBYd2YxQU1Ydi1VOTFKRW44aGlZdEgyUjJGdV9mVXdIdGF3UVJ5Zk5fMnhPaVQ4NzFoN1ZGM0xaQVMzNm41Q25zaGJlTXBTOVYyZ3ZhWlNNZmNGWmNZLTE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 23,
+      "title": "Inside Amazon's Las Vegas Fulfillment Center: 5,000 Robots, AI That Packs the Boxes, and 50% More Inventory - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NW8xR19VRWdid0ZlU0tMMmlUcGdwRkVCaUlmTFJQX29IR0dyUXhuem5iU1I0dGd2Mmw4RG5pVjZFRldJU09hZjBNU0E0TmxnQzVXS0ZhQ0wtblVYdGl1QV9ZOU5SZDRBeGphOUlNdGl4YUp1bEE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 24,
+      "title": "Amazon uses AI to coordinate robots and packaging at fulfillment center - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rR1BmZ2l1VnhFQzdQWVNJbXY1ZjhraFZTZ0Y3U25Db1g4alh5R1N1RER1b0VuR2pTMkRoRGQxOEVJa1BqYl9tTGFFWEFsZENKR0M5NFB1QXlJdU5lM0Zod2t3SHlzRUd1ZUdqUnlabEpqS1g1RkFBYWhR0gGOAUFVX3lxTFBSUHJudWNEN1YwTGxZU1NPVVQzaFlVUkRtTzJnempicGozdDZOcTgxSUhaYXhGTXBybERxbWhkb25KcF9QVEJmWGtSSllERVJYbF9xcnd1TWxXSl9JWEVyLTgxeThpbkJvNWI1R3pONU5lVkYxWkY3b0k5QXB1RFVLUE5vT3J4Q2hraVZnckE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 25,
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 26,
+      "title": "U.S. Farm Income Drops Nearly 15% Despite Surging Government Payments",
+      "url": "https://www.supplychainbrain.com/industries/food-beverage/article/16580117/us-farm-income-drops-nearly-15-despite-surging-government-payments",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 27,
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 28,
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "source": "GitHub"
+    },
+    {
+      "id": 29,
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub"
+    },
+    {
+      "id": 30,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    },
+    {
+      "id": 31,
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "source": "GitHub"
+    },
+    {
+      "id": 32,
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub"
+    },
+    {
+      "id": 33,
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "source": "GitHub"
+    },
+    {
+      "id": 34,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub"
+    },
+    {
+      "id": 35,
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "source": "GitHub"
+    },
+    {
+      "id": 36,
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 37,
+      "title": "I'm archiving the GTK bindings",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary",
+      "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+      "url": "https://github.com/csa7mdm/a2a-gateway",
+      "source": "Hacker News"
+    },
+    {
+      "id": 42,
+      "title": "The Future Is Getting Smarter. Why Aren't We Getting Freer?",
+      "url": "https://kardoslist.substack.com/p/the-future-is-getting-smarter-why",
+      "source": "Hacker News"
+    },
+    {
+      "id": 43,
+      "title": "Show HN: HimitsuObfuscator – Whitelist LLVM C++ Obfuscator Against AI/Reversers",
+      "url": "https://github.com/HimitsuShell/HimitsuObfuscator",
+      "source": "Hacker News"
+    },
+    {
+      "id": 44,
+      "title": "Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups",
+      "url": "https://github.com/aisyndicate-ch/victors-werkbank",
+      "source": "Hacker News"
+    },
+    {
+      "id": 45,
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "source": "Hacker News"
+    },
+    {
+      "id": 46,
+      "title": "Checking if \"GPTBot\" and \"ClaudeBot\" requests come from OpenAI and Anthropic",
+      "url": "https://llcrawler.com/reports/2026-11",
+      "source": "Hacker News"
+    },
+    {
+      "id": 47,
+      "title": "Antler: Role-based CLI and write-gated Claude Code plugin for Jira, PRs, and CI",
+      "url": "https://github.com/bppdddqqqq/antler",
+      "source": "Hacker News"
+    },
+    {
+      "id": 48,
+      "title": "Rambling thoughts on LLM consistency and harness inflexibility",
+      "url": "https://news.ycombinator.com/item?id=50785957",
+      "source": "Hacker News"
+    },
+    {
+      "id": 49,
+      "title": "What Was Coding",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50,
+      "title": "Tell HN: OpenAI, please consider open-sourcing old models",
+      "url": "https://news.ycombinator.com/item?id=50779755",
+      "source": "Hacker News"
+    }
+  ]
+}
