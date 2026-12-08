@@ -1,0 +1,489 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:32:41.856501+00:00",
+  "raw_text": "☕ THE LEAD\n**The $50 billion blind spot: Why advertisers are finally sweating the creator gap.**\n\nComscore dropped an eye-opener this week revealing that brands undervalued creator media by a staggering $50 billion in 2026 alone [S14]. While traditional media buyers keep obsessing over old-school metrics, audiences have decisively moved on, choosing the loyalty and attention commanded by individual creators over sterile banner ads. Publicis clearly smelled the coffee, tapping former Ogilvy PR CEO Julianna Richter to lead a brand-new social and creator practice designed to finally elevate creators into core media channels [S22]. The takeaway for marketers is blunt: if your 2027 media plan treats creators as a nice-to-have top-of-funnel afterthought instead of primary infrastructure, you are actively burning budget [S14]. The winners next year will be the brands treating creators as the actual media network—because as the data proves, the market has already corrected without you [S14, S24].\n\n📣 QUICK HITS\n**The New York Times buys Letterboxd for $330M.**\nThe grey lady is getting into cinephile culture by scooping up the beloved movie-rating social network, which will thankfully remain free with optional paid tiers [S63]. It’s a massive play for high-intent cultural data and community engagement.\n\n**Ulta Beauty crashes the NFL gridiron.**\nUlta just became the NFL’s first-ever exclusive beauty retail partner, proving that the intersection of sports, wellness, and beauty is the retail growth story everyone wants a piece of [S33]. Expect a lot more mascara commercials during Sunday afternoon kickoffs.\n\n**Ro hands Mindy Kaling the steering wheel.**\nTelehealth brand Ro gave celebrity patient ambassador Mindy Kaling total creative control over its latest GLP-1 campaign [S15]. By leaning into humor and letting Kaling laugh off public weight loss commentary, the brand turned potential PR landmines into an authentic, disarming ad moment [S15, S27].\n\n**Nielsen slices itself into four pieces.**\nThe legacy measurement giant is restructuring into four distinct units to separate traditional TV data from its analytics, Gracenote, and emerging AI products [S16]. It's a scramble to stay relevant as television, digital, and automated measurement continue to violently collide.\n\n🎯 THE PMM DESK\n**Google starts hiring to monetize the chat box.**\nGoogle's DeepMind posted a listing for a director of \"GeminiApp Monetization\" to architect a native ad system built specifically for a conversational chatbot interface [S17]. PMMs should watch this closely as the blueprint for how search giants transition from keyword-driven intent to generative prompt-based monetization.\n\n**Amazon brings director's commentary to your bedside.**\nAmazon rolled out an \"Author Notes\" beta feature on Kindle that injects writer commentaries, inspirations, and favorite quotes directly into books [S51]. For product marketers, this is a masterclass in feature positioning—transforming a standard e-reader into an intimate, value-added creator community experience without changing the base utility.\n\n🧠 PMM 101\n**The concept:** Prompt Tracking vs. Keyword Rank\nWhat it is: Traditional SEO measures where your webpage ranks on a search results page using static keywords. Prompt tracking, by contrast, measures whether and how generative AI tools mention your brand, recommend your products, or cite your content in a conversational response [S13].\nWhy it matters: As consumer search habits shift from short strings of keywords to conversational prompts, your traditional rank-tracking dashboards are flying blind to how LLMs perceive and recommend your brand [S13].\nSee it today: HubSpot's breakdown of why keywords and prompts measure entirely different things highlights how marketing measurement is splitting into two distinct universes [S13].\nTry it: Audit your top three product categories in popular AI assistants this week to see if your brand is being cited in conversational answers—and document what terms trigger those recommendations.\n\n🧩 PRODUCT CORNER\n**DoorDash and Wing take drone delivery nationwide.**\nAlphabet-owned Wing and DoorDash are scaling their drone delivery partnership to hit 50 communities across 10 major U.S. metropolitan areas in 2027 [S55]. It’s a massive operational leap that proves autonomous logistics are quietly graduating from university campus novelties to mainstream local commerce infrastructure.\n\n🔧 TOOL DROP\n**Cohere Transcription Nano** — An updated open-source transcription model featuring a dedicated clean-speech mode built for dictation [S67].\nBest for: Product and engineering teams embedding fast audio-to-text workflows into apps · Free tier: Yes / Open Source · Honest take: Genuinely useful if you need lightweight, local-friendly transcription without relying on bloated enterprise APIs.\n\n⚡ SPEED ROUND\n📈 WPP Media boosted its global ad spend forecast for the year to 8.5% growth, though it warns of cooling momentum and AI-related risks in 2027 [S12].\n⚖️ Nvidia’s Jensen Huang and top lawyer gave conflicting congressional accounts regarding export control compliance, creating a mounting legal headache [S2].\n🦖 Lego is now shipping 3D-printed parts fused with lasers at scale, debuting a working gearbox in its new $250 Clock Tower set [S1].\n📉 TMTG found itself facing a painful bitcoin margin call after the cryptocurrency's price plummeted, stressing its recent financing [S59].\n🔒 Reddit tightened safety walls for teens by disabling public profiles and follower counts while restricting chat requests [S60].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "source": "The Verge"
+    },
+    {
+      "id": 2,
+      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+      "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+      "source": "Wired"
+    },
+    {
+      "id": 3,
+      "title": "Email won’t tell you when it breaks. But your missed targets will.",
+      "url": "https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 4,
+      "title": "Coworking with Cristina Tazza",
+      "url": "https://www.marketingbrew.com/stories/coworking-with-cristina-tazza?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 5,
+      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 6,
+      "title": "Chs. 14 & 15: Start Small and Iterate",
+      "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+      "source": "Teresa Torres"
+    },
+    {
+      "id": 7,
+      "title": "AI agent integrations: How to connect, sync, and monitor",
+      "url": "https://blog.hubspot.com/marketing/ai-agent-integrations",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 8,
+      "title": "Top product marketing events of 2027   you must attend",
+      "url": "https://www.productmarketingalliance.com/top-product-marketing-events-to-attend/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 9,
+      "title": "Centaur Video",
+      "url": "https://www.producthunt.com/products/centaur-video",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 10,
+      "title": "Ante",
+      "url": "https://www.producthunt.com/products/ante-3",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 11,
+      "title": "Inside Ogilvy and CAA’s new platform for AI-generated celeb ads",
+      "url": "https://www.marketingbrew.com/stories/ogilvy-caa-echo-ai-generated-celeb-ad-platform?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 12,
+      "title": "Ad growth for 2026 gets an upgrade, but resilience will be tested",
+      "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 13,
+      "title": "Keywords vs. prompts: Why they measure different things",
+      "url": "https://blog.hubspot.com/marketing/keywords-vs-prompts",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 14,
+      "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
+      "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 15,
+      "title": "Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign",
+      "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 16,
+      "title": "Nielsen Splits Into Four Units, Separating TV Data From Other Businesses",
+      "url": "https://www.adweek.com/media/nielsen-splits-into-four-units-separating-tv-data-from-other-businesses/",
+      "source": "Adweek"
+    },
+    {
+      "id": 17,
+      "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them",
+      "url": "https://www.adweek.com/media/google-gemini-ads-hiring-director/",
+      "source": "Adweek"
+    },
+    {
+      "id": 18,
+      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 19,
+      "title": "Morgan & Morgan expands monster sponsorship roster with Monster Jam truck",
+      "url": "https://www.marketingbrew.com/stories/morgan-and-morgan-monster-jam-truck?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 20,
+      "title": "How Hinge turns Gen Z dating insights into relatable campaigns",
+      "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 21,
+      "title": "Virtual Vanguard: Rebuilding the Marketing Team",
+      "url": "https://www.adweek.com/brand-marketing/virtual-vanguard-rebuilding-the-marketing-team/",
+      "source": "Adweek"
+    },
+    {
+      "id": 22,
+      "title": "Publicis&#8217; Le Truc Taps Ex-Ogilvy PR CEO to Lead New Social and Creator Practice",
+      "url": "https://www.adweek.com/agencies/publicis-le-truc-taps-ex-ogilvy-pr-ceo-to-lead-new-social-and-creator-practice/",
+      "source": "Adweek"
+    },
+    {
+      "id": 23,
+      "title": "Building a team  when you're the only PMM",
+      "url": "https://www.productmarketingalliance.com/building-a-team-when-youre-the-only-pmm/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 24,
+      "title": "Creators ARE the Media Now ft. Samantha Maltin",
+      "url": "https://www.adweek.com/brand-marketing/creators-are-the-media-now-ft-samantha-maltin/",
+      "source": "Adweek"
+    },
+    {
+      "id": 25,
+      "title": "How jewelry brands are looking to market diamonds as an everyday accessory",
+      "url": "https://www.marketingbrew.com/stories/diamond-brand-marketing-everyday-wearability-zales-ring-concierge?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 26,
+      "title": "How global brands can balance scale and local relevance in 2027",
+      "url": "https://www.marketingdive.com/spons/how-global-brands-can-balance-scale-and-local-relevance-in-2027/875580/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 27,
+      "title": "Mindy Kaling Laughs Off Comments About Her GLP-1 Weight Loss in Ro&#8217;s New Campaign",
+      "url": "https://www.adweek.com/creativity/mindy-kaling-laughs-off-comments-about-her-glp-1-weight-loss-in-ros-new-campaign/",
+      "source": "Adweek"
+    },
+    {
+      "id": 28,
+      "title": "Your 2027 social mantra: Relevance beats reach",
+      "url": "https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 29,
+      "title": "Exclusive: Entertainment Tonight ‘In Training Mode’ Ahead of Awards Season",
+      "url": "https://www.adweek.com/convergent-tv/exclusive-entertainment-tonight-in-training-mode-ahead-of-awards-season/",
+      "source": "Adweek"
+    },
+    {
+      "id": 30,
+      "title": "Ex-Olaplex CEO Amanda Baldwin Joins Unilever as Beauty and Personal Care CGMO",
+      "url": "https://www.adweek.com/brand-marketing/ex-olaplex-ceo-amanda-baldwin-joins-unilever-as-beauty-and-personal-care-cgmo/",
+      "source": "Adweek"
+    },
+    {
+      "id": 31,
+      "title": "Dove Returns to Super Bowl 61 With a Message About Real Beauty",
+      "url": "https://www.adweek.com/brand-marketing/dove-returns-to-super-bowl-61-with-a-message-about-real-beauty/",
+      "source": "Adweek"
+    },
+    {
+      "id": 32,
+      "title": "Media Buying Briefing:  Social and search are set to rise in 2027 even as global ad spending cools",
+      "url": "https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 33,
+      "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+      "url": "https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 34,
+      "title": "TikTok’s impressions and creator-led sales tell different stories",
+      "url": "https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 35,
+      "title": "‘Performance CTV is bullshit’: Overheard at the Digiday Programmatic Marketing Summit",
+      "url": "https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 36,
+      "title": "Velocity Media Group aims to consolidate small DOOH platforms and taps John Partilla as CEO",
+      "url": "https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 37,
+      "title": "HippO",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 38,
+      "title": "Hook Demo",
+      "url": "https://www.producthunt.com/products/hook-demo",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 39,
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "source": "The Verge"
+    },
+    {
+      "id": 40,
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "source": "The Verge"
+    },
+    {
+      "id": 41,
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "source": "The Verge"
+    },
+    {
+      "id": 43,
+      "title": "The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
+      "url": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
+      "source": "Wired"
+    },
+    {
+      "id": 44,
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 45,
+      "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
+      "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+      "source": "Wired"
+    },
+    {
+      "id": 46,
+      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+      "source": "The Verge"
+    },
+    {
+      "id": 47,
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 48,
+      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 50,
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 51,
+      "title": "Kindle books are getting author commentaries",
+      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "source": "The Verge"
+    },
+    {
+      "id": 52,
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 53,
+      "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+      "url": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
+      "source": "Wired"
+    },
+    {
+      "id": 54,
+      "title": "The PlayStation 5 is back in stock",
+      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "source": "The Verge"
+    },
+    {
+      "id": 55,
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 56,
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 57,
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 58,
+      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+      "source": "The Verge"
+    },
+    {
+      "id": 59,
+      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 60,
+      "title": "Reddit tightens teens’ access to chat, mature content, and more",
+      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 61,
+      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 62,
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 63,
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 64,
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 65,
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 66,
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 67,
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 68,
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 69,
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 70,
+      "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+      "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+      "source": "Wired"
+    },
+    {
+      "id": 71,
+      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "source": "Wired"
+    },
+    {
+      "id": 72,
+      "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+      "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+      "source": "Wired"
+    },
+    {
+      "id": 73,
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 74,
+      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+      "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+      "source": "Wired"
+    },
+    {
+      "id": 75,
+      "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+      "url": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+      "source": "Wired"
+    },
+    {
+      "id": 76,
+      "title": "The Best Portable CD Players (2026)",
+      "url": "https://www.wired.com/story/best-portable-cd-player/",
+      "source": "Wired"
+    },
+    {
+      "id": 77,
+      "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
+      "url": "https://www.wired.com/story/the-best-organic-mattresses/",
+      "source": "Wired"
+    },
+    {
+      "id": 78,
+      "title": "Ante",
+      "url": "https://www.producthunt.com/products/ante-3",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 79,
+      "title": "HippO",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 80,
+      "title": "Centaur Video",
+      "url": "https://www.producthunt.com/products/centaur-video",
+      "source": "Product Hunt"
+    }
+  ]
+}
