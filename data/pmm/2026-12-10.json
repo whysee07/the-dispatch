@@ -1,0 +1,513 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T00:19:40.394314+00:00",
+  "raw_text": "☕ THE LEAD\n**OpenAI’s holiday cash injections prove even conversational search needs a push to close the year.**\nOpenAI is dangling financial incentives worth up to $300,000 per brand to coax advertisers into buying ChatGPT ads before the clock runs out on the year [S25]. Less than a year after opening its doors to sponsors, the platform is hustling to hit its first major revenue targets, offering sweetners to brands looking to deploy unspent December budgets [S25]. This move highlights a blunt truth: even the most hyped chat interface still relies on old-school media buying kickbacks to drive volume. Advertisers win by scooping up heavily subsidized placements during peak holiday shopping, while OpenAI buys the early velocity it needs to appease stakeholders. The takeaway is simple—hype gets users through the door, but short-term subsidies are still the duct tape holding early-stage ad platforms together. [S25]\n\n📣 QUICK HITS\n**Agency media buying goes autonomous.**\nIndependent agency Butler/Till is scaling up its agentic advertising tests, forecasting that AI agents will handle 10% of its media buying by January and double that by December, thanks to Model Context Protocol plumbing [S24]. If your team is still doing manual pacing checks, you're racing a Tesla on a bicycle. [S24]\n\n**YouTube introduces dynamic thumbnails to let algorithms pick the winner.**\nCreators can now upload up to three thumbnails per video, letting YouTube's engine automatically serve the version that best resonates with individual viewers [S42]. It’s a massive win for CTR optimization, turning static thumbnail design into a dynamic, algorithmic multivariate test. [S42]\n\n**Amazon doubles down on creator-led entertainment.**\nThe retail giant inked a multiyear content and ads deal with top streamer Kai Cenat to anchor original series and livestreamed tentpole events across its platforms [S13]. Brands are learning that traditional banner ads are dead weight; true reach now lives inside a creator's broadcast stream. [S13]\n\n🎯 THE PMM DESK\n**Crayon introduces deal-level competitive battlecards.**\nThe intelligence platform rolled out a feature allowing reps to pull battlecards tailored specifically to every open deal rather than generic competitor overviews [S8]. For product marketers, this shifts competitive enablement from static, shelf-ware PDFs into dynamic, context-aware sales ammo that actually addresses why a specific buyer is leaning away [S8].\n\n**HubSpot addresses the discovery panic in AI search.**\nWith traffic and form conversions sliding, HubSpot is pushing a systematic answer engine optimization (AEO) strategy focused on mapping buyer prompts and restructuring existing assets for AI citations [S12]. PMMs need to realize that traditional SEO is giving way to generative extraction, meaning your messaging has to be easily readable by an AI agent, not just a human reader [S12].\n\n🧠 PMM 101\n**The concept:** Answer Engine Optimization (AEO)\nWhat it is: The practice of restructuring your product messaging and web content so that AI-powered search tools can easily extract, trust, and cite your brand. Instead of optimizing for keyword rankings and human click-throughs, you are optimizing for machine legibility and synthesized summaries.\nWhy it matters: As discovery shifts from traditional search engines to conversational agents, buyers aren't visiting your landing page first—they're asking an AI to summarize the market, meaning your core positioning needs to be machine-parseable.\nSee it today: HubSpot’s new focus on AEO frameworks shows that demand-gen teams are panicking over falling traditional traffic and scrambling to capture AI search visibility [S6][S12].\nTry it: Take your product's primary feature page this week and rewrite the top section into direct, bulleted comparative answers that an LLM can easily extract as a definitive definition.\n\n🧩 PRODUCT CORNER\n**Agentic workflows are getting their own telephone numbers.**\nY-combinator-backed AgentPhone has raised $4.5 million to give autonomous AI agents dedicated phone numbers so they can communicate seamlessly across multiple messaging apps [S57]. As PMs race to build multi-app agents, providing native communication endpoints is the missing infrastructure layer that turns isolated chat tools into collaborative enterprise teammates. [S57]\n\n🔧 TOOL DROP\n**Claude Code** — An AI developer tool used by internal operations and finance teams to query live company databases using plain-English prompts wrapped in an MCP server [S7].\nBest for: Data-heavy ops and finance teams · Free tier: Trial · Honest take: Genuinely useful for moving away from messy master spreadsheets, though it requires technical setup. [S7]\n\n⚡ SPEED ROUND\n📈 ChatGPT climbed back to claim the spot as Apple’s most downloaded free US iPhone app [S51].\n🎬 Publicis shot an entire holiday action movie in a week, complete with a cheeky nod to rival holdco WPP [S20].\n🪙 Kodak is bringing back physical microfilm as a cyber-attack-proof backup against digital data loss and quantum decryption fears [S49].\n✈️ Lufthansa Group is expanding its onboard ad network to target affluent passengers connected via Starlink Wi-Fi [S16].\n📉 Citadel Securities and Ramp report that AI’s Jevons paradox—the idea that efficiency drives massive demand expansion—is starting to show cracks [S40].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge"
+    },
+    {
+      "id": 2,
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "source": "Wired"
+    },
+    {
+      "id": 3,
+      "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
+      "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 4,
+      "title": "What agencies should look for when buying AVOD streaming",
+      "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 5,
+      "title": "Claude for Product Marketing",
+      "url": "https://www.productmarketingalliance.com/learning/live-virtual/claude-for-product-marketing/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 6,
+      "title": "Lead generation challenges in the age of AI search",
+      "url": "https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 7,
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 8,
+      "title": "Introducing Deal Battlecards: a battlecard tailored to every open deal",
+      "url": "https://www.crayon.co/blog/deal-battlecards",
+      "source": "Crayon Blog"
+    },
+    {
+      "id": 9,
+      "title": "Best Buy Ads&#8217; Chief Lisa Valentino Is Leaving, 2 Years Into Joining",
+      "url": "https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/",
+      "source": "Adweek"
+    },
+    {
+      "id": 10,
+      "title": "ChatGPT Ads explained: Targeting, budgeting, and creative",
+      "url": "https://blog.hubspot.com/marketing/manage-chatgpt-ads",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 11,
+      "title": "What is an AI workflow builder, and how do you use one?",
+      "url": "https://blog.hubspot.com/marketing/ai-workflow-builder",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 12,
+      "title": "How to repurpose existing content for AEO",
+      "url": "https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 13,
+      "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
+      "url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 14,
+      "title": "The Vegas Golden Knights’ marketing aims to break tradition—and create new ones",
+      "url": "https://www.marketingbrew.com/stories/vegas-golden-knights-marketing?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 15,
+      "title": "Here Are the Cable News Ratings for November 2026",
+      "url": "https://www.adweek.com/tvnewser/here-are-the-cable-news-ratings-for-november-2026/",
+      "source": "Adweek"
+    },
+    {
+      "id": 16,
+      "title": "Lufthansa Group Brings More Ads to Its Passengers, Starting With the Most Affluent",
+      "url": "https://www.adweek.com/commerce/lufthansa-group-brings-more-ads-to-its-passengers-starting-with-the-most-affluent/",
+      "source": "Adweek"
+    },
+    {
+      "id": 17,
+      "title": "How to transition into product marketing:  What actually worked",
+      "url": "https://www.productmarketingalliance.com/how-to-transition-into-product-marketing-what-actually-worked/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 18,
+      "title": "Read All of ADWEEK&#8217;s OpenAI Coverage from 2026",
+      "url": "https://www.adweek.com/media/read-all-of-adweeks-openai-coverage-from-2026/",
+      "source": "Adweek"
+    },
+    {
+      "id": 19,
+      "title": "Wednesday, Dec. 2 Daily Cable News Ratings: Gutfeld! Wins Primetime Demo",
+      "url": "https://www.adweek.com/tvnewser/wednesday-dec-2-2026-daily-cable-news-ratings/",
+      "source": "Adweek"
+    },
+    {
+      "id": 20,
+      "title": "Publicis Made an AI Holiday Action Movie in a Week, With a Wink at WPP",
+      "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/",
+      "source": "Adweek"
+    },
+    {
+      "id": 21,
+      "title": "Marriott International Chooses Leo New York for Centennial Campaign",
+      "url": "https://www.adweek.com/agencies/marriott-international-chooses-leo-new-york-for-centennial-campaign/",
+      "source": "Adweek"
+    },
+    {
+      "id": 22,
+      "title": "The 10 Biggest Brand Controversies of 2026: Neutrogena, Novig, Target &amp; More",
+      "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/",
+      "source": "Adweek"
+    },
+    {
+      "id": 23,
+      "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
+      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 24,
+      "title": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
+      "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 25,
+      "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+      "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 26,
+      "title": "What Disney’s Marvel movie deal with Kai Cenat could mean for creator streaming",
+      "url": "https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 27,
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 28,
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 29,
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "source": "The Verge"
+    },
+    {
+      "id": 30,
+      "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
+      "url": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
+      "source": "Wired"
+    },
+    {
+      "id": 31,
+      "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+      "url": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
+      "source": "Wired"
+    },
+    {
+      "id": 32,
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 33,
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 34,
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 35,
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "source": "The Verge"
+    },
+    {
+      "id": 36,
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "source": "Wired"
+    },
+    {
+      "id": 37,
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 38,
+      "title": "The Verge’s 2026 gift guide for dads",
+      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "source": "The Verge"
+    },
+    {
+      "id": 39,
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 40,
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 41,
+      "title": "Here are the shipping deadlines to send your holiday gifts on time",
+      "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+      "source": "The Verge"
+    },
+    {
+      "id": 42,
+      "title": "YouTube now shows different thumbnails to different people",
+      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "source": "The Verge"
+    },
+    {
+      "id": 43,
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "source": "Wired"
+    },
+    {
+      "id": 44,
+      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 45,
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 46,
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 47,
+      "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+      "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 48,
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "Kodak brings back microfilm as a backup against digital data loss",
+      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+      "source": "The Verge"
+    },
+    {
+      "id": 50,
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 51,
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 52,
+      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
+      "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
+      "source": "Wired"
+    },
+    {
+      "id": 53,
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 54,
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 55,
+      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 56,
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 57,
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 58,
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 59,
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 60,
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 61,
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "source": "Wired"
+    },
+    {
+      "id": 62,
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 63,
+      "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+      "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 64,
+      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "url": "https://www.wired.com/review/amazon-bee-eclipse/",
+      "source": "Wired"
+    },
+    {
+      "id": 65,
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 66,
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "source": "Wired"
+    },
+    {
+      "id": 67,
+      "title": "The Best Motorola Phones, From Signature 27 to Razr (2026)",
+      "url": "https://www.wired.com/story/best-motorola-phones/",
+      "source": "Wired"
+    },
+    {
+      "id": 68,
+      "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+      "url": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+      "source": "Wired"
+    },
+    {
+      "id": 69,
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+      "source": "Wired"
+    },
+    {
+      "id": 70,
+      "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
+      "url": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 71,
+      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "source": "Wired"
+    },
+    {
+      "id": 72,
+      "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
+      "url": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
+      "source": "Wired"
+    },
+    {
+      "id": 73,
+      "title": "Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value",
+      "url": "https://www.wired.com/review/lectric-xpedition2/",
+      "source": "Wired"
+    },
+    {
+      "id": 74,
+      "title": "Rover Promo Codes and Referral Deals for December 2026",
+      "url": "https://www.wired.com/story/rover-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 75,
+      "title": "Walmart Promo Codes: 20% Off for December 2026",
+      "url": "https://www.wired.com/story/top-walmart-promo-codes/",
+      "source": "Wired"
+    },
+    {
+      "id": 76,
+      "title": "Udemy Coupon Codes: 20% Off December 2026",
+      "url": "https://www.wired.com/story/udemy-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 77,
+      "title": "Instacart Promo Code: $15 Off | December 2026",
+      "url": "https://www.wired.com/story/instacart-promo/code/",
+      "source": "Wired"
+    },
+    {
+      "id": 78,
+      "title": "Expedia Coupons: 50% Off",
+      "url": "https://www.wired.com/story/expedia-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 79,
+      "title": "Best Buy Discount Codes: 60% Off",
+      "url": "https://www.wired.com/story/best-buy-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 80,
+      "title": "Whoop Promo Codes: 20% Off This December 2026",
+      "url": "https://www.wired.com/story/whoop-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 81,
+      "title": "eBay Coupons: 20% Off in December 2026",
+      "url": "https://www.wired.com/story/ebay-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 82,
+      "title": "Casetify Promo Codes | 15% Off December 2026",
+      "url": "https://www.wired.com/story/casetify-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 83,
+      "title": "Braun Promo Codes: 15% Off December 2026",
+      "url": "https://www.wired.com/story/braun-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 84,
+      "title": "HP Coupon Codes and Deals December 2026",
+      "url": "https://www.wired.com/story/hp-coupon-code/",
+      "source": "Wired"
+    }
+  ]
+}
