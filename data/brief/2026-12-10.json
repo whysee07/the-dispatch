@@ -1,0 +1,543 @@
+{
+  "feed": "brief",
+  "feed_name": "Daily Brief",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T00:56:24.303638+00:00",
+  "raw_text": "Money Talk\n\n- **Modi is quietly drafting trade deals that unlock three-fourths of global GDP for Indian businesses.**\n  While everyone else is distracted by the latest geopolitical staring contests, India is actively capitalizing on trade friction to cut sweeping new agreements [S1].\n- **Washington is careening toward yet another government shutdown with a Friday funding deadline looming.**\n  The Senate is stumbling over appropriations proposals, proving once again that basic bureaucratic governance is an extreme sport for our elected officials [S2][S16].\n- **Nvidia drops its long-overdue 10-Q filing packed with fresh SEC, DOJ, and Commerce Department headaches.**\n  The chip giant is scrambling to address probes into Megaspeed and export compliance while taking a PR hit and trimming CEO Jensen Huang's salary to a buck [S3][S7][S17].\n- **The Federal Reserve hikes interest rates for the second time this year, completely ignoring Trump's public tantrums.**\n  Central bank leadership is signaling at least two more rate hikes for 2027 to fight stubborn inflation, keeping mortgages and car loans painfully expensive [S9][S10][S11].\n\nWorld Lore\n\n- **Syrians are hitting the streets to mark two years since Assad packed his bags for Moscow.**\n  The festive anniversary comes after a lightning rebel offensive finally broke the decades-long dictatorship and fundamentally redrew the Middle East [S22].\n- **Houthi drone and missile fire just punched a hole straight through a high-profile skyscraper in Riyadh.**\n  The strike injured over a dozen people and serves as a brutal reminder that regional security remains deeply fragile [S23].\n- **House intelligence investigators claim the CIA actively gaslit the public over 'Havana syndrome'.**\n  A congressional panel dropped a report alleging intelligence officials mocked victims and dismissed hard-earned medical findings regarding mysterious brain injuries [S24].\n- **Iran declared a nationwide shutdown as a brutal winter punch pairs energy shortages with a flu outbreak.**\n  Tehran’s economy is taking a massive beating, signaling a deeply miserable winter for citizens caught in the crosshairs [S28].\n\nTech Tea\n\n- **OpenAI rolls out heavy-handed ChatGPT interventions to freeze out users showing a 'risk of violence'.**\n  The new safety guardrails can drop automated warnings, nuke chats mid-sentence, or straight-up pause accounts if users display a persistent fixation on harm [S47].\n- **Valkai just hit a staggering $1.5 billion valuation at barely two years old.**\n  The AI drug discovery startup reeled in massive checks from heavyweights like Sequoia, Index, and a16z, cementing the absolute mania around biotech AI [S43].\n- **Cisco is scrambling to patch a critically dangerous unauthenticated root RCE actively being exploited in the wild.**\n  If you're running a Cisco Secure Email Gateway, drop everything and update it right now before your infrastructure gets entirely compromised [S36].\n- **Oura just caught a tough U.S. patent office ruling in its ongoing smart ring turf war with Ultrahuman.**\n  While it doesn't instantly nuke import bans, it's a notable legal setback for Oura's iron grip on the biometric ring market [S45].\n\nCreator Szn\n\n- **OpenAI is literally paying advertisers up to $300k in credits just to goose its debut ChatGPT Ads numbers.**\n  The company is aggressively hunting for leftover Q4 marketing budgets to prove its monetization model can actually scale out of the gate [S59].\n- **Kai Cenat is bringing Marvel movies to his livestream audience ahead of *Avengers: Doomsday*.**\n  It's a massive crossover deal that signals Hollywood is finally waking up to the reality that traditional streaming platforms need mega-creators to drive real cultural hype [S60].\n- **Media agency Butler/Till is scaling up its use of automated agents to handle a fifth of its media buying by next December.**\n  The industry is slowly shifting operational grunt work over to autonomous workflows under human supervision [S58].\n\nSupply Lines\n\n- **UPS is expanding its footprint by making a move to acquire Smartways Logistics.**\n  The deal brings specialized capabilities into the fold as the major parcel carriers race to lock down every profitable niche in the supply chain ecosystem [S76].\n- **Amazon is resurrecting its delivery robot ambitions with a brand-new model that can actually climb stairs.**\n  After past missteps, the tech giant is trying a fresh mechanical approach to conquer the brutal final leg of home deliveries [S88].\n- **FedEx is expanding its operational footprint in Lower Silesia, Poland to supercharge its regional logistics capabilities.**\n  The heavy investment bolsters the carrier's footprint across a crucial Central European freight hub [S84].\n- **Transports and ports face a total mess in South Africa after a crippling cyberattack forced Transnet to declare force majeure.**\n  State-owned terminals and rail links ground to a halt, leaving factories standing still and cargo backed up across the region [S75].\n- **San Pedro Bay ports are rolling out a fresh truck voucher framework to subsidize zero-emission vehicle adoption.**\n  The new incentive program cuts the massive capital hurdle for operators switching over to battery-electric and hydrogen fuel cell trucks [S67].\n\nSpeed Round\n\n- Modi’s diplomatic U-turn brings an unexpected Canadian stopover en route to the G-20 [S26].\n- FBI Director Kash Patel made a surprise, low-key trip to Moscow over the weekend [S20].\n- *Dune: Part Three* is landing with plenty of gorgeous cinematography and very little narrative depth [S48][S52].\n- Small international shippers are getting hammered by unexpected surcharges on over 77% of their moves [S62].\n- Hargreaves Lansdown customer data got exposed after hackers punched through their online platform security [S14].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 2,
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 3,
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 4,
+      "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
+      "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 5,
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 6,
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 7,
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 8,
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 9,
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 10,
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 11,
+      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 12,
+      "title": "Meek surrender would a bad way for Melrose to leave the FTSE 100 index | Nils Pratley",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 13,
+      "title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
+      "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 14,
+      "title": "Hackers access Hargreaves Lansdown client data after cyber-attack",
+      "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 15,
+      "title": "‘Why am I doing your job for you?’ How the music industry is exploiting unpaid fans for their expertise",
+      "url": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 16,
+      "title": "Thune's nightmare before Christmas",
+      "url": "https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa",
+      "source": "Axios"
+    },
+    {
+      "id": 17,
+      "title": "Nvidia just filed its delayed quarterly financial report",
+      "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+      "source": "Axios"
+    },
+    {
+      "id": 18,
+      "title": "Fed raises rates, sees more to come in '27",
+      "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+      "source": "Axios"
+    },
+    {
+      "id": 19,
+      "title": "Rubio defends Trump's Venezuela oil deals",
+      "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections",
+      "source": "Axios"
+    },
+    {
+      "id": 20,
+      "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
+      "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+      "source": "Axios"
+    },
+    {
+      "id": 21,
+      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+      "source": "NPR World"
+    },
+    {
+      "id": 22,
+      "title": "Syrians celebrate the anniversary of the fall of a dictator",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+      "source": "NPR World"
+    },
+    {
+      "id": 23,
+      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+      "source": "NPR World"
+    },
+    {
+      "id": 24,
+      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+      "source": "NPR World"
+    },
+    {
+      "id": 25,
+      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+      "source": "NPR World"
+    },
+    {
+      "id": 26,
+      "title": "Modi’s Canada Detour Reflects Diplomatic U-Turn",
+      "url": "https://foreignpolicy.com/2026/12/09/modi-canada-visit-carney-g20-diplomacy-trade/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 27,
+      "title": "The Case for Chip Controls",
+      "url": "https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 28,
+      "title": "Iran Declares Nationwide Shutdown Over Fuel Shortages, Flu Outbreak",
+      "url": "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 29,
+      "title": "What About Myanmar’s Digital Genocide?",
+      "url": "https://foreignpolicy.com/2026/12/09/myanmar-digital-genocide-facebook-rohingya/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 30,
+      "title": "The Death of German Exceptionalism",
+      "url": "https://foreignpolicy.com/2026/12/09/afd-germany-saxony-anhalt-exceptionalism/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 31,
+      "title": "Trump lashes out at Fed after US interest rate hike",
+      "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 32,
+      "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+      "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 33,
+      "title": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
+      "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 34,
+      "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+      "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 35,
+      "title": "EU announces economic protection measures",
+      "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 36,
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "Hacker News"
+    },
+    {
+      "id": 37,
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "Zerostack Client SDK – the Unix-like library for building agents",
+      "url": "https://crates.io/crates/zerostack-client-sdk",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+      "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "Nvidia 10Q",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 44,
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 45,
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 46,
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "source": "The Verge"
+    },
+    {
+      "id": 47,
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge"
+    },
+    {
+      "id": 48,
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "source": "The Verge"
+    },
+    {
+      "id": 50,
+      "title": "The Verge’s 2026 gift guide for dads",
+      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "source": "The Verge"
+    },
+    {
+      "id": 51,
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "source": "Wired"
+    },
+    {
+      "id": 52,
+      "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
+      "url": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
+      "source": "Wired"
+    },
+    {
+      "id": 53,
+      "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+      "url": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
+      "source": "Wired"
+    },
+    {
+      "id": 54,
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "source": "Wired"
+    },
+    {
+      "id": 55,
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "source": "Wired"
+    },
+    {
+      "id": 56,
+      "title": "What agencies should look for when buying AVOD streaming",
+      "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 57,
+      "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
+      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 58,
+      "title": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
+      "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 59,
+      "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+      "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 60,
+      "title": "What Disney’s Marvel movie deal with Kai Cenat could mean for creator streaming",
+      "url": "https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 61,
+      "title": "Broker transparency: FMCSA goals shift from rate disclosure to fraud",
+      "url": "https://www.freightwaves.com/news/broker-transparency-fmcsa-goals-shift-from-rate-disclosure-to-fraud",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 62,
+      "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
+      "url": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 63,
+      "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
+      "url": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 64,
+      "title": "Geodis acquires Deret Group’s core logistics business in France",
+      "url": "https://www.freightwaves.com/news/geodis-acquires-deret-groups-core-logistics-business-in-france",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 65,
+      "title": "Logistics warehouse demand to surge in 2027 on power, automation needs",
+      "url": "https://www.freightwaves.com/news/logistics-warehouse-demand-to-surge-in-2027-on-power-automation-needs",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 66,
+      "title": "Transpacific ocean rates could rebound as Lunar New Year nears",
+      "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 67,
+      "title": "San Pedro Bay ports launch new truck voucher program",
+      "url": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 68,
+      "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
+      "url": "https://www.supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 69,
+      "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
+      "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 70,
+      "title": "American Outdoor Brands prices tariffs into new products",
+      "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 71,
+      "title": "Why smaller freight forwarders have a head start on AI, and how they could waste it",
+      "url": "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 72,
+      "title": "Guarulhos cargo curbs swamp Viracopos as Brazil air freight rates surge",
+      "url": "https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 73,
+      "title": "Busy US project sector has little room to absorb legislation windfall",
+      "url": "https://theloadstar.com/busy-project-sector-has-little-room-to-absorb-legislation-windfall/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 74,
+      "title": "Carriers pour in capacity as Asia-Europe container trade increases",
+      "url": "https://theloadstar.com/carriers-pour-in-capacity-as-asia-europe-container-trade-increases/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 75,
+      "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
+      "url": "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 76,
+      "title": "UPS Announces Agreement to Acquire Smartways Logistics - Transport Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVTFQNWZqVVJfYkFhVnctRWdIRnVUVVdYQ1ZMaFZKdTFUYnY2bE1Ga2lzV3BNbGFhTDQ3VmM4Q1BEWjlDbTBHN003ektWN2MzZEtubjJ4VlFhdFJOek1LV2k0RVVuZC1IWmFRSzBjcU9FWjRneHN4ZTlTcTlBMVlRNFBPdTM?oc=5",
+      "source": "UPS News"
+    },
+    {
+      "id": 77,
+      "title": "Gorilla and giant steel among DHL’s unusual deliveries - Australasian Transport News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VQ3l4RjNTWE5DRW1uV2N1TVRoRDJzT2RCaXJRNUhDeEhIejQwaU03ZW0yUWpsUEdBd2RjOThIODNaRFZBUUNIZ0hra3l4TGZ2QmhCeXQ3YjRkQnVsQ3o3Q3VOT2ZELUU1RWNCRm5HbEx3QQ?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 78,
+      "title": "From the Arctic to the Gulf: DHL's Most Unusual Deliveries of 2026 - A Special Year-End Review from the Global Market Leader in Logistics - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOMkI0cEJGYW0xQUVxbHByRXBRR3lJd3h1NzJuNk5jeW5ZVWFPQzd0THYwSEpPaTVqTWtna3pNY3cyeENrVUUyLVh5dnNXcFo5V1luNVhxZHlhNjkydjVSSHJXX25MQlJsS3NjdnVKUVNBRlAxWV90MTkycmNRUHgwelpyRS0yUFBCcXNLaDl4bVlsb3pfT3BwcVhBcTNkNzJfWTdieVo5bUFKXzVDWTZ1cTQyTTA0WlJJVXJqTWRCQkcwajFxLW81OXdNWkNhai1JcC00Vk9aalZheGMxeGVWWjZIWGlFbDhHUnVTRmlHZEVEbmFKVVBCZGZianJGYUR1UzZKZG5adTJCb0pTV016dVVyS2NiUkFQaG5Zd1hR?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 79,
+      "title": "Black Week 2026: DHL Explores AI and Ecommerce Impact - Supply Chain Digital",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM2V6M0c4blRES2JUX2l6Smh2c3F6YUJveFNIYXBkOVlmZjN6R1N2SWl4Z3I4YmxQdDdsbENILWJkOXRZdFpjWnFJNGNOY19ONmxBLWFod3pROGJsaXp2X1IxOVh5M1BaQVNwQnhZaEZMeGdNeG5la3pqaDJHUnNVOHRKa1lxRC1Wd3ozR3BtVkprX0Q0Mm9DOE9xRHFLUldXSVBNZ3RmVFVvYkRsOW9ncGdrZw?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 80,
+      "title": "Holiday Shipping Challenge: UPS, USPS or FedEx, who delivers the best deal? - KGW",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ053WFJkMkttM3dGV3NYaDBCYmtCVHJOR25wU21wa0FUaHhCbjM5Ym9JVER0dkk3Rnp4clNnRHZJYnF2NHpVdjN2cWpCMVVCVTFRVHhiYUpCa1lsZU1rVW9nVUhGeTdVdUxuYld5alNHc3ZwekVnTlNhaU0yblJqWUt6SEdwUVhpNzBkMkNVX2FIdHl0RGZCRW8yLUNwOXNFUG14ejl6dVlEZkZwNmswN1pJbmhMcThoMjhELXF3N09VY1A5aUlZRzhoamlua0RiTTY5aA?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 81,
+      "title": "Here are the shipping deadlines to send your holiday gifts on time - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0hTeEtqQlNaNTdGeW41b0xEWWNXb29qR29MbEh0U2huWGtMNnpjRkozZ0ZSNkkxOWtJV2hBUU5qdWt4TEpSZE01Tk84UFVTSXgzX21ndEUtQjY2T0ZPTGhwMXpwYlNXSjNjWERpMVVPb1BleHVTaGt6SFpzcHNpb2pMd2l0Sjd5M3VpbDZTXzZLaGhianJvZ0hvNGJKdw?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 82,
+      "title": "FedEx Boeing 777 Freighter Order: TCO and a US$1bn Cap - Procurement Magazine",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEF4NnJ2LS1PN18xamxxMTYxR0p1R0l5aXJtM2RBenVpckozc3RzeElTbGNvUXU3RDF0Z3NfTEw5THFvMTVKNDJDd2JKLTRDZlZVVkJjQ1hRbHVnZDFqeUtza0g2Umh2X1MxM1F5T3M0MC1mMXRzcVRUS1VIQVRSTEt1MnJfRnItbEtwNHlRMFJzS01sSnZ1VUlSN0t3M3Z4UjVqaVVEMTBmX3ZMMS0zVnFB?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 83,
+      "title": "Supply Chain Digital - Supply Chain Digital",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFN1Vk9ZYmwtYlBsWXpwTVRHWGNDaDFkdjFGTlNYSmhPUE54dktGWXZpWTJWbUwtQjJEZ0pZLU5DY0NyaW9yRXBnRTA5a0JQOTR4U2Ita1UwbnJ4TlR5UFN5X3J0bzFnNzc3U3loaVBnMVdMVWEwdkR0dmlfVUJOdXpZdzlEX1Npdk9rQ2dFNFFsTGozYTJGY2FDNzBSdUVRckFHYmNHeU8yUWM?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 84,
+      "title": "FedEx Expands Logistics Capabilities in Lower Silesia, Poland. - FedEx newsroom",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYV9sb2VMYllWcWpxZEMwWVpBR2xVbTJYMEtXeUxlWkRvNGtTOGtGZ082RXpzbXV1Y1h2ZzVrUXhJc2lmX3BCUXBZek9XekxsWXdrbVFmcFhJTW5ac2VqNnhlQ3l1NmhqejlLUnpGOXR1aFRZMlhaMUIwVTYxQnJsdnpTTU5XSFlSekt6Ukd0UE53Tk04cHdVcG9qQS1RT0JqZUhPeTBlTQ?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 85,
+      "title": "Early rendering of proposed Amazon fulfillment center in Orange County. - Westfair Communications",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbEtORE8zRFZkT0RFRXRWRFNDZ3hKY1MtR1JMOXZ4RExHUzIwbTdHLS05R3dNRThNQ0hNZVFpMlNlalI5WTZaclpHeF9EMUlZdlljQlRxWjZKRUk3T3h1NlZtY1hZM1gxSGJKWG5HTGZFMlRxQlgxSzUxdFFpX1RZSWYzcUE0QkUwNFIxakVmcmZuM1F3dXBQM0NvR1JROG1oTEJsell5QS0yRENYU2FUemF2aHZpbHBlaERSWDFnMUtYUUQ5dFlMQkIxSTBSZnFVVlgxc0lWMWx4N0xtQ1g0TUd1U3FkUmZQci1CLTJVbEtaR1l2akRTak1pWHJRV192MEM2NGVSV0lQbV9nNEE?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 86,
+      "title": "2 arrested for breaking into house while dressed as Amazon delivery drivers, police say - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWJ6N2NhNlV4dXJGNXJNdFhHWnVxSzR6Z2pFNWFyMmMtQnRBZnZrcnI3Zkw0NkVHMXZSai1UZW9Cc3JSYkNOS0tGTDBrb3BsRnN3a3FYbmtFVmVkN3hNc3RQcmxFWVY3VTVOZEhsME5tNVhoM0VlTUdFcHhhUGlrSkYtel96V3ZOczQ2eTJNb0RBSGtnS1FUMGg5YlIwbHctMmxFaE9rMklFcnkzSkducnhXTHMydGI1YW9NN29RQzgyZ282YktfSTNR?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 87,
+      "title": "Viral video helps Georgia family raise $4,000 for singing Amazon delivery driver - FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTdrVTREU2dMckptOXItcVJ5bzhGZlpWTXBJT0pia1luWllNa3lhX1FTSnlGbkZIQmp6OUhUZElQMDJINEJ6Znkxc0dpYmNhRVZzUDMza3BGTnZ3eEtpYllzc1JTQ3dtaXVkNHdlWG56YWF4VmkxbE5JVXVDbW5tSTB1RXIwaHk3Mi01RjlpczhsOFl2WXNSX2NmVUtsUWRZOF9MSXFoYmU?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 88,
+      "title": "Amazon is bringing back delivery robots. This time, they climb stairs - Arizona Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Um9nOTVXbXlYajdsZVN2VHhtVXdHWFFsOVdjY3NRZkZlNE9JRUZ1WXFENXZPTzBiTmFCRjZwR0NDdzB0Nk54RWpfYk5rc0FGY3c1YUVTaUtsU2o0SHZLZElnbDhFc1YwX2s4d3JSWlVzSlVt?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 89,
+      "title": "2 men arrested after posing as Amazon delivery workers in New Jersey home invasion - cbs19.tv",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWU1tWURtTFQ3VkhtQzB4NDRycUNlS2l1S1ZUcVhLSGVTenR6Y2F1NVhCdk14clo0TENEWGFrbkFsTzBIemphZklkMmR2bXl0QUVkZ01lLV9FckJ0UzlQQi1uTUwwdGtoTkhGcnpCOHhWMHowS2doX1ZaZGo0OGZnMno3Z05rd21ZNjEwZVpSNGhiYWk0UTdtc0tudV9MRjNPcnc?oc=5",
+      "source": "Amazon Logistics"
+    }
+  ]
+}
