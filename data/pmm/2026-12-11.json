@@ -1,0 +1,531 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T02:51:40.907271+00:00",
+  "raw_text": "☕ THE LEAD\n**The death of the traditional search click is quietly rewriting how publishers make money.**\nAs users increasingly swap traditional search habits for ChatGPT, Perplexity, and AI overviews, the old playbook of chasing massive web traffic volumes is officially on life support [S23]. But a fascinating paradox emerged from Cyber Week data: publishers actually pulled in *more* affiliate revenue despite getting less overall traffic [S25]. For years, marketers treated web traffic as the ultimate vanity metric standing between them and monetization. Now, high-intent audiences are bypassing the browse phase entirely, forcing content creators to squeeze real transactional value out of smaller, more qualified pockets of users. The winners here are publishers who pivoted early to commerce and affiliate ecosystems, while the losers are any SEO-dependent agencies still clinging to 2015-era keyword rankings. Remember this: in an AI-intermediated internet, traffic volume is a vanity metric, but conversion efficiency is everything. [S23][S25]\n\n📣 QUICK HITS\n**TikTok Shop pulls a cool billion on Black Friday.**\nCreators drove $1 billion in sales during the holiday blitz, welcoming heavyweight retail brands like Sephora and Birkenstock to the platform [S9]. If your Q1 media plan still treats social commerce as an experiment, you’re missing where the cart is actually checking out. [S9]\n\n**YouTube Ads add frictionless in-ad checkout.**\nGoogle is rolling out UCP-powered checkout directly inside YouTube ads on mobile and TV [S17][S52]. It shrinks the funnel from discovery to purchase down to a few taps, making video advertising a direct-response powerhouse. [S17][S52]\n\n**OpenAI poaches an Uber veteran for its top marketing seat.**\nOpenAI hired Georgie Jeffreys as CMO, reporting to fellow Uber alumna Jill Hazelbaker [S4]. As AI companies transition from pure tech marvels to mainstream enterprise and consumer brands, expect a massive wave of seasoned logistics and marketplace marketing talent to take the helm. [S4]\n\n**Dove Men breaks a 12-year Super Bowl hiatus.**\nThe Unilever grooming brand is heading back to the big game with a 30-second spot to anchor a major brand refresh [S14][S22]. It's a clear sign that legacy personal care lines are ramping up big-ticket reach to fight off digital-native disruptors. [S14][S22]\n\n🎯 THE PMM DESK\n**OpenAI brings seasoned marketplace muscle to enterprise positioning.**\nBy appointing a CMO with deep roots scaling global operational platforms, OpenAI is signaling a shift toward structured enterprise and consumer go-to-market strategies. The PMM takeaway is clear: as generative AI moves past the novelty phase, messaging must pivot from raw capability to rock-solid trust, operational reliability, and seamless everyday utility. [S4]\n\n**YouTube’s platform insights dashboard changes how teams track competitive trends.**\nGoogle's expansion of its Insights Finder gives brands a dedicated tool to unpack platform-specific discussions and content trends [S10]. For product marketers, having direct access to native search and behavior data means message-market fit can finally be validated using actual video consumption signals rather than guesswork. [S10]\n\n🧠 PMM 101\n**The concept:** Probabilistic vs. Deterministic AI Visibility\nWhat it is: Probabilistic AI means large language models generate answers on the fly, meaning your brand might appear in one ChatGPT recommendation and vanish in the next, even with the exact same prompt [S6]. Deterministic measurement, on the other hand, relies on fixed rules and consistent tracking to give marketers reliable data [S6].\nWhy it matters: If you don't understand that AI outputs naturally vary, you will waste hours panicking over why your brand's visibility score fluctuates day-to-day.\nSee it today: Marketers tracking visibility in generative tools are grappling with this exact inconsistency as they try to separate real brand presence shifts from random model variance [S6].\nTry it: Stop treating AI mentions like traditional SEO rankings; instead of tracking single-prompt positions, measure your brand's aggregate share of voice across a randomized set of 50 prompt variations over a two-week window. [S6]\n\n🧩 PRODUCT CORNER\n**Muse expands its business app ecosystem with major enterprise integrations.**\nMuse now connects directly to heavy-hitting business platforms like Adobe, HubSpot, Airtable, and Zendesk [S55]. By embedding itself into existing enterprise workflows rather than forcing teams to switch tabs, Muse is executing a textbook ecosystem play to reduce churn. [S55]\n\n🔧 TOOL DROP\n**AI Search Console by Writesonic** — Search Console for ChatGPT, tracking your brand from initial mention to final conversion [S8].\nBest for: Growth marketers and SEO/GEO teams figuring out generative engine visibility · Free tier: No · Honest take: Highly relevant given the death of traditional search traffic, but treat early attribution claims with a healthy dose of skepticism until you test it against your own pipeline data. [S8]\n\n⚡ SPEED ROUND\n📈 Creator marketing is currently undervalued by a staggering $50 billion compared to linear TV, according to recent Comscore estimates [S27].\n🚗 Hubber just raised $20M from Tesla Supercharging veterans to build ultra-rapid PowerHubs for EVs, robotaxis, and AI data centers [S58].\n🗣️ Google launched Gemini Transcribe Live 1, supporting real-time streaming voice agents and up to 1,000 custom terms [S47].\n🛍️ Publishers' Black Friday affiliate revenue went up even as total site traffic went down, proving high-intent shoppers are bypassing traditional browse habits [S25].\n🔒 Nvidia is shifting its business model to \"retain ownership\" of AI cloud systems supplied to regional providers to crack down on chip smuggling [S39][S44].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Fallout season 3 streams in the summer",
+      "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+      "source": "The Verge"
+    },
+    {
+      "id": 2,
+      "title": "The next BioShock is a new shooter called Memento Mori",
+      "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "source": "The Verge"
+    },
+    {
+      "id": 3,
+      "title": "Disney Names Rams Exec Jennifer Prince To New  Commercial Partnerships Role",
+      "url": "https://www.adweek.com/media/disney-names-rams-exec-jennifer-prince-to-new-commercial-partnerships-role/",
+      "source": "Adweek"
+    },
+    {
+      "id": 4,
+      "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
+      "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+      "source": "Adweek"
+    },
+    {
+      "id": 5,
+      "title": "Product Marketing Summit | London, 2026",
+      "url": "https://www.productmarketingalliance.com/product-marketing-summit-london-2026/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 6,
+      "title": "Probabilistic vs. deterministic AI: Why AI answers change",
+      "url": "https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 7,
+      "title": "TakTakBeam",
+      "url": "https://www.producthunt.com/products/taktakbeam",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 8,
+      "title": "AI Search Console by Writesonic",
+      "url": "https://www.producthunt.com/products/writesonic-2",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+      "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 10,
+      "title": "Sociable: YouTube launches platform insights dashboard",
+      "url": "https://www.marketingdive.com/news/youtube-launches-platform-insights-dashboard/876990/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 11,
+      "title": "AI is not a strategy, but making good choices can be",
+      "url": "https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 12,
+      "title": "Why more creative isn’t the same as smarter creative",
+      "url": "https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 13,
+      "title": "Agentic AI is the new ad agency, bringing opportunities and risks",
+      "url": "https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 14,
+      "title": "Dove Men sets Super Bowl return as it mounts brand refresh",
+      "url": "https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 15,
+      "title": "Beyond the Holiday Rush: How Target and Goodwipes Turn Seasonal Shopping Into Year-Round Brand Loyalty",
+      "url": "https://www.adweek.com/brand-marketing/beyond-the-holiday-rush-how-target-and-goodwipes-turn-seasonal-shopping-into-year-round-brand-loyalty/",
+      "source": "Adweek"
+    },
+    {
+      "id": 16,
+      "title": "CMOs see marketing’s business impact grow. CEOs aren’t so sure.",
+      "url": "https://www.marketingdive.com/news/cmos-see-marketings-business-impact-grow-ceos-arent-so-sure/876840/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 17,
+      "title": "Shoppers Can Now Buy Directly Within YouTube Ads",
+      "url": "https://www.adweek.com/commerce/shoppers-can-now-buy-directly-within-youtube-ads/",
+      "source": "Adweek"
+    },
+    {
+      "id": 18,
+      "title": "5 Questions For&#8230;Fox News&#8217; Lucas Tomlinson, Who Witnessed Fort Hood Shooter Execution",
+      "url": "https://www.adweek.com/tvnewser/5-questions-forfox-news-lucas-tomlinson-who-witnessed-fort-hood-shooter-execution/",
+      "source": "Adweek"
+    },
+    {
+      "id": 19,
+      "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
+      "url": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+      "source": "Adweek"
+    },
+    {
+      "id": 20,
+      "title": "More Media Companies Piling In Gives Creators the Upper Hand",
+      "url": "https://www.adweek.com/media/everyone-creator-company-now/",
+      "source": "Adweek"
+    },
+    {
+      "id": 21,
+      "title": "7 Branded Entertainment Projects Worth Watching From 2026",
+      "url": "https://www.adweek.com/creativity/7-branded-entertainment-projects-worth-watching-from-2026/",
+      "source": "Adweek"
+    },
+    {
+      "id": 22,
+      "title": "Dove Men Returns to Super Bowl For the First Time in 12 Years",
+      "url": "https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/",
+      "source": "Adweek"
+    },
+    {
+      "id": 23,
+      "title": "Confessions: AI drove my SEO agency out of business, now I’m a pharmacist",
+      "url": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 24,
+      "title": "Reuters is building a market for its journalism in enterprise AI",
+      "url": "https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 25,
+      "title": "Media Briefing: Publishers made more affiliate revenue from less Black Friday traffic",
+      "url": "https://digiday.com/media/media-briefing-publishers-made-more-affiliate-revenue-from-less-black-friday-traffic/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 26,
+      "title": "Watch every session from the Digiday Programmatic Marketing Summit, December 2026",
+      "url": "https://digiday.com/media-buying/watch-every-session-from-the-digiday-programmatic-marketing-summit-december-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 27,
+      "title": "Creators are undervalued by $50 billion, but closing the gap with TV will take time",
+      "url": "https://digiday.com/media/creators-are-undervalued-by-50-billion-but-closing-the-gap-with-tv-will-take-time/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 28,
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 29,
+      "title": "The Game Awards 2026: All the biggest news and trailers",
+      "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "source": "The Verge"
+    },
+    {
+      "id": 30,
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "source": "Wired"
+    },
+    {
+      "id": 31,
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "source": "Wired"
+    },
+    {
+      "id": 32,
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 33,
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 34,
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 35,
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "source": "The Verge"
+    },
+    {
+      "id": 36,
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge"
+    },
+    {
+      "id": 37,
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 38,
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+      "source": "The Verge"
+    },
+    {
+      "id": 39,
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge"
+    },
+    {
+      "id": 40,
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 41,
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 44,
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "source": "Wired"
+    },
+    {
+      "id": 45,
+      "title": "The FCC has failed to whack DJI’s latest mole",
+      "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+      "source": "The Verge"
+    },
+    {
+      "id": 46,
+      "title": "Is Nvidia Too Big to Fail?",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+      "source": "Wired"
+    },
+    {
+      "id": 47,
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge"
+    },
+    {
+      "id": 48,
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 49,
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 50,
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "source": "Wired"
+    },
+    {
+      "id": 51,
+      "title": "The Verge’s 2026 holiday gift guide for moms",
+      "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+      "source": "The Verge"
+    },
+    {
+      "id": 52,
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 53,
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 54,
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 55,
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 56,
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 57,
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 58,
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 59,
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "source": "Wired"
+    },
+    {
+      "id": 60,
+      "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+      "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+      "source": "Wired"
+    },
+    {
+      "id": 61,
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 62,
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 63,
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 64,
+      "title": "The Best Last-Minute Gifts You Can Get Delivered in Hours, Not Days",
+      "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
+      "source": "Wired"
+    },
+    {
+      "id": 65,
+      "title": "Meta Muse Charm Review: Spectacularly Pointless",
+      "url": "https://www.wired.com/review/meta-muse-charm/",
+      "source": "Wired"
+    },
+    {
+      "id": 66,
+      "title": "The 5 Best Lightweight Laptops (2026): Quality Without Compromise",
+      "url": "https://www.wired.com/story/the-best-lightweight-laptops/",
+      "source": "Wired"
+    },
+    {
+      "id": 67,
+      "title": "Best Gifts for Gym Bros: Fitness Tech and Workout Gear (2026)",
+      "url": "https://www.wired.com/gallery/gifts-for-gym-bros-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 68,
+      "title": "Best Bluetooth Speaker (2026): JBL, Sonos, Marshall, and More",
+      "url": "https://www.wired.com/story/best-bluetooth-speakers/",
+      "source": "Wired"
+    },
+    {
+      "id": 69,
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 70,
+      "title": "The 12 Best Gifts for Music Lovers",
+      "url": "https://www.wired.com/story/the-12-best-gifts-for-music-lovers/",
+      "source": "Wired"
+    },
+    {
+      "id": 71,
+      "title": "My Go-To Travel Outfit From Comfrt Is Half-Price",
+      "url": "https://www.wired.com/story/comfrt-airplane-mode-deal/",
+      "source": "Wired"
+    },
+    {
+      "id": 72,
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 73,
+      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+      "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+      "source": "Wired"
+    },
+    {
+      "id": 74,
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "source": "Wired"
+    },
+    {
+      "id": 75,
+      "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
+      "url": "https://www.wired.com/story/sams-club-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 76,
+      "title": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+      "url": "https://www.wired.com/story/naturepedic-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 77,
+      "title": "Lovehoney Coupon Offers: 70% Off",
+      "url": "https://www.wired.com/story/lovehoney-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 78,
+      "title": "Ruggable Discount Code: 30% Off Rugs | December 2026",
+      "url": "https://www.wired.com/story/ruggable-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 79,
+      "title": "Chirp Discount Codes: 67% Off",
+      "url": "https://www.wired.com/story/chirp-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 80,
+      "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
+      "url": "https://www.wired.com/story/barkbox-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 81,
+      "title": "Breville Promo Code: $700 Off | December 2026",
+      "url": "https://www.wired.com/story/breville-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 82,
+      "title": "Visible Promo Codes and Coupons for December 2026",
+      "url": "https://www.wired.com/story/visible-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 83,
+      "title": "Factor Promo Code: 50% Off Off Meal Prep",
+      "url": "https://www.wired.com/story/factor-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 84,
+      "title": "Vivid Seats Promo Codes and Deals: Get 10% Off",
+      "url": "https://www.wired.com/story/vivid-seats-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 85,
+      "title": "T-Mobile Promo Codes: 25% Off | December 2026",
+      "url": "https://www.wired.com/story/t-mobile-business-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 86,
+      "title": "SelectBlinds Promo Codes & Coupons: 10% Off",
+      "url": "https://www.wired.com/story/select-blinds-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 87,
+      "title": "AI Search Console by Writesonic",
+      "url": "https://www.producthunt.com/products/writesonic-2",
+      "source": "Product Hunt"
+    }
+  ]
+}
