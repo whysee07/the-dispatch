@@ -1,0 +1,124 @@
+{
+  "section": "music",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:15:01.111339+00:00",
+  "genres": [
+    "Rock",
+    "Indie",
+    "Pop",
+    "House",
+    "Indie Indian",
+    "Bollywood",
+    "Desi hip-hop"
+  ],
+  "news": [
+    {
+      "title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
+      "source": "Pitchfork",
+      "url": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/",
+      "age": "2d"
+    },
+    {
+      "title": "The Weeknd and Justice Premiere New Song in GTA VI Universe",
+      "source": "Pitchfork",
+      "url": "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/",
+      "age": "2d"
+    },
+    {
+      "title": "Gary Clark Jr. to Make His India Debut at Mahindra Blues 2027 in Mumbai",
+      "source": "Rolling Stone India",
+      "url": "https://rollingstoneindia.com/mahindra-blues-festival-2027-lineup-gary-clark-jr-sheryl-youngblood/",
+      "age": "2d"
+    }
+  ],
+  "tracks": [
+    {
+      "title": "Blue Light",
+      "artist": "Dead Man's Bones",
+      "why": "Ryan Gosling's eerie indie project returns with a ghostly, atmospheric ballad about aging.",
+      "genre": "Indie",
+      "geo": "world"
+    },
+    {
+      "title": "My Only Vice",
+      "artist": "The Weeknd & Justice",
+      "why": "A sleek, high-octane synth-pop collision built for late-night city cruising.",
+      "genre": "Pop",
+      "geo": "world"
+    },
+    {
+      "title": "Stained Ceilings (Part 2)",
+      "artist": "Stove God Cooks feat. Pusha T",
+      "why": "A masterclass in gritty, coke-rap storytelling framed by luxurious soul samples.",
+      "genre": "Rock",
+      "geo": "world"
+    },
+    {
+      "title": "Kora",
+      "artist": "Kanishk Seth",
+      "why": "An intoxicating blend of classical Indian spiritualism and modern electronic textures.",
+      "genre": "Indie Indian",
+      "geo": "india"
+    },
+    {
+      "title": "Kya Zamaana Tha",
+      "artist": "Mithoon",
+      "why": "A grand cinematic arrangement that brings nostalgic Bollywood romance back to center stage.",
+      "genre": "Bollywood",
+      "geo": "india"
+    },
+    {
+      "title": "Tauba",
+      "artist": "Seedhe Maut",
+      "why": "Razor-sharp bars and relentless beats capturing the pulse of Delhi's underground rap scene.",
+      "genre": "Desi hip-hop",
+      "geo": "india"
+    }
+  ],
+  "charts": {
+    "global": [
+      {
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter"
+      },
+      {
+        "title": "BIRDS OF A FEATHER",
+        "artist": "Billie Eilish"
+      },
+      {
+        "title": "Good Luck, Babe!",
+        "artist": "Chappell Roan"
+      },
+      {
+        "title": "Not Like Us",
+        "artist": "Kendrick Lamar"
+      },
+      {
+        "title": "Taste",
+        "artist": "Sabrina Carpenter"
+      }
+    ],
+    "india": [
+      {
+        "title": "Aayi Nai",
+        "artist": "Sachin-Jigar, Pawan Singh, Divya Kumar"
+      },
+      {
+        "title": "Tauba Tauba",
+        "artist": "Badshah, Karan Aujla"
+      },
+      {
+        "title": "Millionaire",
+        "artist": "Karan Aujla"
+      },
+      {
+        "title": "Sajni",
+        "artist": "Ram Sampath, Arijit Singh"
+      },
+      {
+        "title": "Jo Tum Aa Gaye Ho",
+        "artist": "Vishal Mishra"
+      }
+    ]
+  }
+}
