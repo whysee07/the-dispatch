@@ -1,0 +1,465 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T02:47:51.051046+00:00",
+  "raw_text": "☕ THE LEAD\n**The agentic shopping hype cycle is crashing hard into reality.**\nWhile tech headlines breathlessly forecast a robot revolution in commerce, recent earnings calls reveal a much funnier, sobering truth: actual agentic shopping is currently operating at a rounding error [S12]. Uber’s CFO noted that out of roughly 320 million trips and orders during Halloween week, bots booked a grand total of four rides and about 500 food deliveries [S12]. Even WPP’s CTO admits that agentic buying tech technically works, but deployment is stalled because publishers and platforms haven’t built the commercial and operating models to support it [S24]. Marketers sweating over immediate autonomous disruption can unclench for a minute. The infrastructure is a ghost town, meaning your standard digital strategy has a lot more life left in it than the thought leaders want to admit.\n\n📣 QUICK HITS\n**Meta’s personal AI push hits a wall.**\nDespite dedicating nearly half of its Q4 advertising budget to market Muse, user growth has effectively stalled [S11]. It turns out throwing nine-figure ad spends at an agent nobody asked for won't force mass adoption.\n\n**Netflix scores a massive live-sports coup.**\nThe streamer officially wrestled World Cup broadcasting rights away from FIFA, immediately drawing a sharp public rebuke from Fox Sports [S13]. Traditional broadcast execs are sweating as streaming giants aggressively rewrite the playbook for live global events.\n\n**Retail media networks eye the billion-dollar club.**\nLowe’s Media Network announced it is hurtling toward a massive $1 billion ad business, with 2026 earnings already projected to clear $500 million [S19]. Every brick-and-mortar retailer is transforming their checkout data into a high-margin media machine.\n\n**Threads carves out a tighter inner circle.**\nMeta is rolling out a \"Close Friends\" equivalent for Threads, letting users share unfiltered posts with up to 50 select connections [S42]. The feature attempts to inject intimate, low-stakes community building into a public-square network.\n\n🎯 THE PMM DESK\n**Ritual expands its lifecycle positioning.**\nWellness brand Ritual is leveraging its decade-long customer trust to launch a perimenopause product line, cleanly moving historical buyers into a brand-new life stage [S5]. As a PMM, this is a masterclass in retention-led expansion; instead of hunting entirely new demographics, they mapped their core messaging to a captive audience aging right along with the company.\n\n**HubSpot introduces marketers to \"query fan-out.\"**\nA new industry breakdown explains how AI search tools quietly execute secondary searches behind the scenes—checking prices, reviews, and comparisons—before citing a source [S7]. For product marketers, this means top-of-funnel content strategy must now optimize for the secondary web ecosystems that AI models cross-reference, rather than just raw keyword ranking.\n\n🧠 PMM 101\n**The concept:** Lifecycle Expansion Positioning\nWhat it is: Aligning your product messaging and roadmap expansions with the natural life stages of your existing customer base rather than constantly pivoting to chase cold audiences. It shifts your value proposition from acquisition-focused to long-term relational value.\nWhy it matters: It dramatically lowers acquisition friction because your buyers already trust your core brand equity.\nSee it today: Ritual targeting its decade-old prenatal community with new perimenopause products as those customers age up [S5].\nTry it: Map your top three customer segments' lifecycle milestones for next year and write one bespoke value proposition for each.\n\n🧩 PRODUCT CORNER\n**OpenAI drops native multi-modal processing with Astra.**\nThe new flagship model can natively perceive audio and video streams without breaking them down into static transcripts first [S37]. For product teams building interactive experiences, this leap removes massive latency bottlenecks that used to choke real-time media applications.\n\n🔧 TOOL DROP\n**Superintendent** — SQL desktop app designed for you and your AI to query CSVs and databases seamlessly.\nBest for: Data-heavy marketers and analysts · Free tier: Yes · Honest take: Genuinely useful if you're tired of writing raw SQL joins just to pull a campaign hygiene report.\n\n⚡ SPEED ROUND\n🪐 SpaceX built a 64-foot wall around its data center to block noise complaints, proving that even rocket scientists struggle with local PR [S30].\n🤖 Matic teased a child-sized housekeeping robot with arms named Droid ahead of a full spring launch [S31].\n🎮 *GTA VI* swept The Game Awards to absolutely zero surprise from anyone who understands modern pop culture [S74].\n⚡ LiveWire, the electric motorcycle spin-off of Harley-Davidson, officially filed for Chapter 11 bankruptcy [S34].\n🔒 Google’s SynthID Detector can now spot C2PA metadata, making it easier to track AI-generated and edited media across platforms [S2].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 2,
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge"
+    },
+    {
+      "id": 3,
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 4,
+      "title": "Ticker: CNN Mourns Tragic Passing of Field Producer Kareem Khadder",
+      "url": "https://www.adweek.com/tvnewser/ticker-cnn-mourns-tragic-passing-of-field-producer-kareem-khadder/",
+      "source": "Adweek"
+    },
+    {
+      "id": 5,
+      "title": "Inside Ritual’s push into perimenopause products",
+      "url": "https://www.marketingbrew.com/stories/ritual-perimenopause-products-marketing-strategy?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 6,
+      "title": "Launch fast  without sacrificing brand, compliance, or sustainability",
+      "url": "https://www.productmarketingalliance.com/launch-fast-without-sacrificing-brand-compliance-or-sustainability/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 7,
+      "title": "What is query fan-out? A marketer's guide to how AI search picks sources",
+      "url": "https://blog.hubspot.com/marketing/query-fan-out",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 8,
+      "title": "Lumo Code",
+      "url": "https://www.producthunt.com/products/proton-2",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "Pane",
+      "url": "https://www.producthunt.com/products/pane-3",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 10,
+      "title": "Coworking with Jonathan Chanti",
+      "url": "https://www.marketingbrew.com/stories/coworking-with-jonathan-chanti?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 11,
+      "title": "Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway",
+      "url": "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+      "source": "Adweek"
+    },
+    {
+      "id": 12,
+      "title": "Agentic shopping accounted for a tiny percentage of sales in 2026. How big could it get in 2027?",
+      "url": "https://www.marketingbrew.com/stories/agentic-shopping-growth-obstacles-to-adoption?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 13,
+      "title": "Netflix Wins World Cup Rights from FIFA, Drawing Fox Rebuke",
+      "url": "https://www.adweek.com/convergent-tv/netflix-wins-world-cup-rights-from-fifa-drawing-fox-rebuke/",
+      "source": "Adweek"
+    },
+    {
+      "id": 14,
+      "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
+      "url": "https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 15,
+      "title": "Callen&#8217;s Renan Molin Designs Campaigns and Backpacks",
+      "url": "https://www.adweek.com/agencies/callens-renan-molin-designs-campaigns-and-backpacks/",
+      "source": "Adweek"
+    },
+    {
+      "id": 16,
+      "title": "Tuesday, Dec. 8 Daily Cable News Ratings: Gutfeld! Takes Primetime Demo",
+      "url": "https://www.adweek.com/tvnewser/tuesday-dec-8-2026-daily-cable-news-ratings/",
+      "source": "Adweek"
+    },
+    {
+      "id": 17,
+      "title": "SMS marketing strategy: From consent to conversion [2026]",
+      "url": "https://blog.hubspot.com/marketing/sms-marketing-strategy",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 18,
+      "title": "Campaign Trail: Dunkin’ brings funky flavor to at-home coffee category",
+      "url": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 19,
+      "title": "Lowe’s Is Targeting a $1 Billion Ad Business",
+      "url": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/",
+      "source": "Adweek"
+    },
+    {
+      "id": 20,
+      "title": "Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney",
+      "url": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/",
+      "source": "Adweek"
+    },
+    {
+      "id": 21,
+      "title": "Mythical&#8217;s Jacob Moncrief: &#8216;We&#8217;re Getting the Same RFPs as Major Digital Publishers&#8217;",
+      "url": "https://www.adweek.com/media/mythicals-jacob-moncrief-were-getting-the-same-rfps-as-major-digital-publishers/",
+      "source": "Adweek"
+    },
+    {
+      "id": 22,
+      "title": "Week of Nov 30 Evening News Ratings: World News Tonight Holds Audience",
+      "url": "https://www.adweek.com/tvnewser/week-of-nov-30-2026-evening-news-ratings/",
+      "source": "Adweek"
+    },
+    {
+      "id": 23,
+      "title": "Monday, Dec. 7 Daily Cable News Ratings: Rachel Maddow is No.1 at 9 p.m.",
+      "url": "https://www.adweek.com/tvnewser/monday-dec-7-daily-cable-news-ratings-rachel-maddow-is-no1-at-9-pm/",
+      "source": "Adweek"
+    },
+    {
+      "id": 24,
+      "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
+      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 25,
+      "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+      "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 26,
+      "title": "The rise of AI scam marketing",
+      "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 27,
+      "title": "Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now",
+      "url": "https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 28,
+      "title": "Superintendent",
+      "url": "https://www.producthunt.com/products/superintendent-app",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 29,
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "source": "The Verge"
+    },
+    {
+      "id": 30,
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 31,
+      "title": "Matic is making a robot with arms",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "source": "The Verge"
+    },
+    {
+      "id": 32,
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "source": "The Verge"
+    },
+    {
+      "id": 33,
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "source": "The Verge"
+    },
+    {
+      "id": 34,
+      "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
+      "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+      "source": "The Verge"
+    },
+    {
+      "id": 35,
+      "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
+      "url": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "Amazon’s newest Kindles just received their first big discount",
+      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 37,
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge"
+    },
+    {
+      "id": 38,
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 39,
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 40,
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "source": "The Verge"
+    },
+    {
+      "id": 41,
+      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "source": "The Verge"
+    },
+    {
+      "id": 42,
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "What Counts As a Measles Death?",
+      "url": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+      "source": "Wired"
+    },
+    {
+      "id": 44,
+      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+      "source": "Wired"
+    },
+    {
+      "id": 45,
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 46,
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 47,
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 48,
+      "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
+      "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 49,
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 50,
+      "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+      "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+      "source": "Wired"
+    },
+    {
+      "id": 51,
+      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
+      "url": "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/",
+      "source": "Wired"
+    },
+    {
+      "id": 52,
+      "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
+      "url": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
+      "source": "Wired"
+    },
+    {
+      "id": 53,
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 54,
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 55,
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 56,
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 57,
+      "title": "Priceline Promo Codes & Coupons: 10% Off December 2026",
+      "url": "https://www.wired.com/story/priceline-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 58,
+      "title": "Hotels.com Coupon Codes: 50% Off for December 2026",
+      "url": "https://www.wired.com/story/hotels-com-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 59,
+      "title": "Lego Promo Code | 20% Off December 2026",
+      "url": "https://www.wired.com/story/lego-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 60,
+      "title": "Hydrow Discount Code: Save Up to $150 | December 2026",
+      "url": "https://www.wired.com/story/hydrow-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 61,
+      "title": "HelloFresh Promo Codes: 55% Off for December 2026",
+      "url": "https://www.wired.com/story/hellofresh-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 62,
+      "title": "Birdfy Discount Codes: 15% Off Sitewide",
+      "url": "https://www.wired.com/story/birdfy-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 63,
+      "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
+      "url": "https://www.wired.com/story/airdoctor-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 64,
+      "title": "Acer Promo Codes: 40% Off",
+      "url": "https://www.wired.com/story/acer-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 65,
+      "title": "Logitech Promo Codes and Deals: Up to $100 Off",
+      "url": "https://www.wired.com/story/logitech-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 66,
+      "title": "PlayStation Discount Code: 15% Off | December 2026",
+      "url": "https://www.wired.com/story/playstation-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 67,
+      "title": "L.L.Bean Promo Codes and Coupons: 75% Off",
+      "url": "https://www.wired.com/story/ll-bean-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 68,
+      "title": "Western Digital Promo Code: 15% Off",
+      "url": "https://www.wired.com/story/western-digital-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 69,
+      "title": "Maytag Promo Codes: 15% Off Appliances",
+      "url": "https://www.wired.com/story/maytag-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 70,
+      "title": "Fanatics Promo Code: 10% Off",
+      "url": "https://www.wired.com/story/fanatics-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 71,
+      "title": "Womanizer Coupons: Save 15% in December 2026",
+      "url": "https://www.wired.com/story/womanizer-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 72,
+      "title": "ExpressVPN Coupons: 80% Off",
+      "url": "https://www.wired.com/story/expressvpn-coupons/",
+      "source": "Wired"
+    },
+    {
+      "id": 73,
+      "title": "Ring Promo Code: 50% Off",
+      "url": "https://www.wired.com/story/ring-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 74,
+      "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+      "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
+      "source": "Wired"
+    },
+    {
+      "id": 75,
+      "title": "Superintendent",
+      "url": "https://www.producthunt.com/products/superintendent-app",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 76,
+      "title": "Lumo Code",
+      "url": "https://www.producthunt.com/products/proton-2",
+      "source": "Product Hunt"
+    }
+  ]
+}
