@@ -1,0 +1,525 @@
+{
+  "feed": "brief",
+  "feed_name": "Daily Brief",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T02:02:39.056059+00:00",
+  "raw_text": "Money Talk\n\n- **Congress kicks the can on the budget.**\n  President Trump signed a stopgap measure keeping government agencies funded through mid-March, because Washington apparently loves a good cliffhanger [S1][S17]. \n- **Principal Financial locks out anxious savers.**\n  A brutal system outage has left customers staring at locked 401(k) accounts for days, raising serious questions about where the financial sector's safety nets actually went [S3].\n- **Manchester City’s image rights face a massive tax reckoning.**\n  A forensic analysis suggests the club may have ducked up to £58 million in taxes across eight seasons by masking player payments as image rights [S11].\n- **Janus Henderson drops a macro growth scare.**\n  Market strategists are warning of an incoming Fed dilemma, though they stress it’s a time to stay calm rather than dive under your desk [S4].\n\nWorld Lore\n\n- **Serbian arms manufacturing plant rocked by massive blast.**\n  An enormous explosion tore through the skies near Belgrade, throwing a major wrench into the Balkans' biggest defense hub [S21][S34].\n- **Catalan separatist Puigdemont creeps back home.**\n  After nine years of self-imposed exile following the 2017 independence referendum, the 63-year-old is back on Spanish soil [S23].\n- **Canada and India kiss and make up on trade.**\n  Prime Ministers Mark Carney and Narendra Modi wrapped up a massive free trade agreement meant to slash tariffs on 95% of bilateral trade [S32].\n- **Belgium's government implodes over a budget battle.**\n  Prime Minister Bart de Wever handed in his resignation to King Philippe after hitting an absolute brick wall on budget negotiations [S35].\n\nTech Tea\n\n- **Seagate sells out the entire year of 2023—er, 2027—hard drive supply.**\n  Surging demand has wiped out next year's HDD inventory entirely, letting Seagate jack up margins from 20% to a ridiculous 60% as it tests price ceilings [S36].\n- **OpenAI’s mathematical flex passes the vibe check.**\n  The lab's formal proof of the Extended Riemann Hypothesis successfully cleared lean checks, proving AI can do actual heavy math instead of just hallucinating your emails [S38].\n- **Former AI safety insiders take their grievances to Capitol Hill.**\n  Ex-employees from OpenAI and Anthropic are lobbying lawmakers for strict regulations, arguing that relentless lab competition has completely gutted internal safety guardrails [S45].\n- **OpenAI drops the brutal caloric equivalent of a ChatGPT query.**\n  A new technical report reveals a single query burns a median 0.33 watt-hours, forcing us to measure AI's energy appetite in real-world infrastructure tolls rather than silly analogies [S48].\n\nCreator Szn\n\n- **WPP decides AI buying agents are a reality check.**\n  The ad giant's CTO is pushing agentic buying as a commercial execution problem rather than a pure tech hurdle, aiming straight for intellectual property over traditional auctions [S56].\n- **Visa fights off an avalanche of AI-generated scams.**\n  Thanks to crafty generative tools, fraudsters are scaling up; Visa reported blocking 75% more payment-related scam volume this Black Friday compared to last year [S58].\n- **Agencies hand the programmatic keys to robots.**\n  Just as media buyers finally clawed back control of programmatic ad tech from middlemen, they're enthusiastically turning the wheel over to autonomous AI agents [S57].\n\nSupply Lines\n\n- **DHL gets popped by a cyberattack.**\n  The logistics giant disclosed that an outside party successfully breached its systems, joining a painfully long list of supply chain outfits getting hit with cyber incidents [S63][S75].\n- **Amazon supercharges grocery and tests wild delivery hardware.**\n  The e-commerce behemoth expanded same-day grocery delivery to thousands of new U.S. communities while simultaneously testing delivery robots in Austin and catching flak over drone noise in Idaho [S67][S82][S83][S84].\n- **Gofo clamps down on heavy holiday parcels.**\n  Amid a punishing peak season surge, carrier Gofo is restricting heavier package entries and urging customers to route bulky shipments elsewhere [S65].\n- **DHL advances autonomous baggage trials at Heathrow.**\n  Teaming up with Oxa and Applied EV, DHL is pushing ahead with driverless electric vehicles for airside baggage operations [S76][S77][S78].\n- **Warehousing costs hit peak pandemic levels.**\n  Shrinking capacity sent warehousing prices soaring back to COVID-era highs, guaranteeing structural transportation pressure well into 2027 [S60].\n- **US intermodal bottlenecks worsen under peak freight pressure.**\n  Sky-high retail forecasts, looming tariffs, and a compressed pre-Chinese New Year shipping window are combining to choke rail hubs and West Coast port gateways [S69].\n\nSpeed Round\n\n- - Congress managed to avoid a government shutdown, but let's be honest, they'll just recreate the exact same panic in March [S1][S17].\n- - VP JD Vance warned a roomful of CEOs that they better share their AI gains with workers or face a populist revolution [S18].\n- - Ledger is sounding the alarm for crypto holders to move funds away from vulnerable older Taproot address apps [S49].\n- - Transnet’s crippled Navis N4 system has left truckers sweating out three-day queues in a brutal 40°C Cape Town heatwave [S72].\n- - BMW got dinged with a $24M DOJ penalty for allegedly dodging Section 301 tariffs on X7 SUV roof rails [S66].\n- - The world's top three container lines are officially queuing up to bid on two massive new Panama Canal transhipment terminals [S71].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 2,
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 3,
+      "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 4,
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 5,
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 6,
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 7,
+      "title": "Free kids' Christmas events at 'challenging time'",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 8,
+      "title": "Food bank fears closure could lead to shoplifting",
+      "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 9,
+      "title": "Lego owner set to take over UK theme park giant",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 10,
+      "title": "Recycling centre looking to make Christmas more affordable",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 11,
+      "title": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+      "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 12,
+      "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+      "url": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 13,
+      "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
+      "url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 14,
+      "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
+      "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 15,
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 16,
+      "title": "Eisenkot appoints Ron Prosor as Israel's new U.S. ambassador",
+      "url": "https://www.axios.com/2026/12/12/eisenkot-ron-prosor-israel-ambassador-us",
+      "source": "Axios"
+    },
+    {
+      "id": 17,
+      "title": "Why Congress keeps flirting with government shutdowns",
+      "url": "https://www.axios.com/2026/12/12/why-government-shutdowns-keep-happening",
+      "source": "Axios"
+    },
+    {
+      "id": 18,
+      "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+      "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+      "source": "Axios"
+    },
+    {
+      "id": 19,
+      "title": "AI-fueled chaos marches into everyday life",
+      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+      "source": "Axios"
+    },
+    {
+      "id": 20,
+      "title": "Congress suddenly wants to clean up its own act",
+      "url": "https://www.axios.com/2026/12/11/congress-term-limits-stock-trading-age",
+      "source": "Axios"
+    },
+    {
+      "id": 21,
+      "title": "Massive explosion rips through Serbian sky early Saturday morning",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+      "source": "NPR World"
+    },
+    {
+      "id": 22,
+      "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+      "source": "NPR World"
+    },
+    {
+      "id": 23,
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "source": "NPR World"
+    },
+    {
+      "id": 24,
+      "title": "Will the UN enter the new year without a secretary-general?",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
+      "source": "NPR World"
+    },
+    {
+      "id": 25,
+      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+      "source": "NPR World"
+    },
+    {
+      "id": 26,
+      "title": "Hacker Exposes Security Flaws in Six Countries’ Immigration Systems",
+      "url": "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 27,
+      "title": "The Authoritarian AI Paradox",
+      "url": "https://foreignpolicy.com/2026/12/11/artificial-intelligence-ai-authoritarian-governments-dictatorship-information-problem/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 28,
+      "title": "Here Comes a ‘Dr. Strangelove’ for AI",
+      "url": "https://foreignpolicy.com/2026/12/11/artificial-movie-review-film-ai-dr-strangelove/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 29,
+      "title": "What in the World?",
+      "url": "https://foreignpolicy.com/2026/12/11/news-quiz-trump-demand-afd-germany-iran-shutdown-taliban/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 30,
+      "title": "The Jews Who Rejected Zionism",
+      "url": "https://foreignpolicy.com/2026/12/11/israel-jews-zionism-bund-orthodox-moser-crabapple/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 31,
+      "title": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
+      "url": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 32,
+      "title": "India, Canada end trade talks to cut tariffs, Carney says",
+      "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 33,
+      "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+      "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 34,
+      "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+      "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 35,
+      "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+      "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 36,
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "source": "Hacker News"
+    },
+    {
+      "id": 37,
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "BMDS – Bare Metal Do Stuff",
+      "url": "https://github.com/jthwho/bmds",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 44,
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 45,
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 46,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge"
+    },
+    {
+      "id": 47,
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "source": "The Verge"
+    },
+    {
+      "id": 48,
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "source": "The Verge"
+    },
+    {
+      "id": 50,
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "source": "The Verge"
+    },
+    {
+      "id": 51,
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "source": "Wired"
+    },
+    {
+      "id": 52,
+      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "source": "Wired"
+    },
+    {
+      "id": 53,
+      "title": "The Arctic Gets a Failing Report Card for 2026",
+      "url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 54,
+      "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+      "url": "https://www.wired.com/story/gifts-for-book-lovers/",
+      "source": "Wired"
+    },
+    {
+      "id": 55,
+      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+      "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 56,
+      "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
+      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 57,
+      "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+      "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 58,
+      "title": "The rise of AI scam marketing",
+      "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 59,
+      "title": "Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now",
+      "url": "https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 60,
+      "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
+      "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 61,
+      "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+      "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 62,
+      "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
+      "url": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 63,
+      "title": "DHL discloses system hacked by outside party",
+      "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 64,
+      "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
+      "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 65,
+      "title": "Gofo restricts heavier package entry amid peak season volume surge",
+      "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 66,
+      "title": "BMW to pay almost $24M for tariff evasion allegations",
+      "url": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 67,
+      "title": "Amazon expands coverage of same-day delivery with fresh groceries",
+      "url": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 68,
+      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+      "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 69,
+      "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
+      "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 70,
+      "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
+      "url": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 71,
+      "title": "Carriers in line to develop new Panama Canal transhipment terminals",
+      "url": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 72,
+      "title": "Transnet eyes CapeTown port back online Monday, as trucker anger grows",
+      "url": "https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 73,
+      "title": "Demand the greatest threat to airlines serving Asia-Europe in 2027",
+      "url": "https://theloadstar.com/demand-the-greatest-threat-to-airlines-serving-asia-europe-in-2027/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 74,
+      "title": "Importing from China to Nigeria in 2027: A Practical Guide - DHL",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmxDNE9vZTd0WktaX3R4dGF6WC02Yml3b0pxZjR5Zlo2N0FBeWFzajNjQ2RnVERleUg1SUJ4OHpVQ3h5RlRwanI3aVN2ZmN1SkExMGtOSTRnYmZfOElFYi1wc0pvMThpRlVrVGxPN3ZLRG5PN0ZGb1plT3VGeDJmU1JfOS1IVXVhblFsWnVTcFJqZnlkUzlTTWJjVG9XdU5HNXNEY2gtMlFydnFZeEd4SXh5SmxhdDM0ak13dmF2VHpFWDBpSGtsXzVR?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 75,
+      "title": "DHL discloses system hacked by outside party - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkNxZC1lSm0zYjBBbzJaOThtaE1EQzFhZEVoN3JaMDZyOWJ1MXRsYmJ4dGpXM2RLWjVCejM3R21GY2J6S3cxUFBkblQ2NE1VcWtIWFhhdU1zazN2VGVDSnN1ZWVRSUdOZnVVekExOVJaMTBCNzA1RFgxMlc0NWYydjJheWY?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 76,
+      "title": "DHL advances autonomous baggage handling trials at Heathrow - Zag Daily",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY2ItYmZQb2lfVUxiNTc4VWwtUmMxNWlWaHdfV0tvYmFwRVZqdHJGbXhmY2phME9HRTlEWkJjUHNGWHJCa051NjVLZjY0NjJkOTBlMERYZ0hOckNtR3RrZ2NYSkluZFB1akhvaEl5d3NFNGw4bUlheGEtNWpOSUpYSFYxb3NmRnFoTUt3b0t3Y2FZQUlDWHc?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 77,
+      "title": "Oxa, DHL and Applied EV advance Heathrow autonomous airside logistics deployment programme - Highways News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQby1ySGhEVV9ORDgtcy1IMXF6THFpRjZ0V2NidlhfWHRJOXVGaDZwRFRQSjN1V0R2QkZtQllrWm5FTDJ3ckxMYVotTEY5U0lER0hMR0lXbWM3S3B5a1ROZEtIa0I0aklvclM1U0dpazFVYWhUcmxlNzFjdDJPLTNMSTBieWkzbzY2UkZVWEh5d29nZ3h6LWlWOHJ2RXZ1RXE5YkF6Y2drOThrRUpVdm85TDBZNm5Xd2s?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 78,
+      "title": "DHL, Oxa and Applied EV deploy driverless EVs for Heathrow baggage operations - Van Fleet World",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWm5kTmk0blJKR256VEdBb2loeWhBLTBhcm05YzgzYVBFQWp1ZmVlZ3BIWVF6Uk1xbk1raGRIeVNzTnI0MExpVFQ2QS1XMzVlNHAxRTdnM0hCU2ZGdHBOZlUzSnh6by1pcm9MNC1LYTdQRzhpN0UtWnkwd2hYZEJGM2VjUzJyRlJQcE1NeThNbTM5dWNOeG5TTlprc25lVXExVW5KLTVBWkU?oc=5",
+      "source": "DHL News"
+    },
+    {
+      "id": 79,
+      "title": "Holiday shipping deadlines are approaching: What to know before you send - fox61.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTElHQUpONHNrajhibWpuNjlfNTJqbWd5X3Z1a21UVFpFa09yMWVjNVdvYjdSVWVYQWtodDNub0hSUFhiYXlQX3U0bHpiS2N6ci0tdE5LNllSMWNsMDZ0RlJVUHVnaVk4aV9BMDQtSjZVTi1hWDFyZXNndFpoelZvdHNBaVF4dlpjdHRIZW8tVVk2SVBlV1MxWFZRWnV5dENPVFZvVXpNNlBqeWdsNldmZjNEWi1rYURlQ3BGNUV6NjhOQjdzZzRSUTlrRVpscUt3cnREbEtSZlJxbWVadC0zdy12OVZMQjlHeUxR?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 80,
+      "title": "What are the holiday shipping deadlines for USPS, FedEx and UPS? - WFAA",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanYwNERxb0tXeHFrdjRSMnFFdzNoRkJUUkJlWjBFcnJQc1Z2cFNMQzFUXzczZ3NSWXNRMUJwekFqWnRKUGxZOHp0c1ozREFwUFRmdGRBTm5xUnpjWlhDalA1YXVQbl9ldVNOUFR3bDZ2YTM3NmstR1RYcFdhZ2g1UnZwajc4YkotSXVyQU80WEtxaDR5WWtwMTl6RDlmSHhPRE1YWHg0SHE2VWh6aUo0X0FUaHhJb2YwWnAxbFhCRmtvQmZTTFpUTg?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 81,
+      "title": "FedEx Stock and Other Logistics Shares Riding Rerouted Trade - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1BZVHNIemNNYm1GSWhNQktIUFQxUkR2NVF6MXN2WVRzeG1SOEtHMHBPY3dRbnU3RExWakpzb21pTnJZcjZPMTNUM0NpVVphUUxCdE51UGZsRFNiOWdwVkFkcks2VGtjYmNYR2NwM2luZWRXcmRMTDBwajN2S19XSTlJcEhwRmVEeU5NTU1jV3YtaWxuZmI2N3V1X002UDk5?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 82,
+      "title": "Amazon Expands Same-Day Grocery Delivery to Over 3,000 U.S. Communities - Small Business Trends",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaUwzSnlwSmlBREJtUWFmU3FVTVZaQWJrYnVNY1AyTm9mRkVnNkloWUhWQkc5MWVGSlpHZDdRaDR5ckVQbXlMUmNtZzEteExxNmNJX2NWT1dJV3dadmIzY3ExVFk2NUZ3R2F5T09aelNRQmN5dDNwWkNlc0dpNWFlUDIwbm1zcnpoRU4xMjA2dWRPMFJwNGZEMVVSUFQzUQ?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 83,
+      "title": "Nampa residents protest Amazon drone noise, privacy fears - Idaho Press",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRS1idnUzMXNkdFQ0MDhzbF9fZHkzSDZZT1YwWXlNdHVUMlhhMXpYYTJleHFMY21Odjg1UnRnVVc0U1VkZk94UHQ4ZU8xRUdDVkhwUWMtSnhTXzFDR2k1UEVnQjEtd21xTkFYTHRxdGRBR2NaakVYVWd6Qm5lSzM3WlY2OWJCWUdOejdxZzZDVWRMVFBQTDZjWlVSRHZOSHJQMENUcmd1cGMwUGZxUTRROFFNaERCQXplX2xQUGdSVXl0QUh2dHlDZDBBSURsXzJNeWJCbFFJLWt0Q2ZT?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 84,
+      "title": "Amazon delivery robot spotted on test run in Austin - ABC13 Houston",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fRzZiZWY3UU5mbWo4LVpNZG9IRFplUmxOdUhQajAtcFJ2RnVyd3hTWV9JaGthcktYaW55b3JPWWoxOFBYWWd3NHUwYWJ1UQ?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 85,
+      "title": "Amazon Could Move Its Operations Out of America's Largest City. Will the Stock Feel It? - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3b0hzVGNaeW8wQlVtZUM0bGp4azNkMWVkMU9mUHh6WWp4SFlPM2V3SW1NUjBCSlJBVDZ6SF9Nc21lbGJTZ29zT3UyQ3JqdDhUNkw5RVU2NEsxUlNTUUxBSVoyWnJUQURTNVJsNzJoN3ZYUQ?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 86,
+      "title": "New York mayor Zohran Mamdani and council agree on Delivery Protection Act that Amazon warned will put 5 - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNM0RjZm9GYzlSbDJoSWh3Sjl4MzA0ZTZJbG5OTDBTRWwwVV9OV0FFeVdlTFc5dXhZRXgteFFiSGlRcE9UQXpwOXFTZzhvNnZ6RWRkdmRlZlBPTFU1QnVVWFF2RmtJTkt0NkpUX3U5TUw3Wk51dzl3OHB6Z1dHQzR1VTVlT001cGxLLU84UlQ1RWR0MmQ5YUtkbUlnOHgzNkR2empia1pGQWRNYlRPaWVic0lZRUZsRjZ2ZkxPTTZtTzZPSDg4VG1mVFUzWU9xZzUzMzlKZFpfQUJCUDBnUmZ0U290OFVsdFdnZzh5ZE1Bc3daV3YyZUNZOF9nLTduRGhXZmFBT2hPNGg1YWF3RENCdmI0VEVYeElRSGJTaTUyMGJIR3JyRmQ3SEJubFJJYXd2MHfSAbcCQVVfeXFMTTA5bkxBWnlNVU1QY250aF9NR1B4WF80ZGJyTlV6c3dVRXpwTjU4ZzFXZmFxYTJRZ2lsS2M1TDNrM01UcWpjc19wODVoeGgwUVpfdTFleXZkUW5yS3RreU5pRmNHSHZQTmc4Z0ZSRXNSY050RDJqVzA3WDg3MXlTckJHUFZfT0dTNTVBWUtyblVXTGV3bm0ydGZvSlJlWnZOVXhSTE85dFhPUEh5aDdKYi1pd2s1dU5GMWhUd2pobWhIa0Fzd2Jqd1cwbmdVbjREV2hZWFg4REk2OVRXWHRkby1MNnR3RHBFc1I2WUFsZGRQWDVqSDZMX3VNbFNicW5MQlJJQ3VWR2ZfN3FiVzZNVmxrcHpSVk5mTTcycnZiYW96Z1B3X0o5RjdhOFZveS1xSnN0OENDa2c?oc=5",
+      "source": "Amazon Logistics"
+    }
+  ]
+}
