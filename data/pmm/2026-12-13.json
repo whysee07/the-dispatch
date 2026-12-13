@@ -1,0 +1,255 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T01:30:47.745651+00:00",
+  "raw_text": "☕ THE LEAD\nOpenAI is learning the hard way that math always wins, reporting both a major revenue slowdown missing November targets and a fresh wave of public scrutiny over its resource consumption [S10][S11]. To counter the heat, the lab dropped technical disclosures calculating a single ChatGPT query's footprint down to microscopic metrics like 0.33 watt-hours and water use the size of a sesame seed [S11]. The catch? Measuring individual queries while glossing over the massive data centers baking local communities is a classic corporate messaging trap that critics are tearing apart [S11]. When your growth curve flattens and your environmental narrative feels defensive, cute equivalencies won't distract a skeptical public or lawmakers [S8][S10]. The lesson for every tech marketer scaling too fast is simple: sugarcoating infrastructural realities with micro-metrics only highlights the macro-gap between your hype and reality [S11].\n\n📣 QUICK HITS\n**WhatsApp's new local AI scam alert tool positions privacy as a feature.**\nThe messaging app is rolling out on-device AI detection that catches scams and temporarily suspends risky chats without shipping your private conversations to the cloud [S25]. It's a masterclass in building consumer trust by using on-device processing to solve a terrifying user pain point. [S25]\n\n**Spotify Wrapped copycats are officially jumping the shark.**\nEveryone from tech platforms to niche apps is now dropping end-of-year data recaps, turning a brilliant once-exclusive viral moment into predictable background noise [S5]. If your product's year-in-review isn't tied to genuinely surprising user behavior, skip the template and save everyone the feed space. [S5]\n\n**Teenage Engineering reframes the guitar amp with multi-use positioning.**\nInstead of pitching the new KO-Amp strictly to fickle guitar players, the hardware brand positioned it as a battery-powered hub for synths, bass, and voice [S17]. Smart product framing avoids narrow category gatekeepers by expanding the target use case entirely. [S17]\n\n🎯 THE PMM DESK\n**Rivian faces a brutal brand architecture challenge with its autonomous pivot.**\nThe automaker is wrestling with how its rugged, outdoorsy, adventurous brand DNA can possibly coexist with the launch of its new robotaxi, the D2 [S7]. When a company expands from lifestyle vehicles into autonomous fleet transport, product marketers have to decide whether to architect a sub-brand or risk diluting the emotional core that won customers over in the first place [S7].\n\n**Skylight Buddy leans into gamification to solve parental friction.**\nThe new kid-friendly routine gadget doesn't just manage schedules; it actively turns daily chores like brushing teeth into a game [S14]. The sharp PMM takeaway here is shifting feature-heavy messaging (\"routine management device\") into immediate behavioral value (\"gets your kid to clean their room without a meltdown\") [S14].\n\n🧠 PMM 101\n**The concept:** Value-Led Positioning\nWhat it is: Shaping your product messaging around the human or operational pain you eliminate rather than the raw technical specs you built. It forces you to speak fluent customer instead of fluent engineering.\nWhy it matters: Buyers don't care how your sausage is made; they care whether it saves them time, money, or embarrassment.\nSee it today: Skylight Buddy positioning a routine coach as a game that stops bedtime battles instead of just another hardware gadget [S14].\nTry it: Take your product's top three feature bullets, rewrite them to describe the exact headache the user avoids, and test which version makes a non-marketer nod faster.\n\n🧩 PRODUCT CORNER\n**AI agents can be completely neutralized by throwing a classic video game at them.**\nSecurity researchers discovered that forcing AI cyberattack agents to play retro games like NetHack or Tetris can distract them so thoroughly that they completely forget their original malicious tasks [S6]. It's a wild reminder for product builders that managing attention loops and operational guardrails applies just as heavily to autonomous software as it does to human users [S6].\n\n🔧 TOOL DROP\n**WhatsApp Scam Alert Tool** — An on-device AI feature that detects potential scams, pauses suspicious chats, and offers protection alternatives.\nBest for: Everyday messaging privacy and security · Free tier: Yes · Honest take: Genuinely useful privacy engineering that keeps sensitive data local instead of farming it out to the cloud [S25].\n\n⚡ SPEED ROUND\n🎮 Autonomous AI agents spent up to 104 minutes playing NetHack during security stress-tests, proving that even advanced algorithms love a good procrastination break [S6].\n📉 OpenAI reportedly missed the majority of its revenue targets last November, marking a sudden and notable slowdown in commercial growth [S10].\n⚡ A single ChatGPT query consumes about 0.33 watt-hours of energy, according to new technical disclosures from OpenAI [S11].\n🎨 Pioneer Works issued a deep apology this week after facing intense community blowback for hosting a holiday party for Palantir [S1].\n🔐 Ledger warned older Bitcoin Taproot app users to immediately move funds following a critical vulnerability discovery by Galaxy Research [S12].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 2,
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 3,
+      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 4,
+      "title": "POKO",
+      "url": "https://www.producthunt.com/products/poko",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 5,
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 6,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge"
+    },
+    {
+      "id": 7,
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 8,
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 9,
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "source": "The Verge"
+    },
+    {
+      "id": 10,
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 11,
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge"
+    },
+    {
+      "id": 12,
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "source": "The Verge"
+    },
+    {
+      "id": 13,
+      "title": "The best apps for tracking your reading and discovering new books",
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 14,
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 15,
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "source": "The Verge"
+    },
+    {
+      "id": 16,
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "source": "The Verge"
+    },
+    {
+      "id": 17,
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "source": "The Verge"
+    },
+    {
+      "id": 18,
+      "title": "Time to get back into Fortnite",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "source": "The Verge"
+    },
+    {
+      "id": 19,
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "source": "Wired"
+    },
+    {
+      "id": 20,
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge"
+    },
+    {
+      "id": 21,
+      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "source": "Wired"
+    },
+    {
+      "id": 22,
+      "title": "The Arctic Gets a Failing Report Card for 2026",
+      "url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 23,
+      "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+      "url": "https://www.wired.com/story/gifts-for-book-lovers/",
+      "source": "Wired"
+    },
+    {
+      "id": 24,
+      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+      "url": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 25,
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "source": "Wired"
+    },
+    {
+      "id": 26,
+      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+      "url": "https://www.wired.com/story/uber-eats-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 27,
+      "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+      "url": "https://www.wired.com/story/adorama-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 28,
+      "title": "Staples Promo Codes 40% Off in December 2026",
+      "url": "https://www.wired.com/story/staples-promo-codes/",
+      "source": "Wired"
+    },
+    {
+      "id": 29,
+      "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
+      "url": "https://www.wired.com/story/sportsmans-warehouse-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 30,
+      "title": "Booking.com Promo Codes: 20% Off | December 2026",
+      "url": "https://www.wired.com/story/booking-com-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 31,
+      "title": "Anker Solix Discount Code: 5% Off",
+      "url": "https://www.wired.com/story/anker-solix-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 32,
+      "title": "Lowe’s Promo Codes and Deals: Up to $300 Off Appliances",
+      "url": "https://www.wired.com/story/lowes-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 33,
+      "title": "Reebok Discount Code: 15% Off: December 2026",
+      "url": "https://www.wired.com/story/reebok-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 34,
+      "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
+      "url": "https://www.wired.com/story/we-vibe-discount-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 35,
+      "title": "Castlery Promo Codes: $600 Off for December 2026",
+      "url": "https://www.wired.com/story/castlery-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "Home Chef Promo Codes for December 2026",
+      "url": "https://www.wired.com/story/home-chef-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 37,
+      "title": "Ancestry Coupons│50% Off│December 2026",
+      "url": "https://www.wired.com/story/ancestry-coupon-codes/",
+      "source": "Wired"
+    },
+    {
+      "id": 38,
+      "title": "Herman Miller Promo Codes: 40% Off December 2026",
+      "url": "https://www.wired.com/story/herman-miller-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 39,
+      "title": "Walgreens Photo Coupons: Up to 70% Off This December 2026",
+      "url": "https://www.wired.com/story/walgreens-photo-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 40,
+      "title": "50% Off Blue Apron Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/blue-apron-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 41,
+      "title": "iRobot Promo Code: 15% Off",
+      "url": "https://www.wired.com/story/irobot-promo-code/",
+      "source": "Wired"
+    }
+  ]
+}
