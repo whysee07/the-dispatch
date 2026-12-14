@@ -1,0 +1,303 @@
+{
+  "feed": "ai",
+  "feed_name": "AI Insider",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T01:28:37.430194+00:00",
+  "raw_text": "**🔥 THE BIG STORY**\n\nSynthetic data generation and agentic autonomy have reached a critical velocity threshold, outstripping the internet's capacity to audit itself. New analysis reveals AI systems are now generating text volume equivalent to the entire public internet every 15 days [S35], while Google unveiled Nano Banana 3, an image generation model capable of surgical text, lighting, and layer-level manipulations that make synthetic assets indistinguishable from reality [S19]. Concurrently, commercial platforms like Amazon have quietly granted AI agents the authority to independently create and delete advertising audiences—without recording in change logs which entity executed the action [S2][S4]. The critical implication most operators will miss: we have crossed from human-supervised automation into an untraceable synthetic feedback loop, where enterprise agents alter production environments and publish synthetic content faster than legacy governance, watermarking, or logging frameworks can monitor [S2][S12][S35].\n\n---\n\n**🛠️ TOOL DROPS & UPDATES**\n\n- **Google introduces Nano Banana 3 with surgical image editing controls.**\n  The newly revealed image model enables precise layer separation, lighting adjustments, and synthetic text replacement that blends seamlessly into source photography [S19]. \n  *Who cares and why:* Creative directors, brand designers, and VFX artists who need non-destructive visual adjustments without re-rendering entire scenes from scratch [S19].\n\n- **Amazon grants AI agents audience creation and deletion privileges.**\n  Amazon's advertising platform now allows automated agents to autonomously spin up or purge targeted audience segments, though its internal change logs currently fail to distinguish between agent-driven and human-driven actions [S2][S4].\n  *Who cares and why:* Performance marketers and programmatic buyers who risk uncontrolled campaign drift and budget churn if autonomous agents operate without attribution logs [S2][S4].\n\n- **GPT-6.3 Astra expands across multimodal reasoning, video, and 3D pipelines.**\n  Independent evaluations and community implementations show the model achieving clean sweeps on complex radiology imaging, generating one-shot cinematic video timelapses, and orchestrating algorithmic trading agent teams [S34][S38][S44][S48].\n  *Who cares and why:* Technical product teams and quants looking to unify visual reasoning, code synthesis, and agentic planning under a single reasoning engine [S34][S38][S48].\n\n- **Claude user telemetry reveals enterprise demand pivoting toward safety.**\n  In a formal study surveying 490,074 active Claude and Claude Code users, Anthropic found that enterprise and technical practitioners now rank safety guardrails as their highest-priority product request [S3].\n  *Who cares and why:* Engineering leaders deploying autonomous agentic CLI tools who need strict operational containment rather than unconstrained model improvisation [S3].\n\n---\n\n**🎯 USE CASE SPOTLIGHT — BY ROLE**\n\n- **📣 Product Marketer**\n  *Audit autonomous ad segments before agentic drift occurs.*\n  Review Amazon ad dashboards immediately to identify audience segments spawned or decommissioned by automated agents, establishing manual spending ceilings before autonomous audience mutations inflate acquisition costs [S2][S4].\n\n- **📋 Product Manager**\n  *Eliminate user-story administrative fluff to accelerate specs.*\n  Adopt agile product veteran Jeff Patton's guidance on dropping legacy user-story templates and avoiding \"dancing bearware\" features, refocusing sprint backlogs on validated customer workflows rather than generic AI integration for its own sake [S15].\n\n- **🎨 Designer (UI/UX)**\n  *Execute non-destructive layer and lighting tweaks in production mockups.*\n  Use Nano Banana 3's layer separation and lighting controls to adjust hero graphics, interface illustrations, and localized text elements directly inside generated visuals without recreating source assets [S19].\n\n- **📸 Photographer**\n  *Re-light studio photography post-shoot without reshooting.*\n  Apply surgical lighting adjustment models to existing catalog shots to match seasonal palettes or correct white balance across multi-source client assets in minutes [S19].\n\n- **🎬 Videographer & Filmmaker**\n  *Generate complex architectural timelapses via single prompts.*\n  Leverage GPT-6.3 Astra's one-shot visual generation to storyboard and render photorealistic structural builds and cinematic environment passes without custom 3D rigging [S44][S48].\n\n- **📱 App Developer**\n  *Embed lightweight, agent-native 3D modeling directly into software builds.*\n  Integrate the new 1.2 MB pure-Rust 3D engine `sculta` into development workflows, giving coding agents a headless alternative to Blender via Model Context Protocol (MCP) to programmatically model B-rep geometry [S27].\n\n---\n\n**🔬 FROM THE LABS**\n\n- **Simulated 1% error rate in AI detectors reveals compounding false flags against formulaic writers.**\n  A statistical modeling study evaluated the real-world impact of AI detection engines (evaluating claims such as Turnitin's advertised 1% false positive rate) across longitudinal writing samples [S12]. The simulation demonstrated that when exposed to repeated writing tasks (such as 20 student or enterprise essays), a staggering 97.8% of repeat false flags concentrate heavily on just 12% of the author pool [S12]. While average writers faced only a 3.4% cumulative false-flag probability, writers with predictable, structured, or formulaic styles suffered a 69.5% cumulative chance of being incorrectly flagged as synthetic [S12]. This empirically disproves marketing claims that a 1% false positive rate represents negligible individual harm, proving that statistical text detectors systematically penalize consistent human professionals and non-native writers [S12].\n\n---\n\n**🚚 AI IN LOGISTICS & SUPPLY CHAIN**\n\n- **CargoSprint acquires MyCartage to build integrated AI air cargo platform.**\n  CargoSprint has finalized the acquisition of MyCartage to unify air freight logistics, drayage coordination, and dispatch automation under a centralized, AI-enhanced platform [S10]. This consolidation reflects an urgent push to automate fragmented middle-mile transfers and paper-heavy air ground operations through predictive scheduling [S10].\n\n- **Amazon Idaho drone delivery hubs hit resident petition threshold amid noise backlash.**\n  Amazon's drone delivery expansion in Nampa, Idaho faces escalating community resistance as an anti-drone petition passed 2,000 verified signatures, with residents describing the automated delivery flights as an intolerable auditory nuisance [S14][S22]. For last-mile autonomous logistics operators, this underscores that acoustic footprint and municipal zoning friction remain larger bottlenecks to autonomous parcel flight than navigation software [S14][S22].\n\n- **Warehousing capacity hits COVID-era lows as storage rates spike heading into 2027.**\n  Industrial warehousing capacity across North American freight hubs has contracted sharply, driving pallet storage costs back to pandemic peaks [S25][S26]. The tightening capacity makes warehouse automation hardware—specifically autonomous wire-guided automated trucks and dense e-commerce pallet management—an operational mandate rather than an experimental upgrade [S21][S25].\n\n- **Sejong University unveils autonomous twin system to train physical robotics in virtual space.**\n  Researchers developed high-fidelity digital twin technology specifically engineered to pre-train physical AI systems, autonomous warehouse robots, and industrial vehicles in simulated physics environments before physical deployment [S23]. This bridge between virtual training and physical fulfillment allows logistics developers to slash warehouse robot mapping cycles and avoid physical hardware collisions during on-site onboarding [S23].\n\n---\n\n**💸 MONEY & MOVES**\n\n- **CargoSprint acquires MyCartage for AI freight orchestration.**\n  CargoSprint bought logistics software provider MyCartage to expand its AI-powered air cargo and dispatch platform [S10]. This signals that logistics tech investments are shifting from general carrier aggregators toward hyper-specialized vertical automation in air cargo and cartage workflows [S10].\n\n- **Anthropic revenue milestones validate Amazon's hyperscale infrastructure bet.**\n  Venture analysts are tracking Anthropic's accelerating top-line revenue as the foundational benchmark for model-tier enterprise monetization, cementing the commercial viability of Amazon's massive multi-billion cloud and compute commitment [S9][S16]. This signals that enterprise AI spend is consolidating rapidly within the balance sheets of legacy cloud providers [S16].\n\n- **Amazon and eBay ban AI-powered interactive toys over safety alarms.**\n  Following widespread consumer safety outcries, Amazon and eBay enacted immediate catalog bans against conversational AI toys targeted at children [S7][S24]. This signals that retail platform gatekeepers will aggressively shut down generative consumer hardware categories at the first sign of unmonitored safety or data compliance liabilities [S7][S24].\n\n---\n\n**🤖 OPEN SOURCE WATCH**\n\n- **wrong-nebula / sculta**\n  A 1.2 MB pure-Rust 3D modeling engine built specifically for autonomous AI agents [S27]. It offers an ultra-lightweight, independent alternative to running bloated headless Blender instances, packing Boundary Representation (B-rep) modeling, a CLI, and an MCP server integration out of the box [S27].\n  *Velocity:* Created December 2, 2026; averaging ~2,142.7 stars/day (~23,570 stars total) [S27].\n  *Who should try it:* Developers building coding agents or CAD copilots that need to generate, modify, and render precise 3D assets programmatically without containerizing gigabytes of legacy graphics software [S27].\n\n- **51bodila / all-uncensored-ai**\n  A zero-friction CLI utility that automatically evaluates local machine hardware (desktop or mobile), benchmarks resources, installs Ollama, and configures the highest-ranked uncensored local model fully offline and private with a single command [S28].\n  *Velocity:* Created December 10, 2026; surging at ~2,089 stars/day (~6,267 stars total) [S28].\n  *Who should try it:* Engineers, privacy-sensitive researchers, and security teams needing instant, air-gapped, local model execution without navigating configuration flags or quantized model weights [S28].\n\n- **yetone / magpie**\n  A multi-provider token management and load-balancing proxy written in Go that pools all your paid AI subscriptions—including Claude, ChatGPT, GitHub Copilot, Kimi Code, and GLM Coding Plans—into a single unified endpoint [S33]. When usage limits or rate caps hit on one provider, Magpie seamlessly fails over to the next available agentic plan inside environments like Claude Code or Codex [S33].\n  *Velocity:* Gaining ~597.8 stars/day (~48,419 stars total) [S33].\n  *Who should try it:* Power developers tired of getting locked out of Claude Code or Codex CLI mid-sprint due to individual provider throttling [S33].\n\n---\n\n**🗣️ HACKER NEWS PULSE**\n\n- **AI is writing the equivalent of the public internet every 15 days (335 points, 228 comments)** [S35]\n  *Vibe:* Existential exhaustion regarding internet degradation and dead-internet theory.\n  *Sharpest take:* Commenters pointed out that the real crisis isn't raw storage, but the catastrophic degradation of search index retrieval quality and the total breakdown of training data provenance for future models [S35].\n\n- **Ask HN: Has anyone written a complex software system with Claude? (38 points, 69 comments)** [S36]\n  *Vibe:* Cautious engineering realism.\n  *Sharpest take:* Experienced leads noted that while Claude is unmatched for self-contained modules, greenfield microservices, and refactoring, maintaining coherent architectural state across systems exceeding 50,000 lines requires human engineers to act as strict module librarians [S36].\n\n- **SciFi Book Awards Browser (22 points, 14 comments)** [S37]\n  *Vibe:* Delight at lightweight, single-prompt micro-tools.\n  *Sharpest take:* Developers highlighted that self-contained HTML/JS applications built via Claude Artifacts represent the modern replacement for static blogs and niche database interfaces, removing the need for dedicated hosting or backend infrastructure [S37].\n\n---\n\n**⚡ SPEED ROUND**\n\n- **Amazon preps mobile AI hardware and smart glasses.** Amazon officially confirmed a pipeline of mobile AI hardware launching next year, alongside exploratory smart glasses projects [S13].\n- **Apple lines up smart glasses for 2027 anniversary.** Supply chain reports indicate Apple is planning smart glasses and a sweeping iPhone refresh for its 20-year milestone in 2027 [S1].\n- **Tetris blocks AI cyberattacks.** Academic researchers discovered that running low-overhead game cycles like Tetris can actively disrupt and hinder automated AI attack processes [S11].\n- **Amazon's Quick AI thrived on organizational alignment.** Amazon's internal productivity AI tool saw massive enterprise adoption because it was tailored explicitly to existing internal corporate workflows rather than generic chat interfaces [S17].\n- **Dutch DPA initiates AI compliance audits.** The Dutch Data Protection Authority's trial run for corporate AI rights compliance drew 25 enterprise applicants competing for 10 audit slots [S6].\n- **Propaganda alert over synthetic Viking imagery.** Media researchers tracked widespread, politically motivated synthetic Viking content flooding media feeds to amplify extremist narratives [S8].\n- **Texas bridge extends commercial freight hours.** The World Trade Bridge in Laredo, Texas extended Saturday commercial hours for an additional 90 days to handle cross-border trade friction [S18].\n- **GPT-6.3 Astra hit with scientific data integrity scrutiny.** A Fred Hutch biomedical researcher publicly accused GPT-6.3 Astra of presenting synthetic medical data as empirical reality [S39].\n\n---\n\n**🎮 TODAY'S DAILY CHALLENGE — TRY THIS IN 15 MINUTES**\n\n**Build a Self-Contained Interactive Data Artifact in Claude**\n\n* **The tool:** Claude (claude.ai) [S3][S37].\n* **The workflow:** Emulate the trending Hacker News artifact showcase [S37] by turning raw reference data into a functional, zero-install interactive UI. \n  Paste this prompt into Claude:\n  > *\"Generate a self-contained interactive web app artifact for tracking warehouse logistics metrics (pallet capacity utilization, drone delivery flight exceptions, and autonomous cartage dispatches). Include interactive filter sliders, status badge toggles, and a responsive data table. Package everything into a single HTML/JS/CSS artifact.\"*\n* **What to look for:** Observe how cleanly Claude structures internal application state, responsive layout styling, and client-side interactivity without relying on external CDN dependencies or backend API calls [S36][S37].\n* **Why this matters right now:** The fastest-growing pattern in modern software delivery is shifting from sprawling full-stack web applications to disposable, agent-generated single-purpose interfaces built on demand [S37][S49].\n\n---\n\n**🧠 EDGE INSIGHT**\n\nThe most critical trend revealed today is the rapid uncoupling of automated agent action from system attribution. While the industry fixates on model benchmarks, Amazon's quiet deployment of ad agents that create and delete segments without logging who or what made the change marks a dangerous operational milestone [S2][S4]. When automated agents mutate live commercial environments without leaving an auditable footprint, traditional monitoring dashboards become fiction. \n\nSimultaneously, with AI generating the data equivalent of the entire public web every two weeks [S35] and probabilistic detectors falsely penalizing 70% of structured human writers over time [S12], legacy validation systems have broken down. Within 90 days, standard software engineering won't be constrained by model capability, but by \"attribution debt.\" Enterprise engineering teams will be forced to halt new agentic deployments to construct forensic provenance layers—simply to determine whether code, media, ad spend, and inventory mutations were executed by their employees or by autonomous background agents running amok [S2][S4][S12].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 2,
+      "title": "Amazon's AI makes more ad decisions. Its change log can't say who made them - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVTBJbHhwR2M4b0ZKTG03UThMZElZM3dWN0gwY09HVDRUdTRPQVdUc3BQM3V6R195YlNkWVRrRTdWajNGcmNPVFRQQmVjNE5sTmhpeGNENVhjQ1pFYlBrR3ctamNDUEprOXUxV3ZTR25zTl9KOU5pX1RCbUtON3Juc09lbDNfS2NKZHk1MVF2Q25WXzdQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 3,
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 4,
+      "title": "Amazon lets AI agents create and delete advertising audiences - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWlIOTl4U2pHbXZjbGMzYjRYVFlDZmw2bWIzRF80V2xDRHhwbjFfSmhfRVluZkI4dUZvNk80RmtpamdGS1otSncxLXlzNHlVRHM5RTltSnVJWDdxWTY4WHhSM2xXcF8xdXBlNmR1SHBhenZjMDN5anc1bDVXaG81aHNiZEhfUQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 5,
+      "title": "AI Supply Chain Talent: Why Entry-Level Roles Matter - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmREVVR4WGpyVVFQSWVLTS0ydDlmOEEwLXE4X2h4SzZFbjZWaEJfdFNnVUMxUXF2THJOT1NSbW1aSE5pOGRZcHJYWllrUHFNZ1Q5bkdjVVBoek9Ja3l5dkpQem1PUGZpQ3JHMndlbFczZ2xVRHdJWThTbnVERUxEMWk1ZjRXZWZmaHN4Q1dvVk9XYnYwX3lxekNqcWFtVzczcFo5M2ZLaUJtdTNacmVMNFJzZ2lNbzU5XzkxazIzck1IcEM3b2NrYQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 6,
+      "title": "Dutch DPA's trial run of AI rights checks draws 25 sign-ups for 10 places - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHJjeWZlV0RUbXFza3NsWkZXVS1yMUd4bDhlRXA3bElpdS13bjkySFpiVzZIWjFBRHJnWEVqcXR5X1ljVGJzT3lXSGt5UU41Rmw3aU9vd0xaek9JdlBINVRQc0ZwZDY2Sk9ubWpWU0hDaE1lNzBMcGtGR01xX0pTc0hkVnIwVjdacF95OE0tUWVsWWdz?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 7,
+      "title": "Amazon removes AI toys after outcry over safety - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DcDhFXzJQeVRlVG1Jc3Jzd3RmVEdfaGV4NnhxM2t3dlpIV25IcHNYNUJDeDBTR2l0eWluRXJDT3hoNUJFR2szMEJwZUNVRkg5czBSWHdhVnA1em5z?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 8,
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 9,
+      "title": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmg5dF9UWGl2enE2T0ZmZVBURjYweV9UdDI2OXZ5OElOOGZNZVNWaWs4Q29pWDVrMXJJdlVXSXY2MHFGVXNqV3BJekg0b3FXNVB3cE9BWlRvSkZMQkxqUERPVTFadlQ2X1JNa0VFQVdBNldMX1VDaGtlR2FYQ2dLLXZCUWstdzVyeFhncEJNZzJCUmxYbkZIRXlMdk1nZGt6UzB0V0RVdDFHMHJ4OFVHaGlXQ05HVW5RWHNnOTNYTk4?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 10,
+      "title": "CargoSprint Acquires MyCartage To Expand AI-Powered Air Cargo Logistics Platform - Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNXdvUzBqREg5XzgyN2F4SGtnblNxMjhjSG9tTmh3WFp4UlpiVVU0YlVrcGVOLXFqSktsaVRlUnpCR0w2MGJMUTlYeHZjb1VKS1JNaWthRTlnNWtyalNVTUpuM0hYRy1DenhWMG1PZ2FfYmIzTG5TendBNmhiVEE5MVBxQmEtMnFlemtPVjdnM2FvMnkySFBPS2VOZDgzb2szamc?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 11,
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 12,
+      "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 13,
+      "title": "Amazon confirms a bunch of mobile AI devices are coming next year, and it’s looking at glasses, too. - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDZ5cTJXRENjTUJKTzR2VHpGSHBoN3ptUkRIVFVOYkZjN0xxd252cVZUTkxGbl8wZXNSRFB0b1owbURCdWtXNndfUnR4VFlCVmRwVWdKQWJZQWQ5UGJ1YkxRR2ZSbHpiaVJfNW5JelVuREE3ZnY0TzRQdXhvbVN5WUlydGZfMzg1eERN?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 14,
+      "title": "Amazon Drone Protest Reaches Nampa Hub as Petition Passes 2,000 - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGlURXROOGdUWDJwT3E2Q1VSYmlraGhOYlB0dzNoeHJnZGJCbFhKTU9YNlNwYzRmQmhNQ1Rya3Riam83OUpUTVk3NnlMQVduZG5KSWRnRTJ6MFZ4dE9la2NOVnBtcFFnZGZmYmZCMUlLZmtBNUJmTFFvdjFXU1c4azRyVF9oLV8tWUE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 15,
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 16,
+      "title": "Opinion: AI Business Will “Move to the Bigger Companies,” per Alex Kantrowitz. Amazon, Alphabet and Microsoft Take the Spoils - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdWh2M19ndFNyQnJVMWM0SlhJR2djMEpteFNhQXVES0dxNW9YLWpKOXRGcnk4QmJOLXd2NDlqb2tkWmdjNjdMWmtPY2hkYUNoMWlENi1QdUNVV1BGU2owdmUyZTVaWklseWJkeHNBcmZJOXFmOEhhdVRwbXpTZ1JWazd5RS1HeF9ENWtVXzJvbDNWV3hibjZEZ3VNaw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 17,
+      "title": "Amazon's Quick AI tool took off internally. Its advantage was knowing how employees work. - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMld0c0dLd0RLQzA4MFMtUjF5VGhaQWJYNEYwUWlrU3FVZTZIOF9SQWJnNTFfYmdqMVhMMGVNT2hzSU44cU9sQml2bWQ1dnR3RzBnOTR4R2VFcVBfakZiR0E4bkxaOVlGRzZEQ1JqN2Q2LUJJcU4wZDBRLXdwRUNRaVRJUHdVNEtXM08zcGdn?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 18,
+      "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 19,
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired AI"
+    },
+    {
+      "id": 20,
+      "title": "British Chocoholics Face Shock Price Increases This Christmas",
+      "url": "https://www.supplychainbrain.com/industries/food-beverage/article/16581260/british-chocoholics-face-shock-price-increases-this-christmas",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 21,
+      "title": "Wire Truck Market To 2035: Warehouse Automation and E-Commerce Logistics Fuel Growth - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQXzhoZ3lOcXBsaXhXZ0l6QnBqc3FQbVJkNEk3ZXkyNFA1VVZTaExSbnJHb2pqV0lxQzVnZzUwVkNzZWVWbGFRMmhlZ3hsdXkwUVpaRFZXLVVYem5NM3dLbDQ4YnRSQ1lWQmFqOFBXS2Y4aHRWNVZUeDVnV20yUEhJZmdIQS1zVWNWLW5qZ0I0THE4dzdhaDM3NXYzNjE1RGM2TnhlUUVnR3AxY1h1MXdrMzRnc2JENXp0V18wTl95NzA0b24ySWFWZnZkbw?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 22,
+      "title": "‘A little bit like a nightmare’: Residents annoyed by Amazon’s Idaho drones - The Spokesman-Review",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamZlVERuYWJDSjRaNjN1Vi1POHdSZFB6eGhIbURhcFpaempYMVRNTWI4TmtRaWFRdWNVNGR6WDhsdF9zcGdfb3pNQ2FPUndMN0stc2dKQ2RLakVPU0dHcU42T0RjbTByZzl6b0xkOXc0UmVfN0lpQ1lsbkFHemJrTWNaNkRNUW9QRmMxaTFvalJwNEVveXVKeVZzNW4xdw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 23,
+      "title": "Sejong University develops autonomous twin technology to train physical AI in virtual world - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVkIwazhxZHkxRFdoRkEyNmNOMF90dmZGQVZQQWJuYzVJUllsWHRGaVd0UlFPM0ZpZ0ZYYldiLTFjRjZObWl5bGs4RXRfR1Ytd1hSTy1lcmRIc2xYOEtBNW1BSU1GcTdvMVluMGllVV9TM2xveWVDVTUwTzNQT1ltT01kRm1NVlRsUnR1XzN0bFhraEtmVzRzVzJFUFQtMXQ2UEtfNU9zNFNYZTREUHRsUjRWd2Z0MVpyUTg4OEc2SmZ6d0RLeGVPT0FwcmNreE9vWHZta3ROb185UEE4aVdqTG9DME8tN0NfcnfSAeoBQVVfeXFMTVZCMGs4cWR5MURXaEZBMjZjTjBfdHZmRkFWUEFibmM1SVJZbFh0RmlXdFJRTzNGaWdGWGJXYi0xY0Y2Tm1peWxrOEV0X0dWLXdYUk8tZXJkSHNsWDhLQTVtQUlNRnE3bzFZbjBpZVVfUzNsb3llQ1U1ME8zUE9ZbU9NZEZtTVZUbFJ0dV8zdGxYa2hLZlc0c1cyRVBULTF0NlBLXzVPczRTWGU0RFB0bFI0VndmdDFaclE4ODhHNkpmendES3hlT09BcHJja3hPb1h2bWt0Tm9fOVBBOGlXakxvQzBPLTdDX3J3?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 24,
+      "title": "Amazon and Ebay ban AI Toys from their websites - KIRO 7 News Seattle",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMWV4VHZBZ1UyeTdET1JQV3BFTXBqbGFhakhqZUNHbWxSZHRCSk5sbVpKck81ZEdDOEdVRzYxWjFXM0ZWT1ZBRGRnaGR5VC1wcDI0cFQwaFlZY2dMY29SQXFCZ1FLVWdNbHFVZ1ZpQWpOUk1wSE8ySi01b0xvWmtzZW5YaHJMUERzeEdMM2psbEIxZ3lVMXNxenNpRXRWVFNyMEhWcjVJR3ZELWtGRUE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 25,
+      "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
+      "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 26,
+      "title": "Warehousing prices hit COVID-era highs as capacity shrinks - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTR1NUlpa2NubnJLTjY1M0JEaHdldjJNUXU4ZmMyWDhBWk9EUGhpNjFoc2h3SmZZdlhlX0YtNWlfMXhrVkhiWkM0Zm1QUGpUMlUwdml0OTl3RXZCM1Z5QWM1ck9QVHd4V21Pa3JDMnl0VlR5VGtLbDA4WVVjR1FOQkpXTkF3UVRSRDU5S3YxQjgyWDdfd0VJ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 27,
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub"
+    },
+    {
+      "id": 28,
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "GitHub"
+    },
+    {
+      "id": 29,
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub"
+    },
+    {
+      "id": 30,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    },
+    {
+      "id": 31,
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "source": "GitHub"
+    },
+    {
+      "id": 32,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub"
+    },
+    {
+      "id": 33,
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub"
+    },
+    {
+      "id": 34,
+      "title": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "source": "GitHub"
+    },
+    {
+      "id": 35,
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News"
+    },
+    {
+      "id": 36,
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "source": "Hacker News"
+    },
+    {
+      "id": 37,
+      "title": "SciFi Book Awards Browser",
+      "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "GPT-6.3 Astra First model to get all of the hardest radiology images right",
+      "url": "https://twitter.com/elietoubiana/status/2131530157823594789",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "Fred Hutch researcher accuses GPT-6.3 of passing off synthetic data as real",
+      "url": "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "Show HN: Prismio, a systems language with no GC, free() or lifetime annotations",
+      "url": "https://prismio.org",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+      "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+      "source": "Hacker News"
+    },
+    {
+      "id": 42,
+      "title": "Ask HN: How are you doing UI/UX with AI/LLMs?",
+      "url": "https://news.ycombinator.com/item?id=50874241",
+      "source": "Hacker News"
+    },
+    {
+      "id": 43,
+      "title": "What should Rust do about AI reimplementations?",
+      "url": "https://jyn.dev/rust-llms-and-open-source-funding/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 44,
+      "title": "GPT 6.3 oneshots cinematic timelapse of the construction of the Sagrada Familia",
+      "url": "https://twitter.com/krishnerkar/status/2131877531280347304",
+      "source": "Hacker News"
+    },
+    {
+      "id": 45,
+      "title": "GPT-6.3 Astraturfing",
+      "url": "https://raine.dev/blog/gpt-6-3-astraturfing/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 46,
+      "title": "Show HN: Learning what's new in Postgres 19 by playing PGSimCity Night Shift",
+      "url": "https://nikolays.github.io/PGSimCity-NightShift/?pg19",
+      "source": "Hacker News"
+    },
+    {
+      "id": 47,
+      "title": "Claude users' biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 48,
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 49,
+      "title": "Show HN: Seedfarer – Trace the humble chili’s rise from Hispaniola to Sichuan",
+      "url": "https://claude.ai/artifact/4JmXSm8Cbwfmy4X5rr6H3B",
+      "source": "Hacker News"
+    }
+  ]
+}
