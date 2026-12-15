@@ -1,0 +1,519 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:59:27.127591+00:00",
+  "raw_text": "☕ THE LEAD\n**The AI clone economy just found its most lucrative market yet: $500-an-hour doctor replicas.**\n\nTraditional market research has always relied on human subject matter experts, but a burgeoning wave of startups is convincing pharmaceutical giants to swap real physicians for AI doctor clones [S85]. For $500 an hour, medical specialists are sitting for interviews so companies like Brox can map how they think, weigh side effects, and prescribe medications [S66][S85]. Drug companies then pay to poll these synthetic digital twins instead of booking focus groups, fundamentally rewriting how B2B customer intelligence is gathered [S85]. For marketers and researchers, this signals an aggressive shift toward simulated empathy and automated feedback loops. While it promises instantaneous data collection at a fraction of traditional costs, it also introduces a dizzying question about authenticity: when your entire go-to-market strategy is built on feedback from a synthetic clone, how do you know if you're building for a human need or an algorithm's guess? The takeaway is clear — generative intelligence is graduating from a tool that writes copy to a synthetic audience that answers your surveys. [S85]\n\n📣 QUICK HITS\n**TikTok and Disney+ team up for fan video distribution.**\nShort-form content is officially breaking out of vertical feeds, with TikTok securing a dedicated display space inside the Disney+ app starting with fan creations for \"Avengers: Doomsday\" [S13][S64].\n\n**Dow Jones tests the programmatic chat frontier.**\nPublishers are hunting for new paid acquisition channels as organic traffic dips, leading Dow Jones to experiment with direct ad placements inside ChatGPT [S4].\n\n**Zoom bets big on creator halo effects over prompt-based metrics.**\nInstead of forcing creators to draft clunky AI prompt tutorials, Zoom is structuring long-term creator partnerships around broad business growth goals to lift its standing in AI search [S10].\n\n**Programmatic supply path transparency still has a massive quality gap.**\nA fresh benchmark report reveals that nearly a third of bid requests sent from ad exchanges to demand-side platforms fail to meet basic industry standards, keeping agencies on high alert [S3].\n\n🎯 THE PMM DESK\n**People Inc. spins publisher authority into an AI visibility optimization service.**\nThe media company is scaling \"Imprint,\" a dedicated advisory service that leverages its editorial heft to help brand clients optimize their visibility inside AI answer engines [S8]. The sharp PMM takeaway is that SEO is rapidly morphing into AEO (Answer Engine Optimization), forcing product marketers to shift messaging strategies from keyword density to earning citations from trusted authority networks.\n\n**Google rolls out a continuous-thread Gemini Agent to capture conversational intent.**\nGoogle is pushing deeper into autonomous workflows by launching a newly redesigned Gemini agent that operates in a persistent thread and anticipates user needs without a prompt [S72][S75]. For a product marketer, this launch highlights how the UX battleground is moving away from chat boxes toward proactive, ambient software companions that require an entirely new approach to feature positioning.\n\n🧠 PMM 101\n**The concept:** AI Grounding\nWhat it is: Grounding connects a generative AI model to real, verified external evidence so its answers stay tethered to facts rather than hallucinating plausible-sounding fiction [S6].\nWhy it matters: Without grounding, your AI-generated product messaging, customer support answers, and competitive intelligence reports carry a silent risk of catastrophic inaccuracy [S6].\nSee it today: HubSpot’s research highlights that while 98% of marketing teams now use AI, nearly 30% cite trust, privacy, and security concerns as their primary hurdle [S6].\nTry it: Audit your team's current AI workflows this week and ensure every external-facing generative tool is linked to a centralized, verified brand and product knowledge base.\n\n🧩 PRODUCT CORNER\n**OpenAI supercharges desktop multitasking with Skydive.**\nOpenAI has introduced Skydive, a high-speed interface powered by the GPT model family designed to control macOS applications and browsers up to 17 times faster than previous automation limits [S55][S59]. This represents a massive leap in agentic product design, proving that the competitive moat for desktop software is shifting away from clean UI layouts toward raw execution speed and cross-app orchestration.\n\n🔧 TOOL DROP\n**Gemini Agent** — Google's newly revamped, continuous-thread AI agent designed to anticipate user needs and handle autonomous workflows [S72][S75].\nBest for: Marketers and knowledge workers looking to automate complex cross-functional research tasks · Free tier: Yes [S72] · Honest take: A serious stride toward ambient productivity, though it's fighting a crowded field of existing agentic assistants.\n\n⚡ SPEED ROUND\n🤖 OpenAI’s new Skydive interface aims to run computer tasks at 17 times the speed of prior capabilities [S59].\n🏀 State Farm is leaning into college sports marketing by bringing back its talking stanchion pad, Stan, for basketball season [S23].\n📈 Social Media Today notes that personal life updates like births and marriages are quietly rising year-over-year on LinkedIn [S11].\n🚚 Kodiak AI has successfully pulled human safety drivers out of its commercial big rigs for daily freight runs in Texas [S51].\n📦 Threads has officially rolled out custom folders for organizing saved posts across both its web and mobile apps [S12].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Google Workspace Promo Codes: 14% Off for December 2026",
+      "url": "https://www.wired.com/story/google-workspace-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 2,
+      "title": "TurboTax Full Service Coupons This December 2026",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 3,
+      "title": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
+      "url": "https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 4,
+      "title": "Dow Jones tests ChatGPT ads to reach new audiences",
+      "url": "https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 5,
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 6,
+      "title": "Grounding AI: What it is and why marketers should care",
+      "url": "https://blog.hubspot.com/marketing/grounding-ai",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 7,
+      "title": "How to create advanced marketing performance reports in HubSpot",
+      "url": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 8,
+      "title": "People Inc. is turning its publisher authority into an AI visibility business",
+      "url": "https://digiday.com/media/people-inc-is-turning-its-publisher-authority-into-an-ai-visibility-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 9,
+      "title": "Ad Tech Briefing: Ad tech consolidation in 2027 is shaping up to be a buyer’s market",
+      "url": "https://digiday.com/media/ad-tech-briefing-ad-tech-consolidation-in-2027-is-shaping-up-to-be-a-buyers-market/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 10,
+      "title": "Why Zoom is betting creator partnerships can lift its standing in AI search",
+      "url": "https://digiday.com/podcasts/why-zoom-is-betting-creator-partnerships-can-lift-its-standing-in-ai-search/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 11,
+      "title": "More users are posting personal updates on LinkedIn",
+      "url": "https://www.socialmediatoday.com/news/more-users-are-posting-personal-updates-on-linkedin/877321/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 12,
+      "title": "Threads adds folders for saved posts",
+      "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 13,
+      "title": "TikTok expands its partnership with Disney",
+      "url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 14,
+      "title": "Pinterest highlights Q5 ad opportunities",
+      "url": "https://www.socialmediatoday.com/news/pinterest-highlights-q5-ad-opportunities/877318/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 15,
+      "title": "LinkedIn shares insights into B2B content marketing",
+      "url": "https://www.socialmediatoday.com/news/linkedin-shares-insights-into-b2b-content-marketing/877292/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 16,
+      "title": "The case for independent buying as more ad platforms control media and measurement",
+      "url": "https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 17,
+      "title": "From field to court: Why Modelo is doubling down on college basketball",
+      "url": "https://www.marketingbrew.com/stories/modelo-college-football-basketball-ncaa?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 18,
+      "title": "George Ivie Will Step Down as Media Rating Council CEO",
+      "url": "https://www.adweek.com/media/george-ivie-will-step-down-as-media-rating-council-ceo/",
+      "source": "Adweek"
+    },
+    {
+      "id": 19,
+      "title": "Publicis’ new practice takes on fusion of earned influence, AI search",
+      "url": "https://www.marketingdive.com/news/publicis-new-practice-takes-on-fusion-of-earned-influence-ai-search/877167/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 20,
+      "title": "How to measure ChatGPT ads before you scale budget",
+      "url": "https://blog.hubspot.com/marketing/chatgpt-ads-measurement",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 21,
+      "title": "Clear Channel Outdoor Makes Senior Leadership Changes",
+      "url": "https://www.adweek.com/media/clear-channel-outdoor-makes-senior-leadership-changes/",
+      "source": "Adweek"
+    },
+    {
+      "id": 22,
+      "title": "How Mattel is evolving from toymaker to entertainment company via fandom",
+      "url": "https://www.marketingdive.com/news/how-mattel-is-evolving-from-toymaker-to-entertainment-company-via-fandom/877188/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 23,
+      "title": "State Farm’s talking stanchion pad returns to support basketball marketing",
+      "url": "https://www.marketingdive.com/news/state-farms-talking-stanchion-pad-returns-to-support-basketball-marketing/877203/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 24,
+      "title": "Wednesday, Dec. 9 Daily Cable News Ratings: MS NOW No.2 in Primetime Demo",
+      "url": "https://www.adweek.com/tvnewser/wednesday-dec-9-2026-daily-cable-news-ratings/",
+      "source": "Adweek"
+    },
+    {
+      "id": 25,
+      "title": "How marketers can optimize their creator marketing strategies in 2027",
+      "url": "https://www.marketingdive.com/news/how-marketers-can-optimize-their-creator-marketing-strategies-in-2027/876967/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 26,
+      "title": "How the product marketer's role  is changing with AI: Human in the loop",
+      "url": "https://www.productmarketingalliance.com/how-the-product-marketers-role-is-changing-with-ai/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 27,
+      "title": "Why Most Brand Rules Are Made Up ft. Hanna Andersson&#8217;s Grace Wong",
+      "url": "https://www.adweek.com/brand-marketing/why-most-brand-rules-are-made-up-ft-hanna-anderssons-grace-wong/",
+      "source": "Adweek"
+    },
+    {
+      "id": 28,
+      "title": "Have we hit peak branded Advent calendar, or is there room to innovate?",
+      "url": "https://www.marketingbrew.com/stories/branded-advent-calendar-strategy-innovation-skims?utm_source=&utm_medium=syndication&utm_campaign=feed",
+      "source": "Marketing Brew"
+    },
+    {
+      "id": 29,
+      "title": "Marketing’s next advantage is better decisions and AI alone won’t make them",
+      "url": "https://www.marketingdive.com/spons/marketings-next-advantage-is-better-decisions-and-ai-alone-wont-make-them/876495/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 30,
+      "title": "6 email marketing trends that will define 2027",
+      "url": "https://www.marketingdive.com/spons/6-email-marketing-trends-that-will-define-2027/877131/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 31,
+      "title": "Mariah Carey and Santa Spill the Tea in Uber Courier&#8217;s Holiday Ad",
+      "url": "https://www.adweek.com/creativity/mariah-carey-and-santa-spill-the-tea-in-uber-couriers-holiday-ad/",
+      "source": "Adweek"
+    },
+    {
+      "id": 32,
+      "title": "Week of Nov 30 Cable News Ratings: Viewers Return After Thanksgiving Week",
+      "url": "https://www.adweek.com/tvnewser/week-of-nov-30-2026-cable-news-ratings/",
+      "source": "Adweek"
+    },
+    {
+      "id": 33,
+      "title": "ADWEEK Creative 100 2027 Now Open for Nominations",
+      "url": "https://www.adweek.com/creativity/adweek-creative-100-2027-now-open-for-nominations/",
+      "source": "Adweek"
+    },
+    {
+      "id": 34,
+      "title": "30% Off Canon Promo Codes | December 2026",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 35,
+      "title": "Valvoline Coupons and Promo Codes for December 2026",
+      "url": "https://www.wired.com/story/valvoline-coupons/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "Disney Plus Discount Codes: 52% Off December 2026",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "source": "Wired"
+    },
+    {
+      "id": 37,
+      "title": "B&H Photo Promo Codes and Deals This December 2026",
+      "url": "https://www.wired.com/story/bh-photo-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 38,
+      "title": "20% Off Sephora Promo Code | December 2026",
+      "url": "https://www.wired.com/story/sephora-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 39,
+      "title": "Columbia Promo Codes: 15% Off | December 2026",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 40,
+      "title": "20% Off Samsung Promo Code | December 2026",
+      "url": "https://www.wired.com/story/samsung-promo-codes/",
+      "source": "Wired"
+    },
+    {
+      "id": 41,
+      "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+      "url": "https://www.wired.com/story/hr-block-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 42,
+      "title": "Litter-Robot Promo Codes: Up to $150 Off",
+      "url": "https://www.wired.com/story/litter-robot-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 43,
+      "title": "Design Within Reach Promo Codes: 30% Off | December 2026",
+      "url": "https://www.wired.com/story/design-within-reach-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 44,
+      "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
+      "url": "https://www.wired.com/story/legalzoom-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 45,
+      "title": "Altra Running Promo Codes: 10% Off December 2026",
+      "url": "https://www.wired.com/story/altra-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 46,
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 47,
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 48,
+      "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+      "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+      "source": "Wired"
+    },
+    {
+      "id": 49,
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "source": "The Verge"
+    },
+    {
+      "id": 50,
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 51,
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "source": "The Verge"
+    },
+    {
+      "id": 52,
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "source": "The Verge"
+    },
+    {
+      "id": 53,
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 54,
+      "title": "One label is about to change how you shop online",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "source": "The Verge"
+    },
+    {
+      "id": 55,
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 56,
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 57,
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 58,
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 59,
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge"
+    },
+    {
+      "id": 60,
+      "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+      "url": "https://www.wired.com/review/tru-tone-christmas-lights/",
+      "source": "Wired"
+    },
+    {
+      "id": 61,
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge"
+    },
+    {
+      "id": 62,
+      "title": "The 8 Best Movies to Stream Right Now (December 2026)",
+      "url": "https://www.wired.com/story/the-8-best-movies-to-stream-in-december/",
+      "source": "Wired"
+    },
+    {
+      "id": 63,
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 64,
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 65,
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge"
+    },
+    {
+      "id": 66,
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 67,
+      "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
+      "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+      "source": "Wired"
+    },
+    {
+      "id": 68,
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "source": "Wired"
+    },
+    {
+      "id": 69,
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 70,
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge"
+    },
+    {
+      "id": 71,
+      "title": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms",
+      "url": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
+      "source": "Wired"
+    },
+    {
+      "id": 72,
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "source": "Wired"
+    },
+    {
+      "id": 73,
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 74,
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 75,
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge"
+    },
+    {
+      "id": 76,
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 77,
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 78,
+      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 79,
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 80,
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "source": "Wired"
+    },
+    {
+      "id": 81,
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "source": "Wired"
+    },
+    {
+      "id": 82,
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "source": "Wired"
+    },
+    {
+      "id": 83,
+      "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
+      "url": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 84,
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "source": "Wired"
+    },
+    {
+      "id": 85,
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review"
+    }
+  ]
+}
