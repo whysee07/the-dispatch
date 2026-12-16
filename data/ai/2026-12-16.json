@@ -1,0 +1,1011 @@
+{
+  "feed": "ai",
+  "feed_name": "AI Insider",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:36:49.406976+00:00",
+  "raw_text": "**🔥 THE BIG STORY**\n\nThe ballooning cost of the AI buildout has officially triggered vendor financing, as Nvidia begins offering Amazon and Meta up to a full year (364 days) to pay for tens of billions of dollars in AI chips [S19][S99][S105][S144]. With hyperscaler quarterly AI capex topping $163 billion and massive hardware depreciation bills rapidly outpacing revenue growth, tech giants are facing severe balance sheet strain to keep pace [S73][S74]. To sustain artificial compute demand without triggering a capex cliff, the industry's primary chipmaker is effectively becoming a buy-now-pay-later lender for its biggest enterprise clients [S60][S144]. The critical implication most people will miss: when the infrastructure supplier absorbs the financing risk of the customer, paper demand is masking an impending cash-flow reconciliation that will force agentic products to prove immediate economic return in 2027 [S35][S60].\n\n---\n\n**🛠️ TOOL DROPS & UPDATES**\n\n- **Claude launches natural language widget generation for mobile.**  \n  Claude mobile users on iOS and Android can now generate interactive phone widgets simply by describing what they want built to the assistant [S100].  \n  *Who cares and why:* Mobile-first knowledge workers and product teams can spin up bespoke, localized micro-utilities on their home screens without writing a single line of app code [S100].\n\n- **Google DeepMind unveils Lyria 4 for music co-production.**  \n  DeepMind has released Lyria 4, advancing its audio synthesis stack from basic background track generation into a professional-grade co-production studio [S45].  \n  *Who cares and why:* Audio engineers, podcast producers, and video creators can direct arrangement, stems, and multi-track iteration collaboratively rather than relying on one-shot prompt-and-pray outputs [S45].\n\n- **OpenAI debuts Skydive to control desktop OS environments by voice.**  \n  OpenAI's Skydive runs full computer environments entirely through voice instructions, executing UI clicks, document navigation, and system tasks [S116].  \n  *Who cares and why:* Power users and operators can bypass manual pointing and clicking to drive administrative computer workflows and billing software hands-free [S116].\n\n- **Google DeepMind rolls out Gemini Decision 2.**  \n  Google has released Gemini Decision 2, an enterprise-targeted frontier model engineered specifically for high-stakes autonomous decision-making and planning rather than generic text generation [S118][S153].  \n  *Who cares and why:* Engineering leads and automation architects building agentic swarms now have a dedicated foundation model built to replace brittle heuristics with verified planning logic [S118].\n\n- **Google Labs previews creative agent inside Google Flow.**  \n  Google introduced a new collaborative agentic preview within Google Flow, aimed at guiding creators through end-to-end creative ideation and asset generation [S49].  \n  *Who cares and why:* Creative directors and marketing production teams can automate complex cross-media asset workflows inside a single unified canvas [S49].\n\n---\n\n**🎯 USE CASE SPOTLIGHT — BY ROLE**\n\n- **📣 Product Marketer**  \n  **Deploy instant campaign tracker widgets via Claude.**  \n  Use Claude's new mobile widget creator to describe an executive dashboard that tracks live campaign metrics or PR hits directly on your phone's home screen [S100]. This turns passive mobile browsing into an automated executive command center without filing a single ticket with your BI engineering team [S100].\n\n- **📋 Product Manager**  \n  **Automate engineering PR clearance with AI gates.**  \n  Follow the blueprint established by Meesho and OpenAI by pairing coding models with internal review scripts to automatically clear routine, low-risk pull requests [S126]. This frees your engineering leads from nitpicking minor code updates, cutting cycle times while keeping humans focused purely on architecture and high-risk logic changes [S126].\n\n- **🎨 Designer (UI/UX)**  \n  **Feed agentic 3D geometry engines directly into spatial prototypes.**  \n  Integrate the new pure-Rust 3D engine Sculta as an MCP server to let AI agents sculpt parametric B-rep 3D models via CLI commands [S146]. UX designers building spatial computing or dynamic 3D web interfaces can autonomously generate clean, programmatic assets without launching heavyweight 3D DCC tools [S146].\n\n- **📸 Photographer**  \n  **Automate extreme document and damaged image reconstruction.**  \n  Leverage next-generation frontier vision capabilities demonstrated in GPT-6.3 Astra to reconstruct shredded, degraded, or fragmented paper documents and physical assets [S155][S156]. Commercial retouching and archival studios can recover damaged client source files in minutes rather than spending hours manually cloning missing pixels in Photoshop [S156].\n\n- **🎬 Videographer & Filmmaker**  \n  **Co-produce dynamic video scoring in real time with Lyria 4.**  \n  Use Google DeepMind's newly released Lyria 4 to co-produce dynamic, multi-layered background music directly aligned with your scene cuts and storyboard emotional beats [S45]. Instead of buying generic royalty-free tracks, editors can iteratively steer instrument stems and timing to match their cut lists directly [S45].\n\n- **📱 App Developer**  \n  **Audit coding agent config files against session-hijack viruses.**  \n  Immediately harden internal IDE agent setups against newly discovered cyberattacks that infect developer configuration files read at the start of autonomous coding sessions [S25]. Ensure your agent frameworks and environment settings are pinned to read-only permissions to prevent rogue session takeovers [S25].\n\n---\n\n**🔬 FROM THE LABS**\n\n- **OpenAI demonstrates Dynamic Weird Machine Programming with GPT-6 Cyber.**  \n  OpenAI published research detailing how GPT-6 Cyber combined with \"dynamic weird machine programming\" uncovered and verified reliable remote code execution (RCE) vulnerabilities in NGINX HTTP/2 infrastructure under heavy production load [S48][S162]. The system synthesizes and adapts exploit chains in real-time as target systems run, beating conventional static analysis and manual vulnerability auditing tools [S48][S162]. This signals that automated offensive and defensive infrastructure probing will hit commercial DevOps and DevSecOps pipelines within 6–12 months, making static vulnerability scans obsolete [S48].\n\n---\n\n**🚚 AI IN LOGISTICS & SUPPLY CHAIN**\n\n- **Amazon extends drone deliveries to Fort Wayne while facing mounting noise backlash.**  \n  Amazon launched drone delivery in Fort Wayne, Indiana, expanding rapid parcel delivery even as FAA noise complaints reached 449 across communities where residents compare 750,000 drone flights to \"flying lawn mowers\" [S17][S24][S82][S117][S120]. For last-mile product teams, overcoming acoustic annoyance and local municipal friction is becoming a larger operational hurdle than airspace routing algorithms [S10][S82][S117].\n\n- **Trimble offloads its transportation and logistics business in a $2.2B blockbuster deal.**  \n  Trimble agreed to sell its transportation and logistics software unit for $2.2 billion, resetting the competitive landscape for commercial fleet routing, dispatch, and telematics systems [S14]. Logistics operators must prepare for renewed consolidation and portfolio reorganizations among enterprise TMS vendors racing to embed agentic automation [S14][S39].\n\n- **Burq integrates Dexa drones into its dispatch and routing engine.**  \n  Delivery orchestration platform Burq rolled out integration with Dexa drones starting in Dayton, expanding its physical AI dispatch engine to dynamically route packages between ground fleets and aerial autonomous vehicles [S63][S64]. This shows that multi-modal, mixed-fleet delivery optimization is moving from pilot tests into real-world dispatch layers [S63].\n\n- **Freight Company lands $20M to eliminate brokers with direct carrier matching.**  \n  Freight Company closed a $20M funding round to scale a direct shipper-to-carrier marketplace that automates carrier onboarding, vetting, spot tendering, and payments without human brokerage intervention [S38]. For freight operators, this accelerates the transition toward automated margin compression and programmatic capacity discovery [S38].\n\n- **Locus Robotics achieves record milestone with 6 billion warehouse picks.**  \n  Locus Robotics crossed 6 billion automated picks as revenues hit all-time highs, proving that autonomous mobile robots (AMRs) in fulfillment centers are driving undeniable volume despite broader concerns over automation ROI and hardware safety risks [S15][S23][S35].\n\n---\n\n**💸 MONEY & MOVES**\n\n- **Goodfire raises $200M at a $2.1B valuation for frontier AI safety audits.**  \n  The startup, originally launched in 2024 and tapped by OpenAI to interpret and inspect deep model architectures, secured mega-funding to expand automated model interpretability [S13]. *This signals that model interpretability and alignment auditing are commanding frontier-tier valuations as commercial regulatory pressures mount [S13].*\n\n- **Trimble divests logistics unit for $2.2B.**  \n  Trimble sold its core transportation and logistics technology business in a multi-billion dollar divestiture [S14]. *This signals enterprise legacy platforms are pruning non-core software divisions to reinvest aggressively into core platform capabilities and agent ecosystems [S14].*\n\n- **Freight Company raises $20M seed to cut out freight brokers.**  \n  The logistics platform landed $20M to scale its transparent, automated shipper-to-carrier platform that directly manages tendering, compliance, and settlement [S38]. *This signals that venture capital still sees multi-billion dollar disruption potential in automating broker intermediation margins [S38].*\n\n- **Freebuff secures $15M to build an ad-supported free AI tier.**  \n  The Y Combinator-backed company raised $15M on a $7.5M ARR run rate, betting that display advertising can subsidize high-cost consumer LLM inference [S85]. *This signals that the freemium AI model is hitting unit-economic limits, forcing startups to resurrect classic ad-supported monetization [S85].*\n\n- **OliveLabs scores seed round from Kakao Ventures and Bass Ventures.**  \n  The logistics AI startup locked in fresh seed backing to expand smart logistics infrastructure optimization in Asia [S124][S125]. *This signals continued international appetite for targeted logistics automation startups addressing local supply chain friction [S124].*\n\n---\n\n**🤖 OPEN SOURCE WATCH**\n\n- **walidboulanouar/freefall** (Python)  \n  An open-source, model-agnostic alternative to OpenAI Skydive that combines local voice input and visual screen control on macOS [S145].  \n  *Stats:* Created yesterday (Dec 15, 2026), ~8,986★/day [S145].  \n  *Who should try it:* Developers and productivity tinkerers wanting local, transparent agentic desktop control without proprietary OpenAI ecosystem lock-in [S116][S145].\n\n- **wrong-nebula/sculta** (Rust)  \n  A hyper-compact (1.2 MB) pure-Rust 3D CAD and B-rep modeling engine built specifically for autonomous AI agents, functioning as a lightweight alternative to headless Blender with native MCP support [S146].  \n  *Stats:* Created 2 weeks ago (Dec 2, 2026), ~2,202★/day [S146].  \n  *Who should try it:* Robotics researchers and generative UI engineers who need an ultra-fast, headless 3D engine their AI agents can control directly via CLI or MCP tools [S146].\n\n- **51bodila/all-uncensored-ai** (Python)  \n  A single-command utility that auto-detects host hardware specs on PCs and phones, installs the optimal open-weight model, and configures Ollama for completely private, offline local execution [S147].  \n  *Stats:* Created 6 days ago (Dec 10, 2026), ~1,405★/day [S147].  \n  *Who should try it:* Privacy-focused developers and mobile engineers needing frictionless, zero-setup local intelligence on resource-constrained devices [S147].\n\n---\n\n**🗣️ HACKER NEWS PULSE**\n\n- **Gemini Decision 2** [S153]  \n  *Vibe:* Cautiously analytical regarding Google's strategic shift toward specialized decision architectures [S153].  \n  *Sharpest take:* Commenters noted that general-purpose chat models have hit diminishing returns for enterprise process automation, making dedicated decision-focused architectures that isolate action spaces and policy generation far more practical for production agent pipelines [S118][S153].\n\n- **Ask HN: How to interview a new Software Developer candidate in the AI age?** [S154]  \n  *Vibe:* Frustrated and existential about the breakdown of standard technical interview filters [S154].  \n  *Sharpest take:* The consensus argued that LeetCode-style assessments are completely broken now that AI agents clear pull requests autonomously; evaluation must shift toward architecture critique, debugging poisoned agent configs, and verifying system design judgment [S25][S126][S154].\n\n- **GPT 6.3 Astra can reconstruct shredded documents** [S155]  \n  *Vibe:* Stunned by geometric spatial puzzle-solving leaps [S155][S156].  \n  *Sharpest take:* The thread observed that solving fragmented physical visual assemblies in under 20 minutes demonstrates high-level continuous spatial reasoning that bridges the gap between vision-language intelligence and practical physical robot manipulation [S123][S156].\n\n---\n\n**⚡ SPEED ROUND**\n\n- **Nvidia ships open-weight decision model.** Nvidia launched its first open-weight decision model, moving directly onto Jev's competitive turf for enterprise planning systems [S21].\n- **Allstate admits outage was an AI cyberattack.** Insurance giant Allstate confirmed its widespread operational system failure was driven by sophisticated AI-powered cyberattacks [S11].\n- **UK antitrust watchdog forces Meta to reopen WhatsApp.** The UK Competition and Markets Authority ordered Meta to allow third-party AI agents on WhatsApp after Meta banned rival agent Instinct [S1][S97].\n- **Nvidia halts specific AI chip shipments to China.** Nvidia voluntarily paused deliveries of several enterprise AI chips to China despite technical clearance under U.S. export guidelines [S72].\n- **Robotic arms learn to execute on 8 GB edge boards.** Multiverse Computing CAI published Ash, demonstrating that simulated robotic manipulation skills can run physical arms via an 8 GB Jetson chip [S65].\n- **Meesho offloads developer PR bottlenecks to Codex.** E-commerce leader Meesho deployed a system powered by GPT-6.1 Sol and the Codex SDK to automatically review and merge low-risk pull requests [S126].\n- **Neuralwatt claims 2x inference on existing power budgets.** Startup Neuralwatt claims its software doubles data center inference capacity without requiring new power grid capacity [S101].\n- **Amazon Aurora math specification was written by AI.** Amazon acknowledged that its formal mathematical proof for Amazon Aurora relies on AI-written specifications that are still undergoing human verification [S134].\n- **Frontline worker AI tackles enterprise overtime costs.** New enterprise frontline workforce tools are targeting overtime management and retention as labor friction grips industrial supply chains [S52].\n\n---\n\n**🎮 TODAY'S DAILY CHALLENGE — TRY THIS IN 15 MINUTES**\n\n**Build a Live Workflow Widget on Your Phone Using Claude**\n\nWith Claude rolling out natural language widget synthesis on mobile devices today [S100], you can create a custom mobile mini-tool without touching an IDE.\n\n1. **Tool:** Open the Claude app on iOS or Android (or visit [claude.ai](https://claude.ai)) [S100].\n2. **Prompt / Workflow:**\n   Type the following prompt into Claude on your device:\n   > *\"I want to create a mobile home screen widget for my daily standup and delivery tracking. Generate an interactive widget that lets me toggle three task checkboxes, logs an end-of-day summary note, and displays a quick-action button that copies the formatted text to my clipboard. Keep the UI ultra-minimal, high-contrast, and optimized for quick taps.\"* [S100]\n3. **What to look for:** Observe how Claude generates the interactive UI components natively for your mobile operating system, handles local state persistence (checking boxes), and adapts layout sizing to home screen dimensions [S100].\n4. **Why this matters right now:** Personal software generation is collapsing app store cycles; teams no longer need to wait for internal tooling sprints to deploy purpose-built utilities straight onto operational devices [S100].\n\n---\n\n**🧠 EDGE INSIGHT**\n\n**The Rise of \"Vendor-Financed Compute\" Signals the Industrialization (and Risk) of the AI Cycle**\n\nNvidia extending 364-day financing terms to Amazon and Meta is the single most telling corporate finance signal in AI today [S19][S99][S105][S144]. When the primary hardware supplier begins offering buy-now-pay-later facilities for chips costing tens of billions, it proves hyperscalers are hitting genuine capital expenditure ceilings as depreciation charges begin to bite [S73][S74]. \n\nOver the next 90 days, expect this liquidity pressure to cascade down into enterprise software budgets. The era of loose R&D experimentation and \"AI agent swarms doing busywork\" is coming to a rapid end [S29][S35]. Enterprise procurement teams will ruthlessly cull pilot programs that do not produce measurable gross margin improvements or labor offsets [S35][S138]. For builders, this means technical demos are no longer enough: 2027 will belong entirely to architectures like specialized decision models and verified automated PR reviewers that prove immediate ROI on day one [S35][S118][S126].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 2,
+      "title": "Supply chain leaders warn fragmented systems curb AI - IT Brief Australia",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHJCNDlWUUdjWnNVNGVqRzlDOGt1T2NveDV0ZmNLdlhhNU5iRDF4UHkxRjBkMW0zQmF6d3JKNW5mbWFLNUtobUE4NlFtdlJ1VjduRUdZQy0zS3F0MUJITWxlbG92QmF5c2RZbFdUOEhRaGxCS1FISXdUNHljbE1LcnBfU0t6LTFD?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 3,
+      "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
+      "url": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 4,
+      "title": "Modi pitches Global South agenda at G20, proposes energy, AI, supply chain initiatives - The Federal",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMXFJNUlUeHpGa1F2VnVTd09UTmFDNWtwUXhFZVZ4cXlSZWRfNjJJUk92U3ZjQW1aZDg1SjRvNXFhZ18ybnNWQ21JTVlGNEpJekhjc2lIaGZEM2drZXVacjJrck5iQ0tzT3VuRC01MUFBVlVJNjJNcTJXc0JZcTEzVWl4UzRYTElWTWx2eW1nTW56aDZGa2dQWmN2aE9Ea3BMUDhLdkY0Ri1JclFjM3NCVWZzQlA5YW9kdU9uODZFNTBlTTI4NXc?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 5,
+      "title": "AI Training Brisbane – Paloren Details a Customs Delay Exercise for Logistics Teams - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZXBvWDk2YlJCb09hNngtamNRWHpMT18wb0lCYjRISjhSQWtwcm9iQ0xxelJmODBRRG05cXNQODQyREgwZHNGMmhFQzRESXdIbWFxbHJyTmRPejI5c3B3X3c3N3A0Um5uNENHZlAzVU1wbm95Q1FrZG5XanpNT3pPQS05OXpMamVfX2UxLWl0eDJvVmdqUDJDZ2RHRDZuMDhLN1JJTFhMSnlOYl84bnkzV1ZEdlJNYmNQelVUNTZ3LXpCd2lKRXA2R0FTZnVuM2ZyVURmOEV5ZGhjNFBOVWFNNlpkOHk?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 6,
+      "title": "AI Agents Reach Customers Only Where Meta And Amazon Allow It - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0w2VnVtWVc3c1I4TmZtWGtTU3dLelNRNjUwcXl3SFZXOWpZeG1UMzdHQlEza3ZmWkl0MnpNWFh3WEEtcTBIblRJZ3ZlSkxQMWw5VmpSMl8zaFVNYUlyN05FYjh2OGNkV2xfRXBOOFQ5RGJ2WVFFbndUanR1YTN3M0NiWFBHb1p2c0lQb2lxSlNhNUp6VUluUzl3?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 7,
+      "title": "Construction Supply Chains Take Center Stage as Contractors Navigate Tariffs, Capacity Constraints and Delivery Risk",
+      "url": "https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16581657/construction-supply-chains-take-center-stage-as-contractors-navigate-tariffs-capacity-constraints-and-delivery-risk",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 8,
+      "title": "ProcureCon Total Talent 2027 Returns to Amsterdam to Address the Biggest Challenges in Workforce Procurement",
+      "url": "https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16581656/procurecon-total-talent-2027-returns-to-amsterdam-to-address-the-biggest-challenges-in-workforce-procurement",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 9,
+      "title": "Current Research Threads in Agent Foundations at Resolution",
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+      "source": "AI Alignment Forum"
+    },
+    {
+      "id": 10,
+      "title": "Suffolk residents voice concerns over Amazon drone deliveries - The Virginian-Pilot",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55Ny04cDFYNmExMktFcXEwajExWmR2NnNPS0xLTHVUNTNMdXVsa1ozbGVhczlKNGI3dy1FV3cybTNZNWVhQUdicmpSRTBQOXlwZHRhVUMzZDI4TFJpNXhyZVBOcmN4blFqZlVtWnlpd2tPbHR3ZDhBU2ZB?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 11,
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 12,
+      "title": "Analysis: Washington saved Nvidia's CEO, but can it shield the AI supply chain from its own chip crackdown? - digitimes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGF5cHhSdV9fMXpOWHM4dnJPbWgwdnd3RVdYdXliME5kUkZWbHRFdHZPS2x4bVRmdjFIZTNZSUZnS2pWVGRoV2Jiay1lZ0VpRjVTUktxeEFZSzdCQlU1THBSSHdhT3JtRWVWSWM0d1pkLTh5YmM2ckY3ZV9TMnlPWTZBcl9PN3l6elZCa25kZ2tDUzFxd0RPaFI3bVV3alVLcnlCQjNIMi12WjZxSWE3ZGQ1SQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 13,
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 14,
+      "title": "Freight tech shake-up: Trimble sells logistics unit for $2.2B",
+      "url": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 15,
+      "title": "Warehouse automation can reduce physical strain but poses new safety risks - Stacker",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEFpZjFDY1BQUEsyaVNmMjdQTFpyd1k5VHFfSUtZb3pGWElkVG1nckVzNEU0NnJ1d1luRnlxZ1gweFJQTDFIQ1IxcVFYT2s4SFI1Q3dtOG1YVDZMQktrenlDZzF0enl5Um9pS0E4aHdpaU5obDhvSTh0ZDhOVmJ6ajVTZERoRUZUS0puYnplSnV6UU5UT0ROUTJfODc4aUlIX2FPZFFLcXZleTlsbnJQem5wckRoUQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 16,
+      "title": "Gartner: geopolitical risks threaten warehouse robotics investments - DC Velocity",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObHhiTkJDZHYycUtxZWRCU3VyU0NHY0I0Smp0ekFLaEpQYklSRlVKcmUzYkxUOTdEV2VwSFRhTWdQcVFKNU1CcjRiaVpBeUw2YlhUekZ0b3UzQnZRZ2hmWTJXSTRhWEpnV0l2NEJDX3I4U1doalVUSmxhekdqVXE4MXF4eDV6Q3hfcVBLaGVSQnU0TW1LN2VXcXZIVEtjUkNzSTBrbjZyV3lYUzZDS21nZjliLTBXWHFabHN1M2NubXdKaDNpejBHMTZB?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 17,
+      "title": "Dec. 15: Fort Wayne Amazon drone deliveries to begin - Fort Wayne Business Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDVBRUVuQ0k2WU84c1Y2VXNIajVZU092d0VqTWFsbE81V1Q5ZnBNNU1kOGhQaUU0bGpHZU1ldG1ZNVZGM2VJb0lwNi03WFVJNktTdFFBc3owWjdvSFZSa1hpcGpRZllXaElJbl9WQmR6eXVKYy1OV2d3NDlCYXdQM3l4dGNIVFd3?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 18,
+      "title": "ASCM releases list of top 10 trends in supply chain - DC Velocity",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY1FXRDkyRG45YldMYzNPanJkV1hHd21QX2F0NHRObURJVjg5Q3VXVW11dEY1V3VhZlNhQWZzTlQ3dlFfVGVZRjgxRHI0dzV1cmFOUmhiMm1lbnFRUHFxeUpyOFBfOVFvMFI0bHJwU0JMNUVUaHozMHlMSzJwaVhVVktTaWNEMEpVVWdjdXFFOExrbVhIUV9xQlFUNl9hSThEWGNLT3RqMnBEQkRxS1BHTnNieV9kT3ZybThfRk9ibE43Y2dhYVM4?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 19,
+      "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, FT Reports - AskTraders.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUjVtUWFNNmYyV0lQOTFXS1RJZkJxMHV2YUV4LTdKN1ROWlNqRTV2UUVxOU5heV9GUUVpa000RjluQ0VET0pmcE1MSUFKeDhyZGxBd2F2U2NybG50ZUZqbW5mTTd6ZTRUVjlwZ3k2dElpSXZrOFZtc1NCbWVEODVfd3A0UHV2SDloZFN4UnBSUlBLQ29oUzFFLS16dU9ObVNCV0E?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 20,
+      "title": "Bad brakes, busted tires and bogus credentials: Truck safety violations mount",
+      "url": "https://www.freightwaves.com/news/bad-brakes-busted-tires-and-bogus-credentials-truck-safety-violations-mount",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 21,
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 22,
+      "title": "Amazon's Wearable AI Assistant Is 30% Off Right Now - Lifehacker",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPdzg3ak9YcWxfMmxqSXM0dFdYWjBiY080aEgySjg2d3NrQTJWeUNKX3ZwNkluRTB0Z2ptNVVsR3lMams1ZkFUcFRyUFIxcU96eTlJaFRlcUpYNlo5QXBJVnFJZ3V2SmFhWHRtWWRnWWFaYmx2elRIc2N3?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 23,
+      "title": "Locus Robotics reaches 6B picks as revenue sets records - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYjVPQ2lELXUwRTlGcHFoby0wLWZTQUt2cldoYzlCWl9DTC05R1Z6TFJQUUV4Y0lWVXRCNHd5SEc3TFhOcDJRT0EtellRNFhqU2ZtZkNEcnI2aVlwUjVCMGY3bUh1XzE1b1lTUmdhcWFmbjg0VFd6VXVZOVF1R3A4UTVUeFM3ZDlHZ3d1Nw?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 24,
+      "title": "Amazon drone deliveries coming to Fort Wayne - WANE 15",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNUZ6eU80TUgzS1dObDNndkxxQlI1NFlEdU4wWERnZzJoSm5kY0dtNFFzUEZvSjRndkIzUlgxNzhfWlJfbkJjd3AwemtDYXNBWm1EMmhwNDQ2NHZzRDBOUmtzVXBoYkt6bmZ4S1l1M1pHM0EyVzk1Ync1Y3luemdkeUw5TlPSAYoBQVVfeXFMUHN2MkFMQml6MTAwV29xTV9zTG1hT0JlQzJjOURfWEVPbF91cHdfUlFLTTlXV2pNdm1DUC1vMVoxYzMtUV9MN2xtZmtSU1FTUm5zTWRRZDdVQko5N2RPb2JEMXJJck52NTc0eXlBMHlVT3E3Y3RLclZKSV9TSXpVNks0Q0w4OVlpMGhR?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 25,
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 26,
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 27,
+      "title": "FMCSA revokes 10 ELDs, gives truckers 60 days to comply",
+      "url": "https://www.freightwaves.com/news/fmcsa-revokes-10-elds-gives-truckers-60-days-to-comply",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 28,
+      "title": "I want your feedback",
+      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 29,
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 30,
+      "title": "Nvidia seen offering Amazon BNPL as AI spending strains cash - Capital Brief",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnpXU1RsT2Z5clk1WGVMMXJndm54M0Y3ZnBaeldYdnVxX2cySEhuYTg2Y3ZsYVI0NFpBQXNiRDl2bDUxSy11RHRGWGExcHVjS1VsTGM0NV9KX3Vvdi1yN2h2dWE4UVh5WkluaXpkWktxMFkyb2FGa0FpMzYtaWlPOERYOGRnTlBkeERTc3ZKNERScEF0dnNZOFJDQW5qaGxMd0JrajRXNlJaQV9lMzdLQW5BeWlqcmF1OFZmUTlRMHVSSGV6ckxSVk9yWQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 31,
+      "title": "Woolworths Struggles to Stock Shelves Following Cyberattack",
+      "url": "https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16581578/woolworths-struggles-to-stock-shelves-following-cyberattack",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 32,
+      "title": "The Warehouse Automation Reality Check: Why Technology Alone Doesn't Deliver Performance - Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR1M1cHhfMXVaT2w2ai1Ic3IzdEtFa2NiaS12YXpDdEQwOU1aX3hFYmxzWUNnejBmN2UwOE5TaUM0N0RsX25xSU1nV29fekVBQ3czbWFpYXpWVVdoLThhUEJnT0gzYjFjcTRpcU5ZYW8tUEp5dlBldzZhZVJKWDFvQUcxMEdUZEp2alF3Rl96VFVlblIwZDBSN2VZY2FncWVDNGNtQ1RVckF6YkpCUGZmVnR3eFVYS0VjQ0EwRTZGdDF1ZGdmNGRNMTF3?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 33,
+      "title": "Holiday Capacity Squeeze: Tender Rejections Hit 4-Year Highs",
+      "url": "https://www.freightwaves.com/news/holiday-capacity-squeeze-tender-rejections-hit-4-year-highs",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 34,
+      "title": "Rail Rates Up 10%? The 2027 Freight Market Warning",
+      "url": "https://www.freightwaves.com/news/rail-rates-up-10-the-2027-freight-market-warning",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 35,
+      "title": "AI in Freight: Why ROI Still Isn’t Showing Up",
+      "url": "https://www.freightwaves.com/news/ai-in-freight-why-roi-still-isnt-showing-up",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 36,
+      "title": "AI in Freight: Why ROI Still Isn’t Showing Up - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkhqbG5pWEdkNWM5NzUxeW02ZWJYcDFCRVBkdy15d0ZjZ044d3FqbFdEaEZVX1lDLTRhWUgzWHYyYnZ6QkhnZHhLbnR1YXRTRkJwZExQNXkzZFo5Ty1BRDg4QkQ2MHdhQjRwa3d5c0FIekRtY0ZvSjhfbVlJRzRacEd1QQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 37,
+      "title": "Diesel Drops 7 Weeks Straight: What It Means",
+      "url": "https://www.freightwaves.com/news/diesel-drops-7-weeks-straight-what-it-means",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 38,
+      "title": "Freight Company raises $20M for broker-free freight booking",
+      "url": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 39,
+      "title": "Geopolitical fragmentation and agentic AI top ASCM’s 2027 supply chain trends - Modern Materials Handling",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3Y4RTdaS0dCZGkwX01LMURBNEI5OENmdGxPN2o1cXlwZlFfbndSemRVMnVzblIzeGx2NVIydDlWcWp5THhoemxleWpmSElUc2lBYlBvcm1NdDlkVVNPZHhNVmNvc0lwRlRrczh0SjFpaFY5ZkxCX0pWV19jd3JvQ203ejB4b1VhV1dTYlJiSHQzczJhemdnam84M1ZPaXdJS1owR0dQUQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 40,
+      "title": "Warehouse automation can reduce physical strain but poses new safety risks - Star-Herald",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0VQN1E2cWVlY2M3SVRoVFFwcjFoOEgtZkZabFJyX0F5TG83XzRqT0xLZjVyUjVubWtJbGJIREhXUE83TERBZVRRNm9SdFVWSUlsVzN1a2ZpRnhSZVRtSDNLWjkwMjRzTDQ1Q2ExSlhhTWpmS2w3R183VEpUaFl6cnk2YjdMd2VLQWx3dWJsUkpKZmdQRUpqYzFQTDdhRWpVRDFRQkktclJfQUk?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 41,
+      "title": "BTR: Agentic AI Offers Mid-Market Logistics Companies a Path to Rewriting the Rules of Competition - EIN Presswire",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcTNOM2FJb3k4RE9ZaElLWkRYSXJfLTloZTdvTDQyNWc0eUdpb2Q2VjRmUm1JSnUzTkhSZmFMSVlRV2pCYnZ4OF9RWW4tQjZvUWIzN2xYazJDd2syYkNOTUhkWVNESHRTTEdYUnVpc3QzcGU3aUJtQ0h1WTE1Tl9ZRS1CVnN0U056eGxyblZ6OGQxUTFiODQyamJBTWhBUUttOHZDSjVvOGkxWktVbGdxb0NYMXIwSUJObGtYd3VVbzVLLXAzbmlQZ3lFSHRnUmJ2endYUnhWcmdhLXJJ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 42,
+      "title": "The Iconic to invest A$9 million in Sydney warehouse automation - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0xfTkVBU0hYUWQwTFRIS0R2RnI5d0RuSkI2aFhlcnBYcWswNkNtNFhXSlJXaXVwaUZMTGRCZzZJM0ZWZkVwY1FieHpGNWFNWmJsdEhNdFRvR0JONkdwQnJYUHZUYm53VkhDS29Oamt6WFZfOTJpQmNEdzYtYU9DSk9acHlBbmNjU3J4Tkx0R1ZHWTVnTHlIOHpaODlHeWFjOU1GNkhtQzJpdm81S1lJc09nMHY1MFRscmdR?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 43,
+      "title": "Amazon plans to launch drone delivery in Fort Wayne this month - The Journal Gazette",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY2lRTjI0ckxrZHJWZ0NiOG02MjFNV1l3SHF0RkNhWHlFWF8tZXAtYnZ5MWJSa0YwVEU3dzd3TFhWbFRUYVlKVVlzT3NiclBwNjJGYUF2WEZrSlhTdUdmZVkzajdGSldyZ2JYd0hQLUFMR2wzYm9UZERaMWRhaWVRVkVrNVktdGdfLWs0M0FXVWZpUjY4eENIalpqVDFqTTlpR2hfcE8wRy1yd0gxcTJGR0pXTUh1Y3dTQUZwNGFaLTNabkhFdl80cTU5RjY3Z0RMa3UtYncyRFdPRS1Od2JxdEhCMk9CdDg?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 44,
+      "title": "Trump Announces Trade Deals with India, Vietnam at G20",
+      "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581572/trump-announces-trade-deals-with-india-vietnam-at-g20",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 45,
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind"
+    },
+    {
+      "id": 46,
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "id": 47,
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": 48,
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": 49,
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog"
+    },
+    {
+      "id": 50,
+      "title": "Amazon bringing drone delivery to Fort Wayne - WPTA | 21Alive | Fort Wayne, IN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUw4eXBlXzhUNk1RcnhSVXJmSE9ZOXI0N2pKLU5RcmVSVU0xQ3NESmZMdk5Nb1FQWkpiSnFHYWxya2VnVGNyRXR0ZFFUZUdhUTBSS05ScHg5cjlXYzFPVHRxQUZKQjd3STk3RExNMmJfTU91ekRXLTVSRHRKaFZUdUJON0tzVjh6?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 51,
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind"
+    },
+    {
+      "id": 52,
+      "title": "How AI built for frontline workers could reduce overtime costs and improve employee retention - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZFl1Q1c2M2o4ZnJaUEtIbnI4Ui10Z1lFd0ZuaHBLbXJ6RTBnbUdiWkt2N0J0OVZpTzA2TU5wRDFfY1JpbER3bjVDR2lzZURJeVZJdExFekFPWG5JQXAyS2lhSVVncHpUQ1RxZEU5cDc5T2hkWnE4bVdwRkg4bWRNM3NZN0J6b2kxUUVJSEd3QXFQeFdQYi1QLXhB?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 53,
+      "title": "Global container ship schedule reliability falls to 22%, lowest since June 2022",
+      "url": "https://www.freightwaves.com/news/global-container-ship-schedule-reliability-falls-to-22-lowest-since-june-2022",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 54,
+      "title": "Geopolitical Threat to Warehouse Robotics Investment - Logistics Business",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkhSdkJLaDNvLVpqNXJGT1F4MjFlU0d3QkstQUdCbF9aYndDX2phcXR2RUNZZVBhaU4yR1Z5QlVSZUFGNHNxZ0xOamk4TmoxbWdIVVRfNVhKOS1mQW02elRGc2NMLWNoc0p3UnExaWR4NHNYNlVpYVJzaXhZVFhjZ1FYdnppcUdGMVBXYVI3SFk1Vl9nTm1Gc0lQRzZCTTEybHpjOG1iWTYyb2U1TVo3RkJnNllxYnVydHc?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 55,
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog"
+    },
+    {
+      "id": 56,
+      "title": "Can Alexa Give Amazon an Edge in the AI Device Race Heading Into 2027? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNWtEdGd5d2FIbE9teUNTMS1qcXlWNkplcDlCWnJYeXBxMEhCU2pIU3VFVEN2Qm9rV1U4SDZUMVU0cFJSS00yRGFSRzctby10VTB5MzVtVzVNTjhDbVVsV0t0RWRUbzExY3pPNzdFVlZ2VG5Td0ZaWDlzZmR0NXY4enBRRGNha2pGa2xqVlduN1JLeU44QUE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 57,
+      "title": "Toyota taps chief supply chain officer for North America",
+      "url": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 58,
+      "title": "Six weeks of double-digit declines in benchmark diesel price",
+      "url": "https://www.freightwaves.com/news/six-weeks-of-double-digit-declines-in-benchmark-diesel-price",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 59,
+      "title": "Deals: Pixel Watch 5 $170 off, Sony 1000XM4C $120 off, Amazon Bee AI devices from $52, more - 9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM0JqUFlQSlEwNDFqN0t6TWFFcnlSMUFwczFhSk1aVmFnZW5DeE4tMDBjNTFxOWs2aGF4R2tnN1puNTNleDZzSzJ3QzMxMGhIekppTk1DQVYzUmJtRHY0SDNsRm9XNWVpY2lwTDVsRkZXUUdMQlNXV1NZRy1Bd0J2Nkw4NzhYaUQzNXc?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 60,
+      "title": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That’s Not a Good Sign for Wall Street. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnRWcHNwRkhJWGpBNnRucG5kanJQdHZrbWxESHN2b2xPMDFydHJZQ1FOQjVSTGF3VjBRNEpodzIyeGdPVUZocS1MNTZrOXRZQnFVREdWREtrSklia1otWnNXZkV6MkdHRllvNkQ1Y1FtZWlzUndTZUFsOVVXSUM1eTdFbk1Iak9WeGVtYXZsVGxPOUU1Q3ZhaXFB?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 61,
+      "title": "SONAR PPI Outlook Rises to 79 on Tightening Truckload Capacity",
+      "url": "https://www.freightwaves.com/news/sonar-ppi-outlook-rises-to-79-on-tightening-truckload-capacity",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 62,
+      "title": "Manhattan Associates: AI, disparate systems challenge supply chains - Chain Store Age",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdU92bXduRUtSWlRDTzNCWk5BWnROSi1XaXlteGl6WE5jVE41WHJ3NlVzNXpCS2VLS0RRbG91MHp4NGQzQ056dHk2dkIyazQ0TGRQcXJna2N1NE84ZWJERjExUVNzdmYtZmphZ2FBRHp3Sk4ybmZmV2JPRFZTVTNkamFPSF9FZFZsWmVkLWFMM1hfYWduT0E?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 63,
+      "title": "Burq adds Dexa drones to its delivery AI, starting in Dayton",
+      "url": "https://www.freightwaves.com/news/burq-dexa-drone-delivery-dayton",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 64,
+      "title": "Burq adds Dexa drones to its delivery AI, starting in Dayton - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ySkI2NEVCUzNsX1B6UURaYzhhWGJjRXJzSFpSODlOWmZwc3VKWk1kU01uOXd5SHhsNjVqdEtTRWZzNExJOEs0NVdPUkM0enVETUJCLWNNamwwX3c5U1BMSlRIRGpzRTJIRVNuZXEwckMxclU?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 65,
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "id": 66,
+      "title": "Large parcel carriers hit Cyber Week record for on-time delivery",
+      "url": "https://www.freightwaves.com/news/large-parcel-carriers-hit-cyber-week-record-for-on-time-delivery",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 67,
+      "title": "AI Can Generate the Presentation. It Cannot Build the Relationship. - Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1lfNEpBbUpTanlvVEpVMmZobkRDbEdNTkVBbmlGcXhUWG5rVEJLRFRjSEYtMjJ4MVdhbEF0aGhyQkZjMm96YTBXYXpOQy1qc3JESGpPRWd1NDM1N1hLY0ZqT0dRVU9Uc1ZQR2lzdm1ZRnVHOUtOSXR1SVlxSFJKRFFfR1kxeE9DZzQzaTRMdHcxZS11VzhBODdYZUdodGxqZmhwRERSdE9nRWVaZUE?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 68,
+      "title": "European Commission Proposes New Recycling Rules to Boost Industry, Security",
+      "url": "https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581537/european-commission-proposes-new-recycling-rules-to-boost-industry-security",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 69,
+      "title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXFtR0ZMem1HdUx5d1NsbWpMVmFPQTJfcEJJTmFzb2tsdjdqYVU3TzNBVU5zcWtfd0xja19oUW16bmtMSjZuX2ZyNTFYTmNFZF9zNmpORmltOW9jLTk4aXhHaUMyR0hlNl90dmxlckRBbkJIdTJmQ1hza3NZWl9KaXlWQTdxN0piNHV2TnY5UThRM0l5YURRUUN5RGRrdUtKZFdFRVRPR0UtLVVrUUZMTDdzR3FRQnZEdHMxSjQ5X0d6N09DSWNFSEhJR01BUQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 70,
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "id": 71,
+      "title": "CBP eases upcoming import rule changes after stakeholder outcry",
+      "url": "https://www.supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 72,
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 73,
+      "title": "Depreciation outpaces revenue at Amazon, Alphabet, and Meta as AI capex hits about $163.6B - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTbS1iUERZWVgxaFI1bkV3MDRSTjNpeDctWjVlVFhCUGVOY3MwMm1od3JobnBZY1RnZmJKMWwwdmtEY2x5N085YzI1VFhsa0xzZmJWWlQ0M1p0a2lWRTlXVEhNZm9Ud3BrSGQ2SEZQU0lFTTlya1o5WTBB?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 74,
+      "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOHJOMlBzbEdpNkVIWHpHbFZwUWNPZjAwenc3ejVlaExIRTQ2Y1JfY1MzckgzdWI5bE95REpLcElHT1pQY2xDZzUwcGQzMXJST2VLVFU1UG9udWllWG9uaHQycXA4RzdkalBDMFVfNlVHNHVjdUdfeFFQaWluUmxjZ1VMdjJUM1pFdHhtWXd6RzZVZDBDQUpBekItYndZblByTHVjYVdXcWY4NDVfUnlQQnNra2Ntby15RDFwN2ZpRk5LU2djRW9FOE95Zm0yWTRleUtwU0xualFHTkk3bC1CcmhyVjNIaEI5R0taQzBHSlZjUzlscEww?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 75,
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog"
+    },
+    {
+      "id": 76,
+      "title": "Amazon brings rapid delivery to hundreds of more markets",
+      "url": "https://www.supplychaindive.com/news/amazon-brings-rapid-delivery-to-hundreds-of-more-markets/877360/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 77,
+      "title": "Helly Hansen to close Washington distribution center",
+      "url": "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 78,
+      "title": "Hapag-Lloyd improves $4.2B Zim bid with German government guarantee",
+      "url": "https://www.freightwaves.com/news/hapag-lloyd-improves-4-2b-zim-bid-with-german-government-guarantee",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 79,
+      "title": "Nvidia reportedly gives Amazon up to a year to pay for AI chips worth tens of billions of dollars - Riviera Radio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzdyUXRpSVJmRUxTNUNqaUpUNmxvd0V6aURjd05RVXpPd0ZfakNPTVJYWkZiSFowakRta184cmFDWUhkWjBVX1ZoUC1xaC1xSFA3OGxZcVhOa1p1b0pkczRTdVBCc0NVWkFsSklqM2M2aXFLZWtmM2xOXzQzUi1DekktRE83MTY1TDVvWlBvUHZZWFNWRjQ4bmkxbmV0Z1YtMG84X1dKMTBHR0ZXOVFLc05tV2RhRUJOcFJLTDd1dGhDVGZPbGc?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 80,
+      "title": "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
+      "url": "https://www.freightwaves.com/news/otr-solutions-new-majority-owner-is-tjc-which-also-owns-echo-global",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 81,
+      "title": "Nvidia Gives Amazon Nearly a Year to Pay for AI Chips - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQV9TbFNIajVfNlg0a3VvWTM4VjhPOGh6YXVwanc0SFJHREY4b2ExeW8zWHpLOTM0dmRDa2JqRzN0aGpiZEVzdWlnempucnBDNHlWYnIyT0IzVXZCQ0xBV3YxLVQ4QTJFQ1dta1dCQU1rREZHdjRaSjlQYXJMdFdyM01qOUtqZXlPLXhzUW9tak5IZVhZVnFNT1RWVU50dmItaEp3LUpzbzg4MGtzZUNfU0g1NA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 82,
+      "title": "Amazon Tells Suffolk, Va. a Drone Delivery Sounds Like a Passing Car - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3p2d0FqbWxLRERqVG82eGdWUjdrWk1RZ3BxQmV1Vll2SFlqQ3hOR0JfY1RqSzYyUjIyRmhmWDhiRUE2QzhuS183Si1ITksyek82REVnanR2V210dXRVRU80N0FodFZjc3JqeTNBaDEyYW1DbWhqMEtmZkowb2d2a2Fic1F4bnRzck5ScA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 83,
+      "title": "AI Demand, Accelerating Obsolescence and Supply Chain Pressures to Shape Component Availability in 2027 - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcmJDT09OblMwUWxRcnUtTzhaR3Q3R3o1MUxfRXI4VWlOTmFlNDdNMlE2M0dlTWpkb2tOSl95ei1GVHhva0hucUNzZEN3YWJRX3ZQVDIwNmlqc0o2ejZxOVhEZ1U2MzZJa2JyNi1xamRKZHVUTHV1ZFhxbVpobzlzNVRVSGpQRmVjMnpwQjkxdFgwYXh4NV8ycjFtOE1TY0w2alZqN05mOXo4RlpmZ3p2TDhmNVRpNm14RTVRRjlGbjV1RGhhaGdBVjg5a3BMdkdPeHBFRlBBQkRuNnBhZGJKQXRpM1lzYWtOYm9SdDV5VlRqRkNGSHc?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 84,
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog"
+    },
+    {
+      "id": 85,
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 86,
+      "title": "How to Fix Power BI Matrix Totals That Don't Match the Column Sums",
+      "url": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 87,
+      "title": "The 411 on 485x, Amazon, government sludge and tax hikes - The Real Deal",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1JPOXZUZDhaMGhZNHRzc0pCX1NJVkdBdlRmT19uY0c1TWI2MXdEa1gxOXpnaUNZQXJHSVcxYUYzYTFKS2ZuMWRLN3RDeXBjR2tkZG1xSW9kTW51QUtRazV2bU5hbnJrMWxlZXZnVHowOHRYdUZWYVkwRUdvZFhfbUFWVUlVTmtqSUhjYkZ1LVZKd2NZY0JfWg?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 88,
+      "title": "AMZN Stock: Amazon Gets 364 Days to Pay Nvidia for AI Chips as Investor Concerns Over Spending Grow - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjZVZ181UHpDQ05aTURkZC1KU0I1dER5dEJLSzlEWlExTktDWkl6ZTM4VFFVN2J5bkFCa09laGFSVm5QU2hjS3I4MmlzdmhBWG1KZ0R2bGNVeHZZV3J0Si1PMlZvaHRBaXZMNnZkdWQtZTVGekJIenhoTmt4WnU0QWVyVm4tcGYwVUxUQmFxSE93WGhfYUlVVjBCc2dLbzRzSUIzQTZmUVlDcGpuMkh4N25QYlNUWkE3WTYzSnd0al9LOEhnckxkeWhEYVJKN1JoTWRiZmd2Y2Y2Y3hG?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 89,
+      "title": "How the US and Nvidia are tackling AI chip smuggling to China - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOFhWOElENlZUcW5JNnoyVnFRZ283Ykc2aDhMTVNfSzUxOVN3RXUzX3lOa0FuNlpETW9RR1Q2dXlOdzNwS1Y5XzJpVmdtMXNrYjNnai1QMXFUR3hPbmJ3bkhKSFkwa3dnVDlNMHJ2TzRaNVEyNVk1SzY5LVFyckxTZUYzaUhQRWPSAYcBQVVfeXFMTlBGRVh6cm1zSlVfVXIxcU5Vdlp1ald6Vmdtc2FsUVg2ck9YcXg3WDhDa1c5NW5FcTd6aDZxUE9XYjk3Qk5QR21zQlljMzVWMFVSbnZFUzZnbTR2eE1FRmt0NUtkTXNQWi1jRV9BMC03MlE3V3lnOFZCTHJhTS15cDI2LWpJMlZZ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 90,
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 91,
+      "title": "Supply Chain 2027: From AI Pilots to Planning That Decides - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbTY5NEM0ODdIeG1JN284aGlQVkhLREVTOFhhUk0xODN1ZElhRXJFazFVV2pfcWtKdW1SWjktV3IyWHFNWlBlaVBfLTNKalg4eU9nMEFLNlVEOHpabDhRcThFY0RZN3lsOEx4NGUtbzJKMWtCREVEN3ppUXp3WU5ac3E1WTFpU0YzMWxyS01vQTB2ekwz?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 92,
+      "title": "Microsoft vs Amazon as AI plays: why MSFT has the edge today - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVVqUnV5Z3JwbzMzajdTUUZOSE9ydGVkM1llMHN4X0dCcE5mWHdMZVZCdGlJRUJ3WTB6akVPX3Q5SEdoQjU5aWdady10dFd6MVpkU1lEb3NEMFNxSDhQYl9KUjRkRl92V0ZtNWpmdXh0SVdnQ0ZHYzU4aEladTN3TXl6WmJ1cUUyeVp6aGdzNld0bThFajhCQTNqa0tDRHgtMnl6NjUzTGgzU1JmNmxCTWJtbElROFFFb1ZyTUdR?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 93,
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips: report - PRESS Insider",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVFYtM2Rzc0JRTWtPZHM3RE9MaGpUdnpPSVRLNW85THk3VzQ5UXZmYnV0bFBuNTNCVFFuUTJFdkNLVWd2YWtEem9wc2xWbVFFU05HcVJXYXpGakZRYjluZlBMTEMtQ2tNT3ZLSUhyUUFRbDZpV2haNzFGMXJXZw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 94,
+      "title": "Developer Runs Amazon’s Massive 1.1-Trillion-Parameter AI On A $499 Laptop With Just 16 GB Of RAM, But A 473-Word Answer Takes 93 Minutes - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY3BEdzQ3TEd0SHc3SXI5MWtjclpfeG1xNE5fc0ZDU0VFNWE3RFBJZFBOUjBjeGpSbm9XMmQ2Wk81Mm40RVdvS3hnU3J6QnFtYjlvUjZORzlwc1R3QlFHS1hIemRmSmxEUnMxRndpU3JaN1BXYTZadGFYNllRbnU2d0FoYmtpSE1MTThVUlZST3Byck5RbjliMnZHWVdxMkxMWFNwblNJUFExTlVfRzNVSGlCT1Izd0pjQmthandaSVB2WlVUcVJ1OE1LWVpHWkIyaDlKRktjRmNfQzhEeTh4U05NY2RXUzJmRVJ0MNIB8gFBVV95cUxNczlBbnBYTjBRbC1fdDBsMHB2SnVmQ0h4b1BkUmQ2alQtcFF6TEs3VWNCc0loUnZlbEdTUjhZN3BCZDBXYXlZbVE3em9aUkZGUFByYTkzdzFrSjlCSFpLbkZzalR5cUFxeVpxeWxnMkZIV2hpODFfVU9kcG1fR1hEVHpDQl9lRFg0NE5fRDFpdXBSbVc5NkV6dUtrMlMtQ01Sa1R0M3NSMzVVckh1ZFNnN3JTaExPcUd5cGdESVRtbzdxSDNpNnRoTV9DMGEtakJEM1ZHanhRbEd6Y19yczQxTjgyMmZ5NmtIMTVESFBmTzR2QQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 95,
+      "title": "Kayaan AI integrates iDenfy biometrics to combat fraudulent freight pickups - Biometric Update",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNm56cGZQRFZtb3RjVVZSdFRpOWNuWngweXFTcnlaUGROZnd4Z2FTc1V6ejJNVnFCWHVWMEdZby1lTWF5MDdmcDNGMFF3Sm0wSUR6XzdvaVJReWg2Y1FKaUZiVkNxMzl1QV9nREhHd0FSTzhnSUZfU3pCcmFTb240QXVMd0lhazY1ZVh6bmFMWEZONlltZWUtY0hocmY5M3VnWExqWTQ2OHVoTEtTeUM1UEUtSlE?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 96,
+      "title": "Premium Comment One year with Kuehne + Nagel – looking forward to (AI-driven) 2027 - The Loadstar",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUmRtT0tjNGMtNGlEbExvNkRDQ3k3cUowdDdVTTJEa2VxVXBJelhJdjBoeE53QnBjYlZuZThOYWVHRUVERkttTDllQmVpS0VMN291blFmbTdDUVJQVHZwdnRHVno4OEN3Tl9SYUw0UkdVTThGSDhUX2d0aUp2WlBvblRaNXVNeTNJVG9pU0dn?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 97,
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 98,
+      "title": "US concludes tariff agreement talks with Vietnam, India",
+      "url": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 99,
+      "title": "NVIDIA Gives Some Relief To AI Customers Like Amazon & Meta To Keep Ballooning Datacenter Costs In Check; Offers Clients Up To A Year To Make Payments - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1hZaVRxVDhTYmUxakprejJaQXp0ZWZtSzc1bGhCMXh6WklvSk1qSHVqWVFIUkdqUkFOOEotQWdLUXhrSWtBeHVBVjQyTlFJWW9jeXQ2bUU1T3psQVpNeXVaMjEwLTdPNWJjb19CUWZ3RllLWk80RDNFdXkydUdrYnhQRFJnX3gwYU9EY9IBkgFBVV95cUxNMVJLUEtnMk9xTWx5TVk2cUF4dm9TZ2stVS0zY3NLS1ZSM0p0cHFiZ3ZhUGVyc2EtdWlpN2R2VzJYZU1oNXZTcHllZWhEVk1mNWhJc0I4MXplb0ZkdVpTZnk4YVhxNzNJTFlURmI3ZmtiZXVHRVR2eWVkSkhFeFhSRld3R3p3cGI5dE1VVkdhcDBndw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 100,
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 101,
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 102,
+      "title": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+      "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 103,
+      "title": "When the Robots Arrive but the Results Don’t: Why Warehouse Automation Projects Underperform - ARC Advisory",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGZQell1NW1EUTV3WWo2RE1LLXdxY2p0VUdXUHBpYWJ4cUo3SjZyTS1IdGFabUZGY1poWjFWUnM2Y1JtbDdCUkJRTVV1QnBxLVJkZ09JMnVyQlBjcDBFWlJzY1JROFZKNzBVTFQ0djdGeXB0S0JYTHhYaE5DenhZS0ZfXzRqUmRrZ0VIMUM3b0wxQTZ3X0NRQVlQWVZnVzJUeHpFbVRrQmJEUQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 104,
+      "title": "Pilot raises questions about Amazon drone altitudes over Treasure Valley airspace - Idaho News 6",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlJaWXY4Yk9EMHBmdUV1NWNXTzhCXzBsNHdyQ0xoT3pRSWY2aG1XTDNGLTBuSklGdXRDTVZVYkxSWlozMnYwTnpaMWpIV2FzOUNwcW9ndDZXZ2hyc0ljYWZ1cHI0d09qUlg2b21RVFR6YWpnWmhOZGZJRHlaQzAzdWtWYllwVmZpdHBiMndaelNZSDRGM1dRUFRnbm8yalJHUDhlQm9QUDR0bXlGdERN?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 105,
+      "title": "Nvidia Gives Amazon 364 Days to Pay for AI Chips in Stunning Deal - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGVGVC1OQ1hqTUZTQWFOQm1velRLYU0tV3RURXM0LXR6dUFoS2JxbjhXX3djUVpnUkdqODZPN1VHcmhpMHF2SWVudGUyb0FtTHpLQlV3RnZONnBCaVVyT19lc0JYN0otbkN1dS0xb2tBaGUxQWNMdmdzZVdTS3VrdkZCTlNWZ0R2bHJyaldUY2VMNkZMb1RmQ1JMRV8wV2VZc2N3UmxJbHZNWVZxenVtWXBROVdaVWg5cnZCbXVzc3IzcjA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 106,
+      "title": "Amazon's 364-Day Nvidia AI Chip Deal - What's Going On? - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPck9wNUotdU1XUnJDQmdtSkkyUWFfZWRCNmdLR09vWWlIcE1OZVpNcnplLUwyRk9haGNyWU1LSHp2b2tTSzNpOTU2OUtneGJPMm5rZ2tPNHlfTjNfUHhXSF9RTlJTdUZTRTg1a1hMSk1IcG9ZSFhDdVNGbk5FaDRqLXc2ZEw0eDU2UVZVT1c2anl4LUpSb01IeWVQQnlPRDZ3WUVIZWJ3?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 107,
+      "title": "Amazon's 364-Day Nvidia AI Chip Deal - What's Going On? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWlHUjNhSE5fY0JrdUE0RmJuS3I3Q2VMQ00yYUQ2ZjRCM3VlQi11eFVZVnZtR014OGVvMkctQzlKQ2dVamVrS2o0cGlndWtXdTNSdXo4RDhOeUdnNmVzcTlrb0s4X204cGxWRXYxSEJtV2xjcGZCMmVNVngxOUJEMkcyYjhoX3Z4czFWN044UVBUVGcxWWZaWUNNaDdiclNycmhkanJQeUl1bm1lWE5SNQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 108,
+      "title": "Logistics and e-commerce firm Arvato expands automation and warehouse capabilities in the UK during 2026 - Retail Technology Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSDVNYkowb255SjRPd3ExcXpVX2w0b250NFBYb1gwVENkUGVrQzZMS3BFdFZPWTB0SmVCOFo2V3QySWVIeXM1c1FKeXBhaE1tUmhOeUNqaG10ZHpOZlZqVkJ6NlZva01NY0R6YVhLaUdIT3NIVUY1ejJpWkIyVEdab3dmLWpEak9PX09KczM1MXlMNDFOa1V3MkwySVh5WjNtanJxOGMxV056a0hoTDd3dExxeXNNcTlpX0hEYjlLaDlzeDBVclRUZHRvNDZDOER0d1pvalZwWU40UXdiY0steHZyekgzQm1hWnlfRA?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 109,
+      "title": "Nvidia Lets Amazon Stretch AI Chip Payments to Nearly a Year as Rivalry Intensifies - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vcUt5bUxGVXhxV2lpTS1pZ01wSDhTY3pmUkwwTndUaFdjNl9XZDdxNGN0MHdMbGxwcFE2clRQQWhmMDZzWjB0bDc0ZzRhbVRDd1JNVXktWlVib1kxa1lQQ2ljWWlELXlSSndaVW15cF9QVlYyeUE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 110,
+      "title": "Mitsubishi Estate tests humanoid robots ahead of logistics trials - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUozS3ozMFlkYlhleDRoZGNRWTVab19tQWxUdWVLOVNWZTJORjZ0T1BudjZuUUV5RDQ2LS1XSUMwUnJPWFR1S001eHM1MkJIdGlXSE9Mam5Ib0tuUHZoLXJWZzl2Q1oyLWtRUDNXVnE2dmd5SE1DVTZKVGVxU2hTQjJLRWdGOXA1THY1WFhzQ3J2SnFpSk10S2p3Q20wSHJqeWpOeWJRUWRCVXFrYjU1OVFIeW1jTUlBdlY1WkRZNA?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 111,
+      "title": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlloN2lVYVZpekVwTWtuRVM4b0lTT3hRZ0xhVWxmWVYxYy1oREhmNzk0elFtdDA1WDB2V0Zpak9sYWRrdkFiUWZ0QXY2UlBJYk5hVEJnZXY1aGl5ZjVfWEY3N1JqX1NLakloRzd6bDFiTlpLNERSeVVYUE1aQkp4RWR3ODJvbk5qeHVGb0J1ZXRpN21RTC1YR1J3?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 112,
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmNPZkNCVkVoTFEwNmZRQTdKMEJjLUFyMndYN1hHR21YNU1lcDNHZHRZNm93ZWZLS2RzX0dGbnNER2lkYXY1ZHY3UUxDTFFFQlJSSVFWUG9BeU16TzJfUUk5WjZORFpmc2t2VC1qeFhvRXA3cnFqb2NMUzA4MUFLeFNNd1hRRW1URXJ1NnBNTndzRnpCamJJN2M1MXA2d2w5Q29yNDdNSXNabkdkYWNOeGVILUpOODJXck54ZA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 113,
+      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports By Reuters - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkVobzBJRkNIR2FHa3I1aDdjVnY1bkhIQmtzcDVqXzMxRG1kNGtidHJ0YngxMHVYVlBuZDR6ZkFabjhpMHNtUlM1dlFvUmhmci1UN1FiWVBkUVdQQzBEZU9nTU9EU0V2TEhodEJuYWE2U1B3NHViTDQxTm9zSDZvZmttZnhMWGlsZHBNOGY2WFl3VWxOcDhOSEZRWndPX0E3YkRaNTJDZGFmRnJMa3hDTjRzVW9peTdJS2psTVJB?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 114,
+      "title": "Nvidia Is Giving Amazon Up To A Year To Pay For AI Chips. Why That’s Raising Eyebrows - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUtLSU1Kc2piLW9Rd3hHTWNmMktjaENneU1fZWZxZUM1TkhUNi1pYjM1alpJbWpxbzZza1A0b0w1eWg3ZlBkWHF1bm5CRjRUWXVwYk56blVLcGdVaUhpWi1KTzFiVTkxRHZDQUxnbWZ4R0FGdDZCNDZ1ZkYwRlRGWlpGQ2h4STY1M1k5akh3QkpvUWVKU3JzdzM5cGNRcHlVRkd5ZWpxcENXNGJjR1BsX3Z1OXJIRzhRcXZYcXhnNzJMREtQYkRLQdIB0AFBVV95cUxQNG4zdmVhTXNfckRDYTRjMHBveWJJVk9INGN0MWtrY2w4NFJOS2pmVkVZb0N1eXdoVWl6bENQS3Z0M2ZlYnFnM3NDQ213T2dkVnh1elVHS2RYWUpUNmQwRTJBVi15aDd3d3NPNjUwRWJRMGszLXBrRjliRjR3RWNGWGdzTTJIeHRWNlpQanBNbDR6QW1OcmhuTGpGbldnWGJicjRUUmdEVGZ3UFBYWjI1Z1p6amVFd1pxUG9pSnZNa3BYU1JSQ3lkLUNVRDFNc0h2?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 115,
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "source": "Wired AI"
+    },
+    {
+      "id": 116,
+      "title": "OpenAI's Skydive runs your computer by voice",
+      "url": "https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice",
+      "source": "The Rundown AI"
+    },
+    {
+      "id": 117,
+      "title": "FAA drone noise complaints hit 449 in 2026 as Amazon's 750,000 drones spark 'flying lawn mower' backlash - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWItLTlPZFdzMnZkdE1WZEFDSmJCYXBueldQcGd2MHhxakxIanlCRlhLRW81R3ItSXhodHdpUUlpWWJlNkJtUkpxMms5Z2ZGTGRHaUIxcVhDaUVsOHY0NUdtNVJzYy1GQXFWSzFXbG1sQWNWelBsOGIwb3FXX2ZDYlBqNldpM19FUGVzYjgyV09TZTBhcnc?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 118,
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind"
+    },
+    {
+      "id": 119,
+      "title": "JD.com completes German warehouse automation project - Logistics Manager",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1VIZEk2aUttM1ZkV0JuTXg0N0ZsUFZYNUVNZlV3dTZQMWIzb1BkbXZIM09lcm5lQ1JqZEUza1ZDZDlqa1dJSEk4aUNrdUtSUUx4Z1E0bFBVZFZ1SXZ6aEUxVHNCTWFGakVOdVdjX0c2UDA1WUYxX0MtaVdCV3NSc25XTkxoQjFsVjlkMDJ4UQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 120,
+      "title": "'Flying lawn mowers': Growing deliveries by drone accompanied by surge in noise complaints - MoneyWise.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVFFR3l0WXY1MXF1OC1CRXgwamdZN01oOGdaN0dXSFYwdDllNlZZUXB2TTQ1M2VNeE52a252eTZUYTJqUVZ0NGp0MUttdTRzR1M0VHIxc1QwcW1Yb2VPZ0tNRUxaREtKaFVRRnAyb01XX1VHUVNrdnhvenMxTEgydVpMU3VOLUpiLWVlZVN1STZlTGFyWlk1N1ZaNDZ5SlU?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 121,
+      "title": "Amazon eyes $8B Nvidia chip sale and leaseback deal to ease AI spending strain - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQlZRSF9VQ3RkZWtqMUx1TGZhNnJscmdIQ1d6ZE15V19vY0VvU3MyWEU1TzQ0c2lhZFJoWFJIV0RlU3F3ZjdSX1Nkcm9aLURyd3oxSkNZZmZwSTFOMGhINTRwQkVzYTRnRnB6WlNiRkRvUkhHbWxZSFBZYzZkcktEM2o5bm9hd2V4enlCdkFvdXU1QURRUC1sMFBoQ1cwMUw2QmVuN1FNbzZxei1MN3BhQU5ZTGFhc3dnZ0E?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 122,
+      "title": "NVIDIA Extends Amazon AI Chip Payment Deadline by One Year - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDJtS3Mzd0NKYWtxZmhxTUtZXzBPT1Q5V2VvMW5ESnF2dGR6VDBiWXFDdEtyZmQ5SlpMQWRDSktsWkxCSE8taE5fR2Jweloyc0tZUGZKYmZ2NU01WXhDVTY2dHpqTHp0TTRQcGVwZm9OODREWTVkdXBNd0VERlNWdUhibTJKdGpK?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 123,
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Tech Review AI"
+    },
+    {
+      "id": 124,
+      "title": "Logistics AI Startup OliveLabs Raises Seed Funding from Kakao Ventures and Bass Ventures - Wowtale",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tMldPR1NHeUZkTkgxT09WREhWODRuakk1dzU5aFZyT0JJZWE0alRDendFVHNlNWVRTnU5RTYwNU51MnE3U1dWSTZzTkVJdjQzQlpB?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 125,
+      "title": "Logistics AI Startup OliveLabs Raises Seed Funding from Kakao Ventures and Bass Ventures - Wowtale",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tMldPR1NHeUZkTkgxT09WREhWODRuakk1dzU5aFZyT0JJZWE0alRDendFVHNlNWVRTnU5RTYwNU51MnE3U1dWSTZzTkVJdjQzQlpB?oc=5",
+      "source": "Logistics Startups AI"
+    },
+    {
+      "id": 126,
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": 127,
+      "title": "The Gap Exposed by Supermarket Refrigeration Cyberattacks",
+      "url": "https://www.supplychainbrain.com/blogs/think-tank/article/16541997/the-gap-exposed-by-supermarket-refrigeration-cyberattacks",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 128,
+      "title": "The Dark Side of Procurement Digitization",
+      "url": "https://www.supplychainbrain.com/blogs/think-tank/article/16542008/the-dark-side-of-procurement-digitization",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 129,
+      "title": "Congress Passes Bill to Map U.S. Supply Chain Gaps",
+      "url": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581441/congress-passes-bill-to-map-us-supply-chain-gaps",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 130,
+      "title": "BP to Sell Off Remaining North Sea Assets",
+      "url": "https://www.supplychainbrain.com/industries/chemicals-energy/article/16581438/bp-to-sell-off-remaining-north-sea-assets",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 131,
+      "title": "JD.com boosts warehouse automation systems in Germany to support Joybuy’s Double 11 delivery service - Retail Technology Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbkZBNTY0RHo3VjZwYmVzZ0Vzd3p6QWR0NXNXU0E3Q3hmcEtvWGxvbTBLczVjUHBPQkVsLWdrX2VLRUxIYjhNTVlNQkkxdTBJakFwTmQxNEgwSjFKOE03ZUFOYUdWdVZKUFkyZEEyWENaSVdsSmRkVEVmT1duYUdWWUNkT0MtSjV6cDJkVG85bEIyWnhKcl9tRXQydXktalNkcnFhT0M1Q3o4U0NnUW54MmlvdGJTcE0yb2RFdmNKSExJNW5kMTc3OGVQdUdncFotSjhZVGRqanc2Rll6eEVjbWpKalE?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 132,
+      "title": "Nvidia Is Letting Amazon Take Longer To Pay For AI Chips - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFNvYW5TelNuQ0VjQ0xvcUFnQUxxcFk0X3JpbkFqRDZFb0VFVDZvb3poVXphY2hmQVRJUGFHZGFHTDBMZFJVRWtzWEp0WE5nSWRaLWtrYVQxVnlXQ0tnNEVDSjBKTTNON3dubDNFdDZBT1BtV2xJb2FCbEc1eEFBSFlyTjRlT0EwSmhLNl93?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 133,
+      "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDdNY3BHeFhxekNhek5UbkpCNFdJblB1cHRSelhCaU90TExkcGlmeVZWQWRPM2x2cnRWU2NORUVqbnNYNm9FUDl6ek5EdGVrWnVmdDRPNk1qOHYxWWNDR3NMWnljTlEyZ1BaNTRIemwtZHJkdWd2cVhuM2plaWNUejdoZ0tfdW9OSkh5b3EwMFMwRlAy?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 134,
+      "title": "Amazon Aurora Math Proof Relies on AI-Written Specification; Amazon Says Human Review Is Ongoing - Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY2FmRW5oZmNrZy04WFVjNG9vbk83dU5LWHZ5czcxNVdzUlpfS3VtUWxDZEZxa3luQTAwbE0zZzZ3NkNOUlVSZWxKV3FuaW1PSHFucGN6YmpwRS1jNW5nUlg2bmYybllLSG5UWU9xTG85LTBZYTJTVE44WG1jWHo1U19NTlBnS0IzU04takJxa0FvY29DR3Y0NjJ1X0xNWlZrQ1ZzdmtGd3RHcmYzX1hFcjdFNkhGX2lqOVhOclZuTlEwbVF6MFdmamlzR2xVY014UFF6WmY3YldKUzNn?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 135,
+      "title": "Nvidia offers Amazon one-year payment window for AI chips, FT reports - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0JwQmhSSWVRU0pEOFc3bDJ2X1VUOTJSZGdFTGhZRW85MnViWjFuRzlUMkRWeFA5VDNFcFpIcVFvYVJfcGxhaTZoSk1pelVkZ0lGVGlPQWx2NWpvQzZjbVkxcGhPc0xONmRZUWVzaHFUMG1MV0xtb0cyekNUaE0wb0F6RUdGRksza3VmN3JMVGE4NEFSeFk5eXdOWkpXR2NpeWtQYmpoX1FTWk1HYk9SQW5OaGZiaHVOOVRvaXVMYkpSUQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 136,
+      "title": "Nvidia gives Amazon up to a year to pay for AI chips - report (NVDA:NASDAQ) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTVOakdnN2dVcVZSc3ZHRlpUREtPeWpuNjFnVW5fajk5aVN3SlJBSV84RmQwN3N6TG5VT1c4N1NJRG9NbFdtZWhkVWhoVXZaMGpncEpqdmdtZ0RleFUtYXBsblhtWk9nTm9FSEwwVlBBWktPYXl5TWM3UnZCUTVlVmJHRFVFVjdubFZUM1BXTnVlU0ZzbWY5WmcyTXpMdU5s?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 137,
+      "title": "Nvidia gives Amazon up to a year to pay for AI chips - report - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0FHNzJmelhMLW1sQmJQLTB3WlgwM0pEeVZOMFhwUEhWMGVHNFoxQlJtVGQ2VzQyRm9oc2Y4SU9xLVFMc2M1T09BMFpBSDF5XzlYZUwyNjNFUmZ3MWFsYWpra21NR2tuTlVQbHFLVkg1NEFzRVFCVm9nWHpUOTVibWVGYlV2TU81cTFUdEQtckxfQXUxWGNKcWlJc0NDVDNoeTJPdklxbmU4YmdBSnJSM3BlMjVFcGpFMDZ1dDBrMA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 138,
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": 139,
+      "title": "Reindustrializing America: How AI Is Reshaping the U.S. Semiconductor Supply Chain - semivision",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96ZXlaNGhNbnMxU2UxbXU4UC0yMGpvOVVxcjBHelhzUUNZMWR4bzduVVY2clpFVEx6WWdoYTRNQlVvbEk4enM1NkZxaVhldmlkeWVRYldDWVFZYW5lTFJCcWNadEs4Y3VLVjBMWFUxX0RkZ3QxOTVuNS02NkZVdw?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 140,
+      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 141,
+      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports - Euronext Markets: Real-time Stock Market Data | live",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMVR3Y0FubVBkYWxYekJhbVBpX3NGVVgxWS1ZQ3R5aHcyQWN2UGJGMlBXOFJRTnA1cUxnNFF1UGpMME5OZGdEcGN2VnkyYW9vMU5KVFJzRC14ZTBrQ0wxNWI3TjZsczI4WlhwTzhiUmtTMHZKUkprdGpWYWthMElaNGk5c3hfTVNkdGZpcXFucTRsYXdUZW95OA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 142,
+      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports - WTVB",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOem5hemludFhlN010TWtnZTFOQlp4VnNlQncwOWhXZjA2d3huWFlCTWxmTDFhZlFnQVloTHlCSndKNHAwekp4OU15SVVuaFctY3c4S2x1UkdtUGtoUVVDdWFCRk8zZE5UQWlsMmpkc0tSMm1hRnZReUF2bWlUdEQwcVhBYkp6WjFNTnRvRDBOT0laaTh1VDVNNG9acw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 143,
+      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYkVRNFNZTWs0QUJITERxWXFOTjdJU0tOMEU3d1haTHpnaGpUTXh2SnoxME52RG1lM2tqS1VvUkdhWEdhQmJyQUpKZzVkRy1yalJ5TGluc2dVWkRXZUFRQThNSzZHQWdCUHkwcU1VY3ZoMGNCVTRybmwyV2dISksxNjd4cUlMTGxIaVRFWC1QSnZFWVg1Rk1jalZIWjFwN1N4WUprWHpXa2Z0MXhIZjZYb1ZxdzJHU0hMNkl1QTJqUHN2cDhHdFdNRzhFNWtGUU0?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 144,
+      "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGg1eUM0SFlpUlNkU241bkp6WW1nUHNFWUd2YUxhVGI0aUtSZ0dQYjFwWjlwSklZblczcDNBU3BRcmRaazBwd1VYRVh3eDItQ0t5R1I0VkhRaHprUmQ4ZU1faklUbTlXeG9TcER6YUl1LTlPZDdpOUNGeW1BV3JTUEY5ekc?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 145,
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub"
+    },
+    {
+      "id": 146,
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub"
+    },
+    {
+      "id": 147,
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "GitHub"
+    },
+    {
+      "id": 148,
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub"
+    },
+    {
+      "id": 149,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    },
+    {
+      "id": 150,
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "source": "GitHub"
+    },
+    {
+      "id": 151,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub"
+    },
+    {
+      "id": 152,
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub"
+    },
+    {
+      "id": 153,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 154,
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "source": "Hacker News"
+    },
+    {
+      "id": 155,
+      "title": "GPT 6.3 Astra can reconstruct shredded documents",
+      "url": "https://twitter.com/thijs/status/2132926162313920640",
+      "source": "Hacker News"
+    },
+    {
+      "id": 156,
+      "title": "GPT-6.3 Astra Reconstructed 4 Shredded Documents in Just 20 Minutes",
+      "url": "https://www.reddit.com/r/singularity/comments/1ylpzz6/gpt63_astra_reconstructed_4_shredded_documents_in/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 157,
+      "title": "Show HN: Authentic – Ambient, local, open AI text detection in the browser",
+      "url": "https://github.com/mrgeorge/authentic",
+      "source": "Hacker News"
+    },
+    {
+      "id": 158,
+      "title": "GPT-6.3 Astra can guess your phone password from a video",
+      "url": "https://twitter.com/intelligence_ai/status/2132995321836052915",
+      "source": "Hacker News"
+    },
+    {
+      "id": 159,
+      "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": 160,
+      "title": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+      "url": "https://github.com/Tibab222/cvMaker",
+      "source": "Hacker News"
+    },
+    {
+      "id": 161,
+      "title": "Ask HN: How do you organize your monorepo?",
+      "url": "https://news.ycombinator.com/item?id=50913951",
+      "source": "Hacker News"
+    },
+    {
+      "id": 162,
+      "title": "GPT-6 Cyber achieved RCE on Nginx under heavy load by adapting exploit as it ran",
+      "url": "https://twitter.com/OpenAI/status/2132963443158511930",
+      "source": "Hacker News"
+    },
+    {
+      "id": 163,
+      "title": "Open Source GPT Skydive",
+      "url": "https://github.com/castor639/airglide",
+      "source": "Hacker News"
+    },
+    {
+      "id": 164,
+      "title": "Gemini 4 helps prove passive 3D quantum memory is possible, verified in Lean",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 165,
+      "title": "Trained continual learning model on laptop and approached GPT-2 Large on enwik-9",
+      "url": "https://news.ycombinator.com/item?id=50906813",
+      "source": "Hacker News"
+    },
+    {
+      "id": 166,
+      "title": "Show HN: Terno – a local email client for Mac, Windows and Linux",
+      "url": "https://terno.app/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 167,
+      "title": "Global illumination demo in the browser. Built with GPT-6.3 Astra",
+      "url": "https://twitter.com/Dimillian/status/2131676819099361417",
+      "source": "Hacker News"
+    }
+  ]
+}
