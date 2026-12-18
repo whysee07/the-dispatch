@@ -1,0 +1,124 @@
+{
+  "section": "music",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T17:56:13.291476+00:00",
+  "genres": [
+    "Rock",
+    "Indie",
+    "Pop",
+    "House",
+    "Indie Indian",
+    "Bollywood",
+    "Desi hip-hop"
+  ],
+  "news": [
+    {
+      "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
+      "source": "Pitchfork",
+      "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
+      "age": "2d"
+    },
+    {
+      "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
+      "source": "Pitchfork",
+      "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+      "age": "2d"
+    },
+    {
+      "title": "Anoushka Shankar, Asha Puthli, De La Soul to Join Gorillaz on Debut India Tour",
+      "source": "Rolling Stone India",
+      "url": "https://rollingstoneindia.com/gorillaz-india-tour-lineup-anoushka-shankar-asha-puthli-de-la-soul/",
+      "age": "2d"
+    }
+  ],
+  "tracks": [
+    {
+      "title": "Calling Time (On Old Religions)",
+      "artist": "Immersion",
+      "why": "A hypnotic, minimalist art-rock pulse that brilliantly dissects modern dogmas.",
+      "genre": "Rock",
+      "geo": "world"
+    },
+    {
+      "title": "17,50",
+      "artist": "Petra",
+      "why": "Jangled indie guitars meet anxious, compelling vocals in this sharp new cut.",
+      "genre": "Indie",
+      "geo": "world"
+    },
+    {
+      "title": "Santa Baby 2",
+      "artist": "Moontype",
+      "why": "Lush, dreamy indie-pop textures frame a wryly clever seasonal pivot.",
+      "genre": "Pop",
+      "geo": "world"
+    },
+    {
+      "title": "School (Kaytranada Remix)",
+      "artist": "Madonna",
+      "why": "Kaytranada injects deep, dancefloor-ready house grooves into Madonna's classic swagger.",
+      "genre": "House",
+      "geo": "world"
+    },
+    {
+      "title": "Kho Gaye Hum Kahan",
+      "artist": "Prateek Kuhad",
+      "why": "A masterclass in acoustic intimacy that remains a staple of modern Indian indie storytelling.",
+      "genre": "Indie Indian",
+      "geo": "india"
+    },
+    {
+      "title": "Tauba Tauba",
+      "artist": "Karan Aujla",
+      "why": "An electrifying blend of Punjabi swagger and infectious Bollywood dance rhythms.",
+      "genre": "Bollywood",
+      "geo": "india"
+    }
+  ],
+  "charts": {
+    "global": [
+      {
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter"
+      },
+      {
+        "title": "BIRDS OF A FEATHER",
+        "artist": "Billie Eilish"
+      },
+      {
+        "title": "Not Like Us",
+        "artist": "Kendrick Lamar"
+      },
+      {
+        "title": "Good Luck, Babe!",
+        "artist": "Chappell Roan"
+      },
+      {
+        "title": "APT.",
+        "artist": "ROSÉ & Bruno Mars"
+      }
+    ],
+    "india": [
+      {
+        "title": "Tauba Tauba",
+        "artist": "Karan Aujla"
+      },
+      {
+        "title": "Winning Speech",
+        "artist": "Karan Aujla"
+      },
+      {
+        "title": "Pehle Bhi Main",
+        "artist": "Vishal Mishra"
+      },
+      {
+        "title": "Aashiqi Aa Gayi",
+        "artist": "Arijit Singh"
+      },
+      {
+        "title": "Softly",
+        "artist": "Karan Aujla"
+      }
+    ]
+  }
+}
