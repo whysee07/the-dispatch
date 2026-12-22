@@ -1,0 +1,501 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T17:10:06.378118+00:00",
+  "raw_text": "☕ THE LEAD\n**Google finally said the quiet part out loud about AI search and web traffic.**\nIn a now-deleted cloud blog post that Google quickly blamed on an \"editorial lapse,\" executives admitted that AI search features are actively reducing click-through traffic to the publisher and website sources they rely on [S46][S71]. For twenty-five years, the unwritten contract of the internet was simple: a bot indexes your HTML, ranks it, and sends human eyeballs to your domain [S46]. Now, answer engines satisfy user intent right on the results page, leaving websites to grapple with a stark reality they were never built to handle [S46]. Marketers who built their entire acquisition models on organic search dominance are watching the ground shift beneath their feet. The winners in this new era are companies figuring out how to optimize for answer engines directly, while the losers are anyone still hoping organic web traffic will bounce back to 2024 levels. Remember this: treating AI visibility as an afterthought is no longer just a lazy strategy—it's an existential risk to your top-of-funnel pipeline [S12][S21].\n\n📣 QUICK HITS\n**Apple builds Global Privacy Control straight into Safari.**\nThe latest Apple browser update adds a built-in setting that tells every site a user visits not to sell or share their personal data [S18]. As mainstream browsers catch up, privacy-first data handling moves from a niche feature to a default baseline for digital advertisers [S18].\n\n**The FTC slaps Roblox with a child safety lawsuit.**\nFederal regulators and state attorneys general filed a lawsuit alleging Roblox misled parents about chat safety and its ability to prevent children from interacting with predators [S2][S41]. It's a massive brand trust crisis for a platform deeply embedded in younger demographics, underscoring the severe risks of prioritizing user engagement metrics over youth protection [S41].\n\n**Adding outbound links to LinkedIn posts takes a major reach penalty.**\nData from Buffer shows that LinkedIn posts containing a link and a preview see 28% fewer impressions [S22]. If your organic social strategy relies on dropping landing page URLs directly into captions, you need to pivot to native content followed by links in the comments.\n\n**Fetch proves microdramas beat Super Bowl ads on ROI.**\nFetch's recent holiday microdrama campaign generated more than twice the impressions of its previous big-ticket television push at a fraction of the cost [S14]. Savvy brand marketers are realizing that serialized, native entertainment content punches way above traditional high-budget advertising [S14].\n\n🎯 THE PMM DESK\n**Anthropic’s Claude 5.6 drop redefines product tiers through complex capabilities.**\nAnthropic released Claude Opus 5.6 and Sonnet 5.6, highlighting advanced coding, design, and 3D build skills while keeping pricing flat [S33][S72]. PMM takeaway: When your core product upgrades capability without a price hike, your messaging must immediately pivot away from raw features and focus on operational efficiency—showing users how much faster they can ship complex projects.\n\n**Meta introduces Muse Network to let personal AI agents coordinate.**\nMeta rolled out Muse Network, allowing an individual's AI agent to talk directly with friends' and family agents to coordinate calendars and plans in the background [S32][S59]. PMM takeaway: This represents a massive shift in ecosystem positioning, moving consumer AI tools from isolated personal productivity utilities into interconnected social networking nodes.\n\n🧠 PMM 101\n**The concept:** Capability-Led Positioning\nWhat it is: Shaping your product's market narrative around a massive leap in underlying technical performance rather than incremental feature updates. It requires translating complex internal benchmarks into obvious, high-value outcomes for the buyer.\nWhy it matters: When your engineering team drops a massive performance upgrade, you can't just list specs; you have to explain how it fundamentally changes what the user's workflow looks like.\nSee it today: Anthropic launching Claude 5.6 with advanced 3D and coding skills while holding pricing flat [S33][S72].\nTry it: Take your product's latest technical release and write a single-sentence value prop that answers the question: \"What difficult task can our customer now finish in one shot?\"\n\n🧩 PRODUCT CORNER\n**Dovetail updates workspace customization to give admins sidebar control.**\nAdministrators can now configure workspace folder hierarchies and force persistent sidebars to keep teams aligned across pages [S10]. It's a classic enterprise-grade product decision aimed at reducing cognitive load and standardizing navigation for growing internal teams [S10].\n\n🔧 TOOL DROP\n**Prohostings** — AI co-host for Airbnb and short-term rental managers operating entirely on WhatsApp.\nBest for: Independent property managers · Free tier: Trial · Honest take: Genuinely useful tool for automating guest communication where hosts already live.\n\n⚡ SPEED ROUND\n📱 Cognition brought its AI coding agent Devin to iPhone and iPad for remote pull requests and code merges [S1].\n🍫 Hershey signed on as the official co-marketing partner for HBO's upcoming Harry Potter series [S11].\n📰 The Atlantic partnered with ProRata to sell advertisers explicit AI answer engine visibility [S12].\n🛒 Sam's Club launched new in-club showcase media and offsite social retargeting options to capture surging e-commerce demand [S27].\n🌐 Proton launched a privacy-focused translation service that refuses to retain user text or train models on input data [S77].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 2,
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 3,
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 4,
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 5,
+      "title": "AI agents for CRM: What they do and how to use them",
+      "url": "https://blog.hubspot.com/marketing/ai-agents-for-crm",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 6,
+      "title": "4 shifts social-savvy brands are making in their marketing",
+      "url": "https://www.marketingdive.com/news/4-shifts-social-savvy-brands-are-making-in-their-marketing/877308/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 7,
+      "title": "How P&G’s new brand operating system scales marketing with agentic AI",
+      "url": "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 8,
+      "title": "Prohostings",
+      "url": "https://www.producthunt.com/products/prohostings",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "String",
+      "url": "https://www.producthunt.com/products/string-3",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 10,
+      "title": "New workspace customization features",
+      "url": "https://dovetail.com/changelog/new-workspace-customization-features/",
+      "source": "Dovetail"
+    },
+    {
+      "id": 11,
+      "title": "Hershey’s Serves as Co-Marketing Partner for HBO’s Harry Potter Series",
+      "url": "https://www.adweek.com/brand-marketing/hersheys-serves-as-co-marketing-partner-for-hbos-harry-potter-series/",
+      "source": "Adweek"
+    },
+    {
+      "id": 12,
+      "title": "The Atlantic Is Selling Advertisers AI Visibility, Even As It Blocks AI Crawlers",
+      "url": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/",
+      "source": "Adweek"
+    },
+    {
+      "id": 13,
+      "title": "Marketers, Synthetic Data Is Coming for More of Your Research",
+      "url": "https://www.adweek.com/brand-marketing/marketers-synthetic-data-is-coming-for-more-of-your-research/",
+      "source": "Adweek"
+    },
+    {
+      "id": 14,
+      "title": "Fetch&#8217;s Microdrama Success Has It Rethinking Big-Ticket Ads",
+      "url": "https://www.adweek.com/creativity/fetchs-microdrama-success-has-it-rethinking-big-ticket-ads/",
+      "source": "Adweek"
+    },
+    {
+      "id": 15,
+      "title": "The 8 Creator Deals That Defined 2026",
+      "url": "https://www.adweek.com/media/creator-deals-defined-2026/",
+      "source": "Adweek"
+    },
+    {
+      "id": 16,
+      "title": "31 Big CMO Moves From 2026: Amex, OpenAI, McDonald&#8217;s, Unilever, and More",
+      "url": "https://www.adweek.com/brand-marketing/31-big-cmo-moves-from-2026-amex-openai-mcdonalds-unilever-and-more/",
+      "source": "Adweek"
+    },
+    {
+      "id": 17,
+      "title": "The 6 Retail Media Trends That Shaped 2026",
+      "url": "https://www.adweek.com/commerce/the-6-retail-media-trends-that-shaped-2026/",
+      "source": "Adweek"
+    },
+    {
+      "id": 18,
+      "title": "WTF is Global Privacy Control, and why did Apple just build it into Safari",
+      "url": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 19,
+      "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+      "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 20,
+      "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
+      "url": "https://digiday.com/marketing/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 21,
+      "title": "The 3 biggest AI decisions marketers made in 2026",
+      "url": "https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 22,
+      "title": "Adding links to LinkedIn posts limits reach: report",
+      "url": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 23,
+      "title": "Google Analytics gets expanded search trend data",
+      "url": "https://www.socialmediatoday.com/news/google-analytics-gets-expanded-search-trend-data/886531/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 24,
+      "title": "Snap Inc. patents AI ads featuring users’ likenesses",
+      "url": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 25,
+      "title": "Pinterest improves ad serving efficiency",
+      "url": "https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 26,
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "source": "Lenny's Newsletter"
+    },
+    {
+      "id": 27,
+      "title": "Sam’s Club rolls out new ad options as e-commerce surges",
+      "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 28,
+      "title": "X offers variable profile images for light and dark modes",
+      "url": "https://www.socialmediatoday.com/news/x-offers-variable-profile-images-for-light-and-dark-modes/886514/",
+      "source": "Social Media Today"
+    },
+    {
+      "id": 29,
+      "title": "Advertisers are shifting from what consumers did to what households are likely to do next",
+      "url": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 30,
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 31,
+      "title": "Shell",
+      "url": "https://www.producthunt.com/products/shopify",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 32,
+      "title": "Muse Network by Meta",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 33,
+      "title": "Claude Opus 5.6",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 34,
+      "title": "Suno Studio 2.1",
+      "url": "https://www.producthunt.com/products/suno",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 35,
+      "title": "LFM3-DFlash2",
+      "url": "https://www.producthunt.com/products/lfm2",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 36,
+      "title": "Google Antigravity Mobile",
+      "url": "https://www.producthunt.com/products/google-antigravity",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 37,
+      "title": "Higgsfield Anime Studio",
+      "url": "https://www.producthunt.com/products/higgsfield",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 38,
+      "title": "tastelab",
+      "url": "https://www.producthunt.com/products/tastelab-2",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 39,
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 40,
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 41,
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "source": "The Verge"
+    },
+    {
+      "id": 42,
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "source": "The Verge"
+    },
+    {
+      "id": 44,
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "source": "The Verge"
+    },
+    {
+      "id": 45,
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 46,
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge"
+    },
+    {
+      "id": 47,
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 48,
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "source": "The Verge"
+    },
+    {
+      "id": 50,
+      "title": "The danger in Surprise",
+      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "source": "The Verge"
+    },
+    {
+      "id": 51,
+      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "url": "https://www.wired.com/story/the-best-android-tablets/",
+      "source": "Wired"
+    },
+    {
+      "id": 52,
+      "title": "The smart home in 2026 was all talk",
+      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "source": "The Verge"
+    },
+    {
+      "id": 53,
+      "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
+      "url": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
+      "source": "Wired"
+    },
+    {
+      "id": 54,
+      "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+      "url": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+      "source": "Wired"
+    },
+    {
+      "id": 55,
+      "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+      "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+      "source": "Wired"
+    },
+    {
+      "id": 56,
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "source": "Wired"
+    },
+    {
+      "id": 57,
+      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+      "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+      "source": "Wired"
+    },
+    {
+      "id": 58,
+      "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+      "url": "https://www.wired.com/review/amflow-tl-carbon/",
+      "source": "Wired"
+    },
+    {
+      "id": 59,
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge"
+    },
+    {
+      "id": 60,
+      "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
+      "url": "https://www.wired.com/story/best-multi-use-air-purifier/",
+      "source": "Wired"
+    },
+    {
+      "id": 61,
+      "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
+      "url": "https://www.wired.com/review/pebble-time-2/",
+      "source": "Wired"
+    },
+    {
+      "id": 62,
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 63,
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 64,
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 65,
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "source": "Wired"
+    },
+    {
+      "id": 66,
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 67,
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 68,
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 69,
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 70,
+      "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 71,
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 72,
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 73,
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 74,
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 75,
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "source": "Wired"
+    },
+    {
+      "id": 76,
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 77,
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 78,
+      "title": "String",
+      "url": "https://www.producthunt.com/products/string-3",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 79,
+      "title": "Muse Network by Meta",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 80,
+      "title": "Google Antigravity Mobile",
+      "url": "https://www.producthunt.com/products/google-antigravity",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 81,
+      "title": "Prohostings",
+      "url": "https://www.producthunt.com/products/prohostings",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 82,
+      "title": "Suno Studio 2.1",
+      "url": "https://www.producthunt.com/products/suno",
+      "source": "Product Hunt"
+    }
+  ]
+}
