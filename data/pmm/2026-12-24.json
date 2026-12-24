@@ -1,0 +1,303 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T16:49:01.331500+00:00",
+  "raw_text": "☕ THE LEAD\nUnredacted court filings from the copyright lawsuit between Entrepreneur magazine and Meta spilled the quiet part out loud this week: Meta employees explicitly knew their AI models would siphon traffic away from publishers, with one admitting bluntly that “we are disintermediating websites” while benefiting from content without sharing financial upside [S24]. For publishers and content marketers, Google Zero was already the bogeyman of 2026, but these internal admissions transform a platform grievance into a documented, premeditated strategy [S5][S24]. The winners are platforms keeping users locked inside their walled gardens; the losers are every publication relying on referral clicks to justify their existence. Publishers are responding by pivoting hard toward owned IP and packaging their AI visibility expertise for brands [S5]. The one thing worth remembering as you plan your 2027 content strategy: if your distribution model depends on search engines or AI answers sending humans to your domain, you're building a house on rented sand [S5][S24].\n\n📣 QUICK HITS\n**TikTok Shop doubles down on human connection.** As platforms prep for an AI-agent shopping future, TikTok Shop is leaning into creators and live shopping as its ultimate human differentiator [S6].\n\n**The Dutch government hands Meta a hardware headache.** A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands over GDPR violations and un-opt-outable public recording risks [S23][S26].\n\n**Publishers officially wave goodbye to the referral click.** Digiday's 2027 outlook reveals that publishers are ditching Google-dependent traffic models in favor of owned IP and creator-led franchises [S5].\n\n🎯 THE PMM DESK\n**Sales enablement is drowning in its own complexity.** A new Product Marketing Alliance deep dive highlights a stark truth: despite layers of sophisticated tools and frameworks, reps are struggling because enablement has strayed too far from simple, repeatable basics [S3]. The PMM takeaway: stop building bloated, multi-tiered playbooks nobody reads, and refocus your GTM output on atomic, high-velocity assets like crisp one-pagers and dead-simple objection scripts [S3].\n\n**Campaign management is the missing link to marketing ROI.** HubSpot research emphasizes that proving financial contribution remains a massive hurdle, with only 3% of European marketing leaders able to fully account for campaign ROI [S4]. The PMM takeaway: your product launches need tight alignment between core messaging objectives and hard performance data from day one, or leadership will slash your next funding round [S4].\n\n🧠 PMM 101\n**The concept:** Sales Enablement Maturity\nWhat it is: The evolutionary stage of how product marketing arms a sales team, moving from messy, ad-hoc Slack links and random collateral to streamlined, repeatable systems that reps actually use. \nWhy it matters: If your sales enablement materials require a treasure hunt to find, they don't exist.\nSee it today: PMA's latest playbook data reveals that enablement is swinging back toward radical simplicity—favoring foundational battlecards and simple one-pagers over bloated tool stacks [S3].\nTry it: Audit your last product launch folder this week, delete 50% of the redundant decks, and condense your core positioning into a single, bulleted cheat sheet for reps.\n\n🧩 PRODUCT CORNER\n**Tesla's steering-wheel-less Cybercab hits a private driveway.** Tesla delivered its first autonomous, pedal-and-steering-wheel-free Cybercab directly to a private real estate agent's home in Austin, marking a major milestone for its robotaxi ambitions [S40][S41]. For product managers, shipping a fully realized physical product with its primary human interface stripped away is the ultimate high-wire UX bet.\n\n🔧 TOOL DROP\n**PlainReq** — Local Git-native .http API client for VS Code & Cursor [S8].\nBest for: Developers and technical product marketers testing APIs locally · Free tier: Yes · Honest take: Genuinely useful utility if you live inside Cursor and hate bloated standalone API testing GUIs.\n\n⚡ SPEED ROUND\n🤖 Anthropic's internal culture report reveals that AI agents are now running major operations while human employees struggle to keep up [S42].\n💸 Roblox agreed to pay $75 million to settle a Texas child safety lawsuit, forcing major platform compliance overhauls [S20].\n🛰️ SpaceX secured FCC approval to launch up to 1 million data center satellites into low Earth orbit for its Starmind program [S27].\n📝 Popular minimalist to-do app Things added native integrations for ChatGPT and Claude so users can build workflows via chat [S22].\n🚁 The FCC issued retroactive bans on nine \"DJI white-label\" camera and drone entities attempting to skirt US market restrictions [S29].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 2,
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 3,
+      "title": "The future of sales enablement  is simpler than you think",
+      "url": "https://www.productmarketingalliance.com/the-future-of-sales-enablement-is-simpler-than-you-think/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 4,
+      "title": "How campaign management improves marketing ROI",
+      "url": "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 5,
+      "title": "Digiday’s guide to what’s in and out for publishers in 2027",
+      "url": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 6,
+      "title": "TikTok Shop looks back on 2026 and sees creators everywhere",
+      "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 7,
+      "title": "Skylight",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 8,
+      "title": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "Digiday+ Research: How content formats shape creator campaign performance",
+      "url": "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 10,
+      "title": "The creator economy’s winners and losers of 2026",
+      "url": "https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 11,
+      "title": "Streamline marketing operations workflows in HubSpot",
+      "url": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 12,
+      "title": "Fastdive",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 13,
+      "title": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 14,
+      "title": "n8n Werk",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 15,
+      "title": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 16,
+      "title": "Stream My Drone",
+      "url": "https://www.producthunt.com/products/dji-live-bridge",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 17,
+      "title": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 18,
+      "title": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 19,
+      "title": "21st",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 20,
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 21,
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 22,
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 23,
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 24,
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge"
+    },
+    {
+      "id": 25,
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "source": "The Verge"
+    },
+    {
+      "id": 26,
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge"
+    },
+    {
+      "id": 27,
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge"
+    },
+    {
+      "id": 28,
+      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+      "source": "Wired"
+    },
+    {
+      "id": 29,
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "source": "The Verge"
+    },
+    {
+      "id": 30,
+      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+      "source": "Wired"
+    },
+    {
+      "id": 31,
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "Wired"
+    },
+    {
+      "id": 32,
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "source": "Wired"
+    },
+    {
+      "id": 33,
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge"
+    },
+    {
+      "id": 34,
+      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
+      "url": "https://www.wired.com/review/klh-audio-model-four/",
+      "source": "Wired"
+    },
+    {
+      "id": 35,
+      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+      "url": "https://www.wired.com/review/pebble-index-01/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+      "source": "Wired"
+    },
+    {
+      "id": 37,
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 38,
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 39,
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "source": "The Verge"
+    },
+    {
+      "id": 40,
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "source": "The Verge"
+    },
+    {
+      "id": 41,
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 44,
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 45,
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 46,
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 47,
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 48,
+      "title": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 49,
+      "title": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "source": "Product Hunt"
+    }
+  ]
+}
