@@ -1,0 +1,291 @@
+{
+  "feed": "ai",
+  "feed_name": "AI Insider",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:59:20.253742+00:00",
+  "raw_text": "**🔥 THE BIG STORY**\n\nAmazon is in active discussions with Meta and OpenAI to open its vast retail marketplace to their third-party AI shopping agents [S3][S4][S5][S15]. After years of aggressively throttling external scrapers and commercial web crawlers, CEO Andy Jassy’s admission that Amazon is \"pretty far along\" with agentic architectures has forced a calculated retreat from the traditional search-and-browse walled garden [S1][S3]. While these third-party bots can explore and recommend products today, they are still blocked from autonomous final checkout execution [S22]. The implication most will miss: e-commerce front-ends are facing an irreversible platform shift—if Amazon does not establish itself as the default, machine-readable fulfillment layer for frontier assistants, it risks losing the customer relationship to the personal AI layer that orchestrates the purchase [S3][S15].\n\n---\n\n**🛠️ TOOL DROPS & UPDATES**\n\n- **Google Gemini opens custom Gems and Skills to all users for free.**  \n  Google is rolling out its modular AI Gems as system \"Skills\" at zero cost, making advanced, persistent customization available even to non-paying accounts [S10].  \n  *Who cares and why:* Everyday users and non-enterprise builders who need specialized, persistent prompt configurations without maintaining a paid workspace [S10].\n\n- **Claude rolls out reusable skill creation for standardized output styling.**  \n  Practitioners can now teach Claude reusable skills that enforce strict dashboard styles, data visualization tokens, and UI patterns across distinct sessions [S9].  \n  *Who cares and why:* BI engineers, product designers, and data analysts tired of reprompting brand guidelines, color palettes, and schema rules on every interaction [S9].\n\n---\n\n**🎯 USE CASE SPOTLIGHT — BY ROLE**\n\n- **📣 Product Marketer**\n  - **Audit your catalog visibility for third-party AI shopping bots.**  \n    With Amazon preparing direct integrations for OpenAI and Meta shopping assistants, analyze how your product listings, features, and review highlights are parsed by outside LLMs rather than standard Amazon SEO algorithms [S3][S22]. Ensure structured metadata accurately reflects key selling points before conversational commerce dominates retail traffic [S5].\n\n- **📋 Product Manager**\n  - **Create a persistent PRD styling skill inside Claude.**  \n    Leverage Claude’s reusable skill workflow to encode your team’s internal PRD template, technical constraints, and scoring matrices directly into the model's memory [S9]. This eliminates boilerplate setup and keeps cross-functional requirement documents structurally identical regardless of who drafts them [S9].\n\n- **🎨 Designer (UI/UX)**\n  - **Generate parametric 3D assets on the fly with agent-first engines.**  \n    Plug lightweight 3D engines like Sculta or Bob directly into your AI workflows to programmatically output B-rep geometry and scene renders without running heavyweight design suites [S26][S30].\n\n- **📸 Photographer**\n  - **Counter synthetic homogenization by auditing generative visual tropes.**  \n    Review research findings from former Amazon lab scientists detailing why synthetic imagery defaults to uniform aesthetic signatures [S7]. Use these identified failure modes to adjust studio lighting, depth of field, and grading choices to intentionally diverge from common \"AI slop\" styles [S7].\n\n- **🎬 Videographer & Filmmaker**\n  - **Automate pre-visualization lighting and blocking via CLI scripts.**  \n    Integrate single-file rendering engines like Bob into local agent pipelines to quickly generate, position, and light 3D storyboard assets from simple terminal commands [S30].\n\n- **📱 App Developer**\n  - **Implement cross-model desktop voice control using Freefall.**  \n    Adopt the newly dropped Freefall macOS framework to integrate voice-and-screen action agents into your desktop software, enabling hands-free navigation across local workflows without locking into single-vendor agent runtimes [S25].\n\n---\n\n**🔬 FROM THE LABS**\n\n- **Claude Opus 5.6 claims the crown on Artificial Analysis benchmarks.**  \n  Artificial Analysis published verified evaluations showing Claude Opus 5.6 securing the #1 overall position on their Intelligence Index, outpacing frontier models across strategic logic, multi-step code synthesis, and competitive environments [S33]. Beyond standardized benchmarks, the model demonstrated superior strategic decision-making by beating top frontier systems—including GPT 6.3 Astra—in complex simulation games like Heroes 3 [S47].  \n  *What they built:* A scaled frontier model emphasizing multi-turn logical stamina and high-context tactical synthesis [S33][S47].  \n  *What it beat:* Every frontier model currently tracking on the Artificial Analysis Intelligence Index, including competitive frontier runs from peer labs [S33].  \n  *Why it matters in 6–12 months:* Game-engine mastery and tactical index domination demonstrate that foundation models are evolving past single-prompt chat into resilient execution agents capable of navigating dynamic, multi-hour simulated environments [S33][S42].\n\n---\n\n**🚚 AI IN LOGISTICS & SUPPLY CHAIN**\n\n- **Amazon showcases reasoning-driven robotics for fulfillment center sorting.**  \n  Amazon unveiled autonomous warehouse robotic systems powered by dedicated reasoning models designed to resolve variable physical handling and unstructured sorting challenges internally [S14]. While public performance data remains limited to Amazon's proprietary benchmarks, the shift confirms that physical fulfillment operations are transitioning from hard-coded automation to cognitive robotic autonomy [S14].\n\n- **MassRobotics and Chewy launch CHAMP challenge for warehouse innovation.**  \n  MassRobotics and pet-retail leader Chewy have launched the CHAMP Challenge to source and pilot next-generation warehouse automation solutions [S21]. For supply chain teams, this initiative highlights an industry-wide scramble to identify plug-and-play autonomous sorting and picking technologies capable of lowering fulfillment costs [S21].\n\n- **Amazon retail platform negotiates agent-mediated logistics access.**  \n  Amazon’s talks with OpenAI and Meta to admit external shopping agents signal an impending shift in e-commerce fulfillment dynamics [S3][S4]. While outside agents cannot yet trigger automated checkout, enabling external conversational agents to query Amazon's catalog will eventually drive unpredicted, algorithmically clustered demand surges across last-mile delivery networks [S5][S22].\n\n- **Physical AI infrastructure exposes warehouse Wi-Fi vulnerabilities.**  \n  Industry analyses on industrial physical AI reveal that autonomous mobile robots (AMRs) in large facilities frequently degrade or halt when crossing network dead zones [S12]. Logistics engineers must shift toward local edge-inference models on warehouse mobile hardware rather than relying strictly on continuous cloud Wi-Fi connectivity [S12].\n\n---\n\n**💸 MONEY & MOVES**\n\n- **Meta commits over $100M to AI news partnerships while eyeing Amazon retail tie-up.**  \n  Meta is investing more than $100 million in news licensing deals to secure ground-truth training and ingestion data while simultaneously negotiating a retail integration with Amazon [S13].  \n  *What this signals:* Frontier AI builders are spending aggressively to license high-veracity data while racing to turn their chatbots into active commercial hubs before search rivals close the gap [S3][S13].\n\n---\n\n**🤖 OPEN SOURCE WATCH**\n\n- **walidboulanouar/freefall**  \n  An open-source alternative to OpenAI Skydive that provides a complete voice and screen-control agent for macOS, compatible with any LLM backend [S25].  \n  *Traction:* Created December 15, 2026 (11 days old); ~4,019 stars/day (44,209 total stars) [S25].  \n  *Who should try it:* macOS engineers and automation builders looking for a private, model-agnostic desktop agent that executes actions via voice and screen manipulation [S25].\n\n- **wrong-nebula/sculta**  \n  A lightweight (1.2 MB) pure-Rust 3D modeling engine built specifically for AI agents, featuring boundary-representation (B-rep) modeling, CLI controls, and native Model Context Protocol (MCP) server support [S26].  \n  *Traction:* Created December 2, 2026 (24 days old); ~1,704 stars/day (39,213 total stars) [S26].  \n  *Who should try it:* Tool-use developers and MCP server architects who need a fast, headless alternative to Blender for agentic 3D geometry generation [S26].\n\n- **Bndrwe/bob**  \n  A single-file, zero-dependency 3D modeling, lighting, and rendering engine created explicitly for integration with AI code agents [S30].  \n  *Traction:* Created December 18, 2026 (8 days old); ~606 stars/day (4,243 total stars) [S30].  \n  *Who should try it:* Developers building generative UI, rapid scene mockups, or agentic graphics pipelines without dealing with heavy local installation overhead [S30].\n\n---\n\n**🗣️ HACKER NEWS PULSE**\n\n- **Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index**  \n  *Vibe:* Technical awe tempered by growing anxiety over computing costs and model evaluation ceilings [S33].  \n  *Sharpest take:* The community noted that while synthetic benchmarks are approaching functional limits, frontier reasoning gains on complex strategic tasks demonstrate that agentic endurance—not just raw parameter size—is driving current competitive moats [S33][S47].\n\n- **Ask HN: Why do online retailers block AI access?**  \n  *Vibe:* Frustration with modern retail UX mixed with realistic defensive business analysis [S37].  \n  *Sharpest take:* Retailers aren't just protecting their servers from bot traffic; they are fighting to protect their high-margin ad real estate, sponsored search placements, and direct customer relationships from being flattened into raw pricing APIs [S3][S37].\n\n- **Streamer clones unreleased indie game with Claude in 20 minutes**  \n  *Vibe:* Moral outrage and existential dread among independent game developers [S42].  \n  *Sharpest take:* Rapid-cloning mechanics via frontier vision and code reasoning will force small studios to keep their pre-release footage strictly behind closed doors until launch day, fundamentally breaking traditional indie marketing playbooks [S42].\n\n---\n\n**⚡ SPEED ROUND**\n\n- **ARTEX project launches autonomous, model-agnostic penetration testing.**  \n  The community-revived AGPL-3.0 tool provides self-hosted security teams with autonomous penetration testing that outputs verified, evidence-backed findings [S29].\n- **AI pace-quitting emerges as top researchers exit labs over acceleration risks.**  \n  Senior AI scientists are increasingly resigning from major labs over concerns that capabilities are vastly outstripping safety testing and oversight [S20].\n- **dsh-Go brings local multi-agent management to mobile devices.**  \n  The new Dart framework allows smartphones to run agents locally while remotely orchestrating desktop workflows and IDEs [S27].\n- **Automated AI vulnerability hunting forces more frequent smartphone OS updates.**  \n  Mobile operating system vendors warn users that updates will arrive more often as AI tools dramatically compress the timeline for finding zero-day exploits [S11].\n- **Magpie pools paid subscription quotas across CLI coding agents.**  \n  A new Go-based routing tool aggregates paid tiers across Claude, ChatGPT, and other providers to ensure uninterrupted agent execution during rate limits [S32].\n- **Mexico targets physical AI hardware and infrastructure expansion.**  \n  Federal initiatives in Mexico are accelerating investments to capture a larger share of the manufacturing pipeline for AI server hardware and supply chain components [S16].\n- **Leawood residents report noise complaints from Amazon drone delivery tests.**  \n  Suburban neighbors report audible drone disruption overhead, even in neighborhoods where direct automated delivery remains inactive [S18].\n- **Warehouse pallet conveyor market expands through 2035.**  \n  Industrial research confirms physical automation hardware like pallet conveyors continues steady growth alongside autonomous mobile warehouse robotics [S17].\n\n---\n\n**🎮 TODAY'S DAILY CHALLENGE — TRY THIS IN 15 MINUTES**\n\nTeach Claude a Persistent Dashboard Design Skill [S9]:\n\n- **Tool:** Claude (https://claude.ai) [S9].\n- **Workflow:**  \n  1. Open Claude and establish a dedicated system prompt / skill instruction for analytics formatting.  \n  2. Input this prompt:  \n     `\"You are an expert BI engineer. Memorize this dashboard styling rule: Always format operational output as clean markdown tables with 4 columns: [Metric Name, Current Value, Target Threshold, Status Emoji]. For every table, supply an accompanying Mermaid.js Gantt or Flowchart block illustrating the operational pipeline. Confirm you have stored this as my Default Analytics Skill.\"`  \n  3. Once Claude acknowledges the skill, paste any messy, unstructured dataset (e.g., paste 5 lines of random supply chain delivery delays or API uptime stats) and instruct: `\"Apply my dashboard skill to this data.\"` [S9].\n- **What to look for:** Claude should immediately generate the structured 4-column metric table and valid Mermaid diagram code without needing styling guidance or column reminders [S9].\n- **Why this matters right now:** Reusable custom skills allow you to stop wasting prompt tokens and setup time re-explaining internal corporate design standards across recurring workflows [S9].\n\n---\n\n**🧠 EDGE INSIGHT**\n\nThe most critical signal today is Amazon quietly negotiating retail access with Meta and OpenAI [S3][S5]. For two decades, retail platforms maintained dominance by controlling the front-end interface—the search box, sponsored placements, and customer transaction history [S3][S37]. But as conversational agents evolve into persistent, ubiquitous execution layers, the consumer's primary interaction is no longer the digital storefront; it is the AI agent itself [S1][S22]. \n\nAmazon's shift from blocking crawlers to negotiating API access is an early acknowledgment of this inversion: within 90 to 180 days, retailers will no longer compete for human eye-tracking or on-page click-throughs. Instead, product discovery will be entirely dictated by agentic retrieval policies and machine-negotiated data feeds [S3][S22]. If your business relies on web foot traffic or visual brand loyalty, your entire go-to-market will soon depend on whether your product can be effectively indexed, evaluated, and settled by an autonomous buyer [S3][S22].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Andy Jassy says Amazon is 'pretty far along' with some AI agents - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 2,
+      "title": "Amazon's Chip Business Is Becoming a Moat of Its Own - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnZIUXpsMnpoSUpZOU9xU3F6ajBCMzNkSjRYRGhVRXdfY0I4VmU5MXQwOW96cG9Rc2tUVmZPXzRtQjh1eU5xSFpubzIxZmdtNTJYVFp1cXV5RThlNmNsZG9XenBWZ21CQ1JVVFZ0cGpnS2daY1c3dHdGTjc4SkNRSk1BVkxHdkhvVHBuVjRXZHNTUDVtcUZkTURQTQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 3,
+      "title": "Amazon Blinks on AI Shopping: Talks With OpenAI and Meta Could Reopen Its Store to Bots - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMi01cGRsZXFrczJ3REpZWjM5Q2dJU0xyYUFIUm00bnVCSnBPbDZjalFXQ2FyVVRBel82UjVlRC1VX3FZenJVazh5ZWRpeEZjdGRKYlJnS29ZTkptVXF4M0RsbkpuRkZEYzA1Wm1DamF3WEJkSDNTU056SUZYa0g3ekh0eWRMeGc1UDdv?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 4,
+      "title": "Amazon Is Discussing AI Shopping Deals With Meta and OpenAI - https://www.thekeyword.co/",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZT3ZXT1E4N243OVY5NjR3YThPVDlySmhpcDBUV1hUV3ZxXzZXcjBnNTFXaXcxVEp0SVdoNVlRVUxHSEE3aHhqM3pZTFJFN241SlloTU9TSURBTGx1NXQwVDBxRTJKRzRKVXRjblZ3?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 5,
+      "title": "Amazon said to be eyeing Meta, OpenAI for AI shopping assistants - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODJSMkl3RUtNeTZQQ251VnZ5V1JNWG1WSWJHd2FtdU5MMWhrMElVMDEtZHRfLUhnTEpDZEJUU0VxTnkwVEZNVllyRmxWM0pOSjVtMElma3ctcDJDVWxFNEZwYkVhMWlFWVBWME1temx5LXpSaUlsRDNycWR0NUNDZnNkTXI1bGkwZjVHQlpGbw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 6,
+      "title": "Amazon said to be eyeing Meta, OpenAI for AI shopping assistants - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkRmVUhLZHhINnlBYkROZUdpYUxtLUM3V2h6YnlpTjUxRHd1Sl82T0xBN3d1azJkNnUxUG51QWdqSXU0Tm9Fb1NXZVBNTTB5aGtDb3ZHUUwzTUVyczhZRmVmYl9HbE5BQ0ctb0dPSmVQb0VvTFlzWHdvYjFWUmIwVTVINUFWMmNsRWs5QnRCR0xvNlFvaWF4LUhURVZCdkhCQWNzdEd2RlVQZlByN1hnUHJ3dGxYMXgwUVVLTnFZaEQ1QzZM?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 7,
+      "title": "Danielle Perszyk: Why 'AI slop' always looks the same, according to a former Amazon lab scientist - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTndJVmo2aUg0VExEdmpkVGVHSTJBcG5MY0pkRndlRkVKNG5qZWF2V0pMX0JQMm9KU3dJSGZFUkg2eWZDZFluakRhT2NYemQ5ckVpTzJnakdtVFJxU2VUd21mcUI0OWlRZkdhY3RpX3BJSkhQWTBzU0FuNGZoVk9ndmJzNnp3d1lPUkJyOWxOZEJLcnM2?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 8,
+      "title": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NY0pMcHl5eFhMWmlTYXlwcmduakNJa0M0ZXVQMnFDc2VmZ3ZiS21FekQ2NG9jMUtvMEhjcURaYXpnQWxBVGNiaEJicVJBN2gtYXZlQk9uRFhYMkdIUXU1Vk9abHNEcUl1QWNncmoxb2lNTWhPVGN0dzNUc2ZMUQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 9,
+      "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 10,
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "Wired AI"
+    },
+    {
+      "id": 11,
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired AI"
+    },
+    {
+      "id": 12,
+      "title": "Wireless Connectivity for Physical AI Part One: What happens when a warehouse robot loses Wi-Fi? - Wi-Fi NOW Global",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2FsS3M4ZEROclRQUkF5Tl92QVlMdUQ2SjF0NWRYSGNqclYtZUFsTWotSmRUaDJjaFY0QnRlbW5lbE5VX2VMVHFrMzRSTk00NlBxZ1BsX2ZBY1RCTS14NGJjTkNrWWg5WUs1TDQ0bFY2ZDRHeVJ6WXlxU1REZTAxM09Ma08wNXJZbWR0c0MzLW85S0Y4cERER1BVc0tNazNWU2dhVHJZLU5IVVo5Nk5QVkZCWUNpWlNjVG1sZnZ5NWdhVE5paVN2cHh5MA?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 13,
+      "title": "Key facts: Meta spends $100M+ on AI news; Amazon tie-up reportedly discussed; Barron’s pick - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnFhTGJtYi1fblp4Wkh5d0R0WGUyRWpVMjhWYWwwMGJPX1FyS2p5ejROelJTVGVFZEpBZUZ3dFRYTkI2Ynd5dG9MaHV3VGtjVHpWMVNHbnFMX2gxRW8tLTNGd3ozYW1RY1g3RUFHYTdBMjlvQkEyeGJFazg3YzFBOGt2VWQwWmFYbDBQMDRnNFBXMVM2VnQtaE5EMDVuOW4zay1PRjg0NVhsNjVwUTFNUzlYV3N1aEM0Rmk2XzNJVEpMN3ZRNE50NUt1YXZCU1dhOTg0cHd3RU93S0ZpbGVOQmp3?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 14,
+      "title": "Amazon Showed Off A Reasoning Robot For Warehouse Work. The Evidence Is Still Amazon’s Own - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV2NOM0EyblRDUmR6RF94bWxQR28zUWd2dzgwcVItdWZyVDZFV20tRWM2dFFaREFNRncwM0R1ZW1XdC01VHRIVGlkUEdsc0dncEU5S280OG1BQ1NxSmZRcVNiMXZnLVB0MjFmMkFPeE1VRU1ta0tzdV9DMHl1ZGdUME1SMk1Qbms0Yi1PVDRqaDlkbTFPbGotQVY4SC1CMWVmbWRNS1Z6LWpYZlBYRHVQRDBCS0wzZ29YODlRcGswNVdSUTZyT0FBY0FXemdGTXNLM1VMS1JFSmhYUQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 15,
+      "title": "Amazon weighs opening its store to OpenAI and Meta AI agents - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0VuYUc0UW5SenBZRXUxQnhCeEJGR3A1TVFVeG9aYWF5cVo3Nm1PcFY1cEt4QW05V0NmSHY3c2U2RGo5VGp5VVBKdF9wN0M1TTJONTFNdEdvbTVFeERvSVJxMkdxTXFUb19icHhRNXEydWU5SUw0SDJBMUpZQ1Y5QS14VnJFOXNhWXo2bmtGYlduSmhBMFBLUVVR?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 16,
+      "title": "Mexico seeks bigger share of AI hardware supply chain - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1JVTGo1S0tWVEpjQ2ZZdEZkQjhQMllZWWNSemtJN0NYbGpDMTF1bzdESndVRkNZeTM3ckdUaXVUOVlLZnBMbXZJM25hazluLVVRSlNLNnM5T1dwX1AwWHpUYnNRYW1VLUQ0ZUJONXpwSUZ2cU1KNlVjNEV1LWF4ejNweUZ0ZUpVVExFTHJn?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 17,
+      "title": "Pallet Conveyors Market Demand to Advance by 2035 as Warehouse Automation Expands - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3JtTU04WDlySUVUSzlkV2xNMzhSRU4zUENXdzFvbk1kcFRYMXB2N1ZrT3IyYzMycldFUkhLYmZKdmpYY1NRNURIUl9aQkc3c1NzN00yRjJQN2cwU09xNjRjSDM2dTR6cGpIcG5tR1Y3WUc2Wk9PR0d2cjJEYWx3SFRNcGJrZTkyc1M4LXVhZkVrX3NtYmszeFF6U2hKNWRXcXY4VFFKc0M2VmtFUmVsMQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 18,
+      "title": "Leawood neighbors may hear Amazon drones even if they can’t order, city says - KCTV",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTG8zTDFtbnlQRS1lYmpaa0t4NkJjMkpsLUstQ0YwOXBmajRFVnJDRW13VlZFbHJuQktTUDBXOWl6dHZkTU5FOFl3MTFQU1VTUXhBRkZBdUM4Z0tUTTl3LVBhRkpNcjhxM3J1VXNzM1VYVFg5VzNRTXlubG1LQzNoX1ZBdVc0U25RWFd2eGc2NlhpMDV0MEVkem1odjJmSXBRZEtqMERuc19jWlVN0gHAAUFVX3lxTE5Ib0hUcUVaX2gzZ0FXMlJ5T2MwckhSeUtFdzNrT005cHR4d0ktZnE2N0RRQjFFZ1ZyTGd2VEIzMDdQYkltM3dNXzl2dl9BaGFMZjNKU3VuejNmN0d5ZDZWQTFlZW1xbVhnc1AtWDhnQ1NzQjdKOU1vQ0dGdVloVlkwSXhfWFd2elJ5RmplS1pIbmhadF9WZ3lmVW15YXZOcjVWMkR5MjZ2VzhKTm05TDJzd2EwOVJRU1JveS1ka2xnMw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 19,
+      "title": "AI supply chain - LAist",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUkFNR0tXZ25xNy1NVEZyNC1NNFNPak5lWUtZLThPUkJMbVZhbFBTYjM1a2pDLWJQQlNmbVFxLWRrQTB1SDViUDJfYlZTTHB5SzZEaXMyTFVuWHYzOVIzWnk1amUzclFIbERJMW1mQk9XaS1ZV082TjQwcmVKcHpBQkVJbGNZdXM5Xzd5LTBWcU5qMXpNUV96Tjhvc056V2Rlak5jVzRrYWxWMFhmT2lTN00taUNhaWlq?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 20,
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 21,
+      "title": "MassRobotics and Chewy launch CHAMP Challenge seeking innovative warehouse automation - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRFpsM1VRZjgtVDZzU2taZnVEWm1CeS1ZMmtMai1zazBTUjgyaE9KaS0xY2Zfak1OdWdnaEZNWFV4RlQ3a2lxMHlqTGZtVy1DeUpmSFdQbF9yeUQ3SVRtaC10UnBmeG5hVzdnb2trX3kzYjNxb0dmNVhBcVRnblE0ZWVETEVHNmw2SWh5OXFhTFUyYTBTVDlSOQ?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 22,
+      "title": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy” - Digital Trends",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmppeGhRUWZRUV9zQ2JjdzEyWmd6cXZCWTZrRXdHQU90MnRWZFNENUhDUGxGUGdHUkduYm1sVHV5RTY3WWNEVGdnQkc3aGtsRUk5bkloaUYwZ09jN0xUeVg5cklUa0xvOUpPdmVtejIzSWtBc2JBZjJMRnJXLTVPTXZjZVpKUEhkeGRSMnUta0o2QU5oOEhj?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 23,
+      "title": "ASUS’s 250Hz 34″ gaming monitor with Gaming AI is worth a look with this Amazon deal - PC Guide",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0ItbkVxdFJEbHNxTEtnQUY2WmFuOUdhcXBBRVBWdi1KVm1scmx4cUpyeE5rZlhKTWhDbUc1VFNkQmdNeEVJUkZwMjEtX3pSZ0dVSEhRTktDUGVZT2lRSzZMVGNic09fRGxBZ0k3emZXR0hka2hMOVFKVkpZSTlIQ0N5eksxTVN1bnNwM2gtSUp6OWtqR1JYWWFKRVhBcTR5VTd6X1BKaG5DS3BEdk9vTDRvQQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 24,
+      "title": "Amazon reportedly in talks to let OpenAI and Meta AI agents shop its store - Arageek",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX21rdi12YkVsYVBqa2xSUmp3VUFKcWNMSDlEQ0hVa0tCN0tDbkRkeUc2LVZ4ckF3aUk4N1pfajFzd3hNOWRtUzNldzJUTVY0UXhxcDdPN1lrVGdpVEF5X254bXFjaXdsZEJjOHk4eTdLa0NWMDRXSHBCUi1uSVZRclp0WHR0cnp4ZWM3MWlkWm90bFNzR0xtMFBSRnFXc0VFaGdF?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 25,
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub"
+    },
+    {
+      "id": 26,
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub"
+    },
+    {
+      "id": 27,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    },
+    {
+      "id": 28,
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub"
+    },
+    {
+      "id": 29,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub"
+    },
+    {
+      "id": 30,
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "GitHub"
+    },
+    {
+      "id": 31,
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "GitHub"
+    },
+    {
+      "id": 32,
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub"
+    },
+    {
+      "id": 33,
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News"
+    },
+    {
+      "id": 34,
+      "title": "Grug and Friends Get Rich",
+      "url": "https://xquant.substack.com/p/grug-and-friends-get-rich",
+      "source": "Hacker News"
+    },
+    {
+      "id": 35,
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "source": "Hacker News"
+    },
+    {
+      "id": 36,
+      "title": "AMD Zen 1-4 CPUs to get performance boost after 67 lines of Linux code deleted",
+      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "source": "Hacker News"
+    },
+    {
+      "id": 37,
+      "title": "Ask HN: Why do online retailers block AI access?",
+      "url": "https://news.ycombinator.com/item?id=51061446",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "What are the disadvantages of LLMs or AI? Why so few people are talking them?",
+      "url": "https://news.ycombinator.com/item?id=51057847",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight",
+      "url": "https://github.com/sim-museum/serious-games-week",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "Show HN: The story of Christmas, rendered with Three.js in your browser (2 MB)",
+      "url": "https://rejoy.games/stories/the-birth-of-jesus",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "Get off Substack. Change your mind",
+      "url": "https://ajaychavda.com/blog/get-off-substack-change-your-mind",
+      "source": "Hacker News"
+    },
+    {
+      "id": 42,
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+      "source": "Hacker News"
+    },
+    {
+      "id": 43,
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "source": "Hacker News"
+    },
+    {
+      "id": 44,
+      "title": "How Postgres Gets Developed",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 45,
+      "title": "Show HN: OpenCognition – Share tokens/compute to solve the hardest open problems",
+      "url": "https://opencognition.dev/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 46,
+      "title": "Show HN: Trying to replicate how engineers work with Decispher",
+      "url": "https://news.ycombinator.com/item?id=51060203",
+      "source": "Hacker News"
+    },
+    {
+      "id": 47,
+      "title": "Opus 5.6 beats GPT 6.3 Astra at Heroes 3",
+      "url": "https://heroesbench.com/opus-vs-astra",
+      "source": "Hacker News"
+    }
+  ]
+}
