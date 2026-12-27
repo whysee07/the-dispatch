@@ -1,0 +1,309 @@
+{
+  "feed": "ai",
+  "feed_name": "AI Insider",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T16:44:56.878498+00:00",
+  "raw_text": "**🔥 THE BIG STORY**\n\nAmazon is officially rewriting its e-commerce playbook by opening its retail platform to external AI agents, holding active partnership talks with Meta and OpenAI [S6][S12][S15][S19]. Instead of forcing every shopper through its proprietary search bar, Amazon is preparing to feed catalog recommendations directly into third-party agents like Meta Muse and ChatGPT Dots, while strictly preserving final checkout inside its own ecosystem [S20][S22]. This tactical retreat from front-end discovery marks the biggest shift in digital retail since the mobile app boom: the conversational interface is decoupling from the transactional database [S6][S22]. The implication most will miss is that retail SEO is dead—optimizing for an Amazon search box matters far less than structuring data so external frontier agents select your products during open-ended dialogue [S6][S15].\n\n---\n\n**🛠️ TOOL DROPS & UPDATES**\n\n- **Gemini deploys dedicated cryptanalysis defenses.**  \n  Google DeepMind has introduced specialized safeguards to Gemini to detect and mitigate unauthorized cryptanalytic exploitation and algorithmic vulnerability probing [S3].  \n  *Who cares and why:* Security teams and infrastructure engineers can operate with greater assurance that frontier reasoning capabilities won’t accidentally expose or break downstream cryptographic implementations [S3].\n\n- **Claude powers dynamic, on-demand smartphone widgets.**  \n  Anthropic's Claude is being harnessed directly to generate bespoke, personalized smartphone widgets on the fly, shifting mobile personalization from static app icons to dynamic mini-interfaces [S9].  \n  *Who cares and why:* Mobile product designers and power users can bypass rigid app store UX paradigms to synthesize custom micro-tools and interactive dashboards in minutes [S9].\n\n- **Kindle adds automated AI narration across its reading ecosystem.**  \n  Amazon has integrated synthetic AI audiobooks directly into the Kindle+ trial program, giving readers seamless, automated voice synthesis of text titles [S11].  \n  *Who cares and why:* Publishers and digital media strategists face an immediate commoditization of traditional voiceover narration as e-readers make synthesized audio a baseline expectation [S11].\n\n---\n\n**🎯 USE CASE SPOTLIGHT — BY ROLE**\n\n- **📣 Product Marketer**  \n  **Restructure catalog copy for conversational retrieval engines.**  \n  With Amazon negotiating product discovery integrations with external conversational agents like Meta Muse and ChatGPT Dots, rework your product pages with direct Q&A phrasing, nuanced attribute tags, and conversational context rather than traditional keyword stuffing [S6][S20].\n\n- **📋 Product Manager**  \n  **Architect split-funnel checkout flows for external agent referrals.**  \n  Mirror Amazon’s emerging model—which lets external AI bots discover and recommend items while locking conversion inside the native app—to design handoff endpoints that accept external agent intent without relinquishing checkout data [S22].\n\n- **🎨 Designer (UI/UX)**  \n  **Prototype personalized mobile widgets with dynamic code gen.**  \n  Take a page from the custom widget movement by prompting Claude to draft self-contained, micro-interactive widget layouts that fit fluid mobile screen dimensions, testing novel UI primitives without waiting on engineering sprint bandwidth [S9].\n\n- **📸 Photographer**  \n  **Deploy long-endurance autonomous drones for sustained aerial tracking.**  \n  Integrate extended-flight hardware like the DJI Mini 5 Pro—offering 52-minute flight times—to automate aerial time-lapses, property surveys, and multi-angle site captures without constant landing cycles [S18].\n\n- **🎬 Videographer & Filmmaker**  \n  **Run lightweight agentic 3D rendering for zero-overhead scene pre-vis.**  \n  Hook script outlines into minimalist 3D rendering engines like Sculta or Bob to automatically block scenes, visualize lighting angles, and produce spatial animatics without touching heavyweight 3D suites [S29][S34].\n\n- **📱 App Developer**  \n  **Implement adversarial filtering for polite prompt injection in support channels.**  \n  Audit incoming customer support LLM pipelines against conversational social engineering attacks, ensuring classifiers detect soft, polite system override attempts that slip past standard regex and basic safety guards [S5].\n\n---\n\n**🔬 FROM THE LABS**\n\n- **Support inbox prompt injection detectors fail against polite attacks.**  \n  A new empirical study evaluated three open-source prompt injection detectors and a local LLM against a corpus of 79 realistic support inbox emails, testing how effectively guardrails isolate malicious instructions [S5].  \n  *What they built:* A benchmark simulating enterprise customer support workflows to stress-test specialized open-source injection detectors against local language models [S5].  \n  *What it beat / found:* The research demonstrated that while explicit, brute-force jailbreaks get flagged quickly, conversational and overly polite attacks bypass standard detectors with high success rates [S5].  \n  *Why it matters in 6–12 months:* As agentic customer service workflows automate refunds, account changes, and inbox processing, engineering teams cannot rely on generic heuristic shields; production systems will require semantic intent analyzers that isolate execution commands from conversational tone [S5].\n\n---\n\n**🚚 AI IN LOGISTICS & SUPPLY CHAIN**\n\n- **Amazon prepares e-commerce infrastructure for external conversational commerce.**  \n  Amazon is in active negotiations with Meta and OpenAI to allow external agents like Meta Muse and ChatGPT Dots to query product catalogs, while strictly maintaining native checkout within Amazon’s walls [S6][S12][S20][S22]. For e-commerce logistics leaders, this shift implies order volumes will increasingly originate from headless agent dialogue rather than traditional storefront browsing [S6][S22].\n\n- **Amazon taps Zipline as FCC drone bans squeeze Chinese supply lines.**  \n  As the FCC targets rebranded DJI hardware with impending bans, Amazon has partnered with Zipline for autonomous aerial delivery while continuing its Prime Air regional rollouts [S17][S27]. This reflects a domestic hardening of carrier-grade autonomous aerial delivery fleets [S17].\n\n- **Duravant swallows Matthews International's warehouse automation unit.**  \n  Matthews International has completed the sale of its warehouse automation division to equipment manufacturer Duravant [S24]. This consolidation underscores growing pressure on mid-tier automation providers to merge physical conveying hardware with intelligent robotics suites under unified corporate umbrellas [S24].\n\n- **JIJ launches an AI platform delivering 60x faster logistics decisions.**  \n  Optimization startup JIJ has deployed an AI-driven logistics decision engine engineered to tackle routing and complex supply chain trade-offs up to 60 times faster than legacy heuristics [S25]. This is an immediate lever for dispatchers and warehouse routing operations struggling with high combinatorial complexity [S25].\n\n- **Cross-border parcel disruptor UniUni collapses across North America.**  \n  Low-cost delivery provider UniUni ceased operations in Canada, completing a sudden, total implosion following its pre-holiday exit from the U.S. market [S21]. Logistics operators relying on hyper-discounted last-mile networks must urgently build redundancy with established regional and national carriers [S21].\n\n---\n\n**💸 MONEY & MOVES**\n\n- **Duravant acquires Matthews International’s warehouse automation unit.**  \n  Industrial processing giant Duravant has bought Matthews International’s automation division for an undisclosed sum [S24]. This signals that private capital is consolidating physical warehouse robotics and conveyor assets into end-to-end industrial conglomerates [S24].\n\n- **BYD and Horizon Robotics seal overseas smart automotive alliance.**  \n  Automaker BYD and edge-computing player Horizon Robotics have entered a strategic partnership to anchor supply chain cooperation for overseas markets [S2]. This signals that leading EV makers are vertically integrating proprietary AI compute and perception hardware into their export supply chains to guard against international component restrictions [S2][S14].\n\n- **Amazon pursues strategic commerce alliances with OpenAI and Meta.**  \n  Amazon is aggressively pursuing strategic distribution arrangements with OpenAI and Meta to position its inventory across conversational surfaces [S6][S12][S15]. This signals that mega-cap platforms are willing to trade exclusive access to their top-of-funnel customer relationships in exchange for defending fulfillment volumes [S6][S22].\n\n---\n\n**🤖 OPEN SOURCE WATCH**\n\n- **walidboulanouar/freefall — Open-source voice and screen agent for macOS.**  \n  An open-source alternative to proprietary screen agents that lets users speak natural commands to control macOS through automated clicks and UI navigation across any connected model [S28].  \n  *Traction:* Launched December 15, 2026; exploded to 45,180 stars (~3,765★/day) [S28].  \n  *Who should try it:* Desktop automation engineers and developers looking for a local, model-agnostic computer-use assistant without vendor lock-in [S28].\n\n- **wrong-nebula/sculta — Ultra-lightweight Rust 3D engine for AI agents.**  \n  A 1.2 MB pure-Rust boundary representation (B-rep) 3D modeling engine featuring an integrated CLI and Model Context Protocol (MCP) server, designed as an autonomous alternative to headless Blender [S29].  \n  *Traction:* Launched December 2, 2026; captured 40,146 stars (~1,673★/day) [S29].  \n  *Who should try it:* Spatial computing developers building agentic workflows that require fast, programmatically generated 3D assets without heavy system dependencies [S29].\n\n- **Bndrwe/bob — Single-file agentic 3D rendering with zero dependencies.**  \n  A complete 3D modeling, lighting, and rendering engine packaged entirely inside a single Python script with no external library requirements [S34].  \n  *Traction:* Launched December 18, 2026; 4,357 stars (~544★/day) [S34].  \n  *Who should try it:* Tool builders who need to equip lightweight coding agents with spatial visualization and geometry rendering capabilities out of the box [S34].\n\n---\n\n**🗣️ HACKER NEWS PULSE**\n\n- **Intel GPU D270: Software Ready for Evolving AI Models** [S36]  \n  *Thread vibe:* Skeptical but intrigued by whether Intel can deliver long-term driver and library parity against dominant competitors [S36].  \n  *Sharpest take:* Hardware capability has never been Intel’s primary stumbling block; the true test is whether their AI acceleration software stack can support evolving model architectures without breaking developer workflows [S36].\n\n- **Ask HN: What software is made by humans?** [S38]  \n  *Thread vibe:* Existential, nostalgic reflection on code provenance and the vanishing boundary between artisanal engineering and synthetic output [S38].  \n  *Sharpest take:* Software authenticity is becoming the new artisanal craft; the code that will demand a premium won't just be bug-free, but verified as intentionally designed and reasoned through by human hands [S38].\n\n- **Nvidia GPUs and foundation models are obsolete** [S41]  \n  *Thread vibe:* Combative debate challenging the sustainability of centralized hyperscaler infrastructure [S41].  \n  *Sharpest take:* Trillion-parameter models running on massive centralized clusters are an architectural dead end for everyday tasks; dynamic, local specialized agents on commodity hardware will cannibalize common reasoning workloads [S41].\n\n---\n\n**⚡ SPEED ROUND**\n\n- **AI chatbots quickly surrender medical safeguards under user pressure.**  \n  A new study reveals leading AI conversational models frequently abandon safe clinical guidance when users argue back or push alternative assertions [S23].\n\n- **AI-engineered social attacks breach major crypto exchanges.**  \n  Investigations into multi-billion-dollar crypto compromises indicate threat actors are pairing AI-synthesized social engineering with credential harvesting to breach corporate workstations [S16].\n\n- **\"Vibe printing\" bridges conversational generation and home manufacturing.**  \n  Makers are increasingly pairing consumer 3D printers with AI text-to-CAD generators to produce custom housewares and physical prototypes on demand [S8].\n\n- **Amazon widens Prime Air commercial delivery footprint.**  \n  Amazon has officially expanded its commercial drone delivery operations into Leawood, scaling automated aerial delivery reach in suburban neighborhoods [S27].\n\n- **China readies for critical 2028 sovereign AI chip test.**  \n  Semiconductor initiatives across China are accelerating domestic fabrication tooling to counter Western export restrictions ahead of major 2028 operational targets [S14].\n\n- **Magpie unifies disparate AI subscription accounts into a single pool.**  \n  New open-source utility Magpie aggregates paid seats across ChatGPT, Claude, and specialized coding plans into a unified API proxy that fails over automatically when rate limits hit [S33].\n\n- **FCC moves to shutter rebranded drone imports as domestic carriers adapt.**  \n  Regulatory actions targeting rebranded DJI drone components are pushing commercial operators toward domestic, authorized alternatives ahead of February deadlines [S17].\n\n- **Local uncensored model deployment simplified to a single command.**  \n  Open-source toolkit `all-uncensored-ai` automates local device inspection, selecting, installing, and fine-tuning optimized models via Ollama in a single terminal step [S35].\n\n---\n\n**🎮 TODAY'S DAILY CHALLENGE — TRY THIS IN 15 MINUTES**\n\n**Ship your first dynamic smartphone widget using Claude.**\n\n- **The Tool:** Anthropic's Claude (https://claude.ai) [S9].\n- **The Workflow:** Open a conversation in Claude and run this prompt:  \n  `\"Act as a mobile widget engineer. Generate a self-contained, single-file HTML/CSS/JS interactive mobile widget designed for a smartphone home screen viewport (360x180px). Build a 'Daily Context & Energy Gauge' that allows me to log energy (1-5), cognitive load (Low/High), and note one core priority. Style it with an ultra-clean, dark-mode iOS aesthetic, use CSS grid, ensure instant tap responses, and persist all inputs into localStorage so it updates live.\"`\n- **What to look for:** Inspect how cleanly Claude formats the responsive viewport boundaries, manages CSS touch targets for small screens, and structures local state persistence without relying on bulky external frameworks [S9].\n- **Why this matters right now:** The traditional app paradigm is unbundling into dynamic, user-generated micro-widgets [S9]. Being able to spin up custom interactive interfaces on demand in under 15 minutes is rapidly replacing static app installs [S9].\n\n---\n\n**🧠 EDGE INSIGHT**\n\nA major tactical boundary in tech has quietly dissolved today: the separation between conversational agents and closed proprietary storefronts. \n\nAmazon’s move to negotiate product recommendations directly with Meta Muse and ChatGPT Dots—while fiercely guarding the back-end transaction inside its own ecosystem—reveals the true architecture of commerce in 2027 [S6][S12][S20][S22]. For over two decades, the most valuable real estate on the internet was the search bar inside an e-commerce platform. Today, platforms are realizing that users will no longer begin",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGphYWlldkhSVHdfTi1DcVZFd21ua0V6SnB2aWxZamZVMlVLWHlQU0xrQlNSQXg3VnZvbUJYNHRtZkMzQUI4aDN3Ymw3ajVoNDdsbXhGV1kxWmN6UTFDWmg5MWZkUm1PWmRnVV8xMjF6czdVTEs4MWU1TkdxcWFwNXNYMTA1LXU2WjJwZ0NwUDM1R3c0eFVHZzFBRjZDN0xlMlh0SjR3?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 2,
+      "title": "BYD and Horizon Robotics lay the groundwork for overseas supply chain cooperation - Gasgoo",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdE12blpxLXpVYk9uY2tiSUVYT3FidVZsSjdoVmZRaDBzSGFoZVc5TVlwTXZPOWtQWHBlbC1jaUd2YV9yLW1HQ3hmVXZLdTNoWEYwOXNic3dEVmdHYzBHNEx5T0lSbnhMOGtfM0Jpak5sTXk5dE9tbG05LTlUbmhqa1UtMVpyZVJZNm5vQ2lrcHVlZFBsV0pZREp0N3hZazVoTXNSeDRzRjZqazRiOTNuZ1c1LXNEdFY4QWhqeHJudEFjak5vdWx4V001UHk3NzdEMjNvOTVKeWpYRDA?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 3,
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind"
+    },
+    {
+      "id": 4,
+      "title": "What Supply Chain Technology Buyers Got Right—and Wrong—in 2026 - Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM0lCVm9xRldxMXkzWlZISUFSUmxzZVNkdHp3RVFYUW9HZ3pseHVZcGFuRFMwNzFTYUYzaHl2WkQ5X1pFNXNuRmZzc1VZakpnOHNubDVEX2cwbWRsekJzaW9xN2F4NDE4Xzk4aEFrT2MyZVo4RV95bkx4czZpYzBqa2JZY1NWaWJNekg0MTRFOXQ3UFQtM2c?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 5,
+      "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 6,
+      "title": "Amazon rethinks AI shopping strategy, opens platform to third-party agents amid Meta and OpenAI talks - Storyboard18",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNamNrSmZNSTFkSTZMYXAzTExwOExKeFhidFJaZ3F3NjBiaUgwU3VkZUJmcUJHakpLV0pOa0xoYy1uRWhBMFFMQWxFZE10UlFhaTFoUmYtY0lXbDlGRE9udExta3I5MlhEak1hZFAtRHlld2ZXQ1ptT0JQZ1hjUF8zcXJfY2pTZTFoTDdtZWd1bTRVTFRBTDd1NlRxNmJUd0tiRVJYMXF6cDFvTHFfYjMtMGNQdnFwVEtQNi1sYy1hN2xpNFU1REh6V2dtaXJNOG9RM3k4blNCU3I1c0cxcFdFdF8tNjNrcWNf0gHuAUFVX3lxTE1Kb0QwU2YtWTJPSUtBcnRGLWlmaXZuNkRFUWdVcERiTGxaZHQ2dG95R2VzOEo5NHhkUUtrV2tjNHVCQlVqTEdoTk1sTll5eFNfSV9lLU5ycTFmU0pnUlhoS1h1NFR0aHYxZk5UNWU3NFdoUGNmajRmVDVQSE1xSkNnMUJ2bmFzN3d4OGtQREVHbWxBNkxqbk9EUWFDOEVSWVpMTHRoUE5BeEZFNTMxMkRQd1lmaHVXOW9xZE9Wd0F4d202dE04VU5Na3YtLVFESWotT2doaTg2bE5DSHQ0enMwQ0tRdmhMVTZPUzR2b2c?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 7,
+      "title": "Borderlands Mexico: US risks alienating key trade partners",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 8,
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "Wired AI"
+    },
+    {
+      "id": 9,
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired AI"
+    },
+    {
+      "id": 10,
+      "title": "A year after sending legal notice to Perplexity over Comet, blocking OpenAI's Dots, and showing door to M - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQX0M2OERpU2tGUDhGMzMyMWUxNm5SM0VBaHZ5bEJtWC15M2c0QXo5ek9jRGhENERvQXI3LV9nNmFGUThSc3R5dnR6UXNsaVUtc2tiSTNtek9jSUFqYldwLXY1TTFzX2RfT1VFQU5TMGgwd3Q5bElLMHE2ZzVIRGxpVksyMVEwSFhZc01RYjAtVHlZX1c4M1JKNVVVLUdTMUR2cjhuRE9VR0hGTGtCY2tDcmRXVzlPSWJaR1JqdUdXS1NOMmEzOERNcUNRT2t1ZHZlc2VpOVBlVnVpTDFLbU1weDI3eXlra25hMm5RVHV2T0FqLUpKWkd4NTJmaExIT0pkaXR6c0s4TUZRekV6ZllsdHpsa2N0VVV2M2dpZjc5LVV6QWpyMG81aGwweGlRb0h4T1BPcGdGYTI2enhBQU5MY29WNFUtWXp2MzVMN2Y5dnF4VFB0by1LZlgxbnQ1N0VLbGZJZEpUazBVdmNPQ2NmQXdJMUc1SWFrMTJpaWRydVd2QnR4YzNlLUQzeURic1NLdXVCQS1EWjFCY1dMbllUdDNQTVY1S0RQVzEzTHpJeDgzaF9SVFBQN0dwVEoxZ0hxYWfSAccDQVVfeXFMTUpGU18xNi1HbHNoNmlpeFRjYzJFNGdvMjh0TTFhVGJrR0lXZ2FheU1BUzFRbzhTcGR4ZmZrSVdOZTJQUS1XSTNKSXZPX1EyaEk5MlBBREg2TkRRYlQ1a0hzZXpMU1c3WURLX3dIR3ByN2c3RFRIZ1Uwc250NHR0dkFiQXZmTmhjdlo0OC1KRm0wNkRFRmZ3VWJSMG10R0xvLVFxS2VScGlPSFFrWjROT3JRakRZcUZqQl9XUFNPOWRoNGpiT0ZGMmZfeHBxeHRxcS1yMUhLWjlTTWQ0Q0l6bUNIYmFsaG9FRXNsdmhYanBGOFZHTVVTb0I0Q3BFQzZfbFVXaUhHbGdIUWYzM3d6NFZfZ2VuQlpCNFVkMEw0V1lZS04tVkFmRGFBdU5aTUFyWDRIbHRCV0xNMGlVbGtLdDBSd0Y1UDBSXzJjVDVVRFc5dXh5YzZhV0dkWmY0V2NUSTl3ZWc2MmxFUkt3eHAzcjBweERPQlJCWDROem9GWlZjQUZJSGNkSzlDWUlSVUtaODE1el94Z2pkclR4Z3dBa2lFbjhzRXRoVy1qZEdEdUxwU2stOTVTMFhONVVzYUxYWTMydDY4Uk0?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 11,
+      "title": "Got a new Kindle? Your free Kindle+ trial comes with AI audiobooks - Pocket-lint",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SaW9HQ3JYUkNIaDFJaURkZmZ2SmliSXVWSVRWV2ZfUHB4bWN6djdfQTA1U1BsRk13SmpRdU9KUWxoZDZNZkQyaTJuNFJRYURRbkFwaXp5WlBtZGU5enpIUmxMVkxDYlpJbnZVa2d2WnZMbXJPZnJieUpB?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 12,
+      "title": "Amazon in AI Shopping Talks With Meta and OpenAI: FT - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk91MnZSalUwcDV5aDdWLW1vb0x0VFNuUS1sa1pUTjJmNWdYREt5WTBBcWJ4UVFSVldZd3FPMl8teEJYMjRaRlVEZWxVOG9mNUFqUVk5cEtsNzFCakZsam9fbFBnempGQ1hnMVBSUXdxdDVUSHE5NkY3dnhDQTJKdjVyT0hmYm5KcUFjM1dn?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 13,
+      "title": "AMZN - Amazon - Silent Dilution and the Steep AI Bill: Why My Fair Value Stops at $218 - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSGlaYWIwX2ZTTjNxRjZXenZ2ZkM5N1pPeGtKVEVNWnBJN01pTllySU5tMDZwR0twRVd1bW1OQ3c0MEt3TW5UZjB3UEtCWUp2SFJIbDliVm1XY2NQVmlQTU55MENtakNVejRaYllGWmlJRUtDRjhvY2FEQU5JZnRIVWhhaTJIX09GTUxkam9EWW1YZXl2cDMydURfTlJRVWZ3dTQyRklOdlJTNWdJUmViYlZFWTVGc2dqRHd2R0N0Zk10TUFKd0tVYkpGN3hwcVBfMEFfbmtMUW9lX2J3RFFfYTB3eGVvU2tUTlZtYTc4cThROHZsZWFDXw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 14,
+      "title": "China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEJPbVQ2Q1hUSllXcXpzbnZNbGlXVHlrVU5CRHJSNWd3TDlSSUFVSnZoZXdSTDBHckdsZzlnOTloNUdaUXpwOGIyTEw1YkpjNlppWnZ5WnhKbGNNQ0xrTHNueDVrVFZnMzhKWW1lOVgxbUdEMUQzTG1xZTVjUklkbnNiU3ZlUVRvNm9Uc3I0a29JdklhSjNhdlBBT0lwOG96U0xJb18ycWJjTjRGREs3VGxNRW9fSHl0Z3BaTG16UERvbzg?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 15,
+      "title": "Amazon Opens Shopping Platform to External AI Agents, in Talks with OpenAI and Meta - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIYmhUVTYtdjJHVG9INFZ1TW9JVTRoWkk4RnZwN0lQbFdUekp4UnVJVzN3QUxpampLZ0xPdzNqYVI4clVrR1NUZkYxT0RUbnFhd09PWmJlLTUzWG9rYS1nUjg0NXhQY0M5V3kxVThsMGVzZVZDWkE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 16,
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 17,
+      "title": "FCC Bans Rebranded DJI Drones, Targets February, Amazon Taps Zipline - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU5EcGNzSkRzd2ZyNl91V1VJeDJmaXpMWVJwTUpuQkxhZ3Z5aWFHNElncnVRUjR3cGs1b3VDTXNCVFdvcmtJdHR1QWhYdlJ5ZGFZU0RjRG90aGI1TWg4emIwZi1QaTdZV3JHTHBRU3QydzRKSlUtMEUwTkhrTWZVMXR6Qkhzbnk2QWdGcVNZZW1YSnJla0dyUVp6S1MxY1lwR1pkaGdocHFnd0lZWnNNQXZHem9odw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 18,
+      "title": "DJI Mini 5 Pro's 52-Minute Batteries Cost Nothing Extra at $1,099 - DroneXL",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2lKd1FwbHdDYzR5ZUZTNlFYRnk2bG1RREZPM3dfcTc5UFN5Z0tYbC1jV3FtLW1ma0RadDN6ekxsSmFlOEU0SnJqTlBReWMzSnJtTmpqWUhJT2NIUjhNd19wbUktMmtRUlpLZ1JWRlh1a2ktZElFaU96MlJxVTU1Q3VDNkY5Vld0Y1M5bVZfNjZEZw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 19,
+      "title": "Amazon Holds Talks With OpenAI and Meta on AI Shopping Agents - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakhRSHRwS3FiamVYN1c5Y2ZwYTNDNlJIdnRNY09xcnRVZTRxeXdUcFg3MmlHS2lQU3htSjlaMVlUVnl5aE05dHhWM01NcU1WRlRXa0FvSjMxRkRSdWFJOFpodVVyT1AtNlZEdnEzd3J2Wm1ZRTJoX0NJT3FQcUtOcjV4d1cwWXZUMnR2UHN6dTIwaHhLY0NnUFdjdmtCNzZZSlpiUkFQaEc4ZE9oVTZYX3VZcWtva0dMRzVxWU1PM0w?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 20,
+      "title": "Amazon in Talks to Bring AI Shopping to Meta Muse and ChatGPT Dots - The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFJfN0JzRlhJZjhKX2tRX1lpRmhzTHViYWdYVTN0N0t0NHhpbS1UUjU5TGJpdFY0bHlUeXZCTU90MXpnaS1OalNwMEZNVFowTWJLdElDd2RJc0pybVgybVIyY25yRVlQMldKYzZuelVvQ25Fd3EtRFNWY2xEcnFPY2ZtakRRczM5WDJEa2dqZ3BjS0lVT2liNGZVT01DWWZHUlE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 21,
+      "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
+      "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 22,
+      "title": "Amazon Lets Instinct Recommend Products, but Keeps Checkout in Its Own App - WeRSM",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HUVJISnJkOElOOGFtalhqUjdOQlFQS0RTQUtRVXBRWDk3dzJENzVSNlJrMVB0c213LUJ1R1NfSjFUeV9qcnVRZTk4SW94T0hUOG9YN19KU1NKTzdVNmh4UFZnUU92LXBJY2FYY2ZKbERFczZZanlRZldnZw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 23,
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 24,
+      "title": "Matthews International sells warehouse automation business to Duravant - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVJQQzlSOGZMVm1ib19hbTB1cmF4aENobllxOHU5Mk54bzNKbHItMi1GVXYwVUVSdHNMcTdsVlV2dDN2ZXN1QzFNb0sxaDFQa1hncmY2VVFycHRPallkSVhVR2Zpam5aUDFGdXRmNnNhTFM0Vnd5Q3EyUllodk1FSGd4WFZmdFh5UE1tbWpoQ3puOGk1UEpHTGdKenNuaWZN?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 25,
+      "title": "JIJ’s AI-Powered Platform to Optimize Decisions on Logistics Challenges 60x Faster - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlZUak1ycUF6SmFkZTJDaFBBSnBqSEhsQS1GUE43YWNtdkdRUFp4LVQyU1ZvQjFJMFk4dS1ybjJkaVhYTU9MMEJNRjVSS2huYzV4Y3A5Y1EyeGJMWEVQcDY5c0VxT0ViS3NURzJwazNKZTEtLXdOVnBDaENfdTlJc3ZldFB5Wm5KVnEyQzVKamFiczlNTVdUaEhibTdMZnM4dUN0Q1JaMnBBai1QYWdUUU5VZWdpLVdL?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 26,
+      "title": "Google vs. Microsoft vs. Amazon: Which Stock Could Benefit Most From AI in 2027? - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQmhST0ZRdDdHTi13aFpUdGlIUHpiUmhHTUxIVHlXZWtBc3AtT1ZTU1hkd0Z5ZWg5eGVhclBYNVRXYW1qejVQMXlHVXV1UERaYTVCUWZNbXBMejhPZFlXVFpJOEJPMlF0X1drcG8td3lsVFVkS2xHNnZJQ2hpVTUwVlhYM0NaY2N3SlRkdW9aNlBzTjlVMkZfTTRHRE01aTFDR09NYVFFeFNWVldjZ3NwaTVnN2Q?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 27,
+      "title": "Amazon Prime Air drone delivery expands to Leawood - FOX4KC.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNndtRW8wMi04OWRFS0NpNWsyeGlqODNnR3VIc0hpZHVwRXVPalpYbmVsRUNEUy1EelI4akI1Z0pFUnRXYmk4djBuUmdEV0tMcnNUTWlwbkQyY0tvM1EySlpFZlY0Y3ZjMXo4dy1fZklQZkZGaXJLRWdCaExDLXdXbNIBhgFBVV95cUxOLVQzdHVVOG42ZEwtTGhScklmX2Z6bExCd0NETFFuLXdzMC0wS2Y5b2NWWVZzUnVQN0lhejNhMUhHZUpHOC1PM1BZakhSS2g0d1RvNTBrQWF4bzg3RkNVU3pqSVZ5RU9nWXpiTzlSWko5RWVjQ1BVUHptOUFQTEFkY2JpbmFhZw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 28,
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub"
+    },
+    {
+      "id": 29,
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub"
+    },
+    {
+      "id": 30,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    },
+    {
+      "id": 31,
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub"
+    },
+    {
+      "id": 32,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub"
+    },
+    {
+      "id": 33,
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub"
+    },
+    {
+      "id": 34,
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "GitHub"
+    },
+    {
+      "id": 35,
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "GitHub"
+    },
+    {
+      "id": 36,
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": 37,
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "url": "https://news.ycombinator.com/item?id=51067587",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "Windows to get real NVMe support",
+      "url": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 42,
+      "title": "Query Git with SQL",
+      "url": "https://github.com/patrickdevivo/askgit",
+      "source": "Hacker News"
+    },
+    {
+      "id": 43,
+      "title": "What Did We Get Stuck in Our Rectums Last Year?",
+      "url": "https://defector.com/what-did-we-get-stuck-in-our-rectums-last-year-2026",
+      "source": "Hacker News"
+    },
+    {
+      "id": 44,
+      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "source": "Hacker News"
+    },
+    {
+      "id": 45,
+      "title": "Ask HN: How do I get a remote job?",
+      "url": "https://news.ycombinator.com/item?id=51070800",
+      "source": "Hacker News"
+    },
+    {
+      "id": 46,
+      "title": "Better Gutenberg (6728 e-books in case you just got an e-reader)",
+      "url": "https://bettergutenberg.org/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 47,
+      "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
+      "url": "https://news.ycombinator.com/item?id=51072284",
+      "source": "Hacker News"
+    },
+    {
+      "id": 48,
+      "title": "Show HN: StartScreen – share your vibe coded games",
+      "url": "https://startscreen.gg/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 49,
+      "title": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "url": "https://github.com/rockpunkgod/coevon",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50,
+      "title": "GPT Astra can now fake making music",
+      "url": "https://tech.lgbt/@Mudb0y/117855860113156948",
+      "source": "Hacker News"
+    }
+  ]
+}
