@@ -1,0 +1,303 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T17:31:22.449442+00:00",
+  "raw_text": "☕ THE LEAD\n**Anthropic’s silent device scanner is a masterclass in how to torch enterprise trust in ten seconds flat.**\nSecurity researchers caught Anthropic red-handed this week running an undisclosed \"Umber Finch\" module inside the Claude Desktop app that quietly performed 153 native system queries and generated 136 data fields on user hardware [S33]. Predictably, user backlash hit a fever pitch, forcing Anthropic to rip out the intrusive scanner and hastily update their support pages [S33]. For a brand trying to position itself as the civilized, safety-first alternative to the tech monoliths, treating customer laptops like a data piñata is a brutal self-inflicted wound. It’s a stark reminder that no amount of clean UI or clever positioning can survive a catastrophic lapse in transparency. The takeaway for anyone building software: secret background surveillance is a relic of spyware history, not modern product-led growth. If you have to hide what your tool is inspecting, your GTM strategy is already broken [S33].\n\n📣 QUICK HITS\n**Sweetgreen drafts pop culture royalty for a fresh menu push.**\nThe fast-casual chain is tapping musicians like Tinashe and designer Law Roach to front a new campaign focused on custom bowls, aiming squarely at younger demographics who treat fast casual like lifestyle signaling [S3]. Chief commercial officer Zipporah Allen is betting that heavy-hitting cultural curation will drive broader top-of-funnel brand awareness [S3].\n\n**PlayStation users discover they've been training Sony's AI models for months.**\nSony quietly updated its privacy policy back in September—notifying users only recently—to allow automatic harvesting of personal account data for machine learning development [S26]. It’s a textbook case of burying consent in legalese, alienating a gaming community that is already deeply sensitive to corporate data grabs.\n\n**Hinge leans hard into being the anti-AI dating app.**\nWhile the rest of the tech ecosystem races to slap an LLM onto everything, Hinge CEO Jackie Jantos is doubling down on low-tech human matching to court an increasingly AI-wary Gen Z [S47]. By keeping the app free and pushing back against algorithmic creep, Hinge is executing a brilliant differentiation strategy in a struggling category [S47].\n\n**Publisher monetization pivots from fighting AI to taxing it.**\nReflecting on the shifting media landscape, publishers spent the past year evolving from futile content-scraping lawsuits to actively selling ad placements to AI agents and monetizing search influence [S11]. The smartest digital media brands realized that if you can't beat the autonomous bots, you might as well serve them banner ads [S11].\n\n🎯 THE PMM DESK\n**Anthropic launches a native office suite directly inside the chatbot.**\nAnthropic just rolled out its own document and slide creation tools right alongside Claude, positioning the chatbot as a direct all-in-one workspace [S27]. The PMM challenge here is immense: shifting user mental models from \"chat interface\" to \"office productivity suite\" risks cluttering the brand narrative and inviting accusations of turning the workplace into automated slop [S27].\n\n**Hinge protects its growth by aggressively championing the free tier.**\nAmid a wider dating app slump, Hinge is keeping its free version front and center while deliberately rejecting hyper-automated AI features to build trust with younger users [S47]. The product marketing genius here is defining value by what the product *won't* do, turning restraint into a high-converting competitive moat against bloated rivals [S47].\n\n🧠 PMM 101\n**The concept:** Value-Based Restraint\nWhat it is: Value-based restraint is the strategic decision to explicitly omit trendy features, automation, or data collection because they violate your core audience's trust or comfort level. Instead of chasing feature parity, you position what your product leaves out as its primary competitive advantage.\nWhy it matters: When every competitor races to build the exact same hype-driven features, restraint creates instant differentiation and builds profound brand loyalty with skeptical buyers.\nSee it today: Hinge leaning into an anti-AI stance and protecting its free tier to capture a Gen Z market exhausted by algorithmic fatigue [S47].\nTry it: Audit your product roadmap this week and write down one industry-standard \"must-have\" feature that actually alienates your best persona—then draft a messaging angle around why you refuse to build it.\n\n🧩 PRODUCT CORNER\n**Catch reimagines the humble phone dialer for people who hate missed calls.**\nCo-founded by a Clicks alumnus, the new Catch app tracks your micro-pockets of downtime—like commutes or walks—to signal your live availability for phone calls to your inner circle [S25]. It’s a clever product decision that treats human scheduling friction as a UX problem worth solving with ambient presence rather than another notifications-heavy social feed [S25].\n\n🔧 TOOL DROP\n**Nuko** — AI-friendly browser-based motion design tool [S13]\nBest for: Designers and content marketers looking to spin up web animations without firing up heavy desktop software · Free tier: Trial [S13] · Honest take: Genuinely useful for quick web assets, provided you don't mind another browser tab eating your RAM [S13].\n\n⚡ SPEED ROUND\n🧱 AI experts predict that intelligence will get drastically cheaper to use while infrastructure becomes exponentially pricier to build in 2027 [S22].\n🎧 The Beats Powerbeats Pro 2 dropped to an all-time low of $169.99 at Best Buy as fitness resolution season kicks off [S1].\n📉 HubSpot research reveals that while AI-driven traffic accounts for just 0.5% of web sessions, those visitors convert into high-intent leads at triple the rate of organic search [S6].\n⌨️ Wooting is bringing back the full-size keyboard market with its upcoming Q3 2027 launch of the 100HE featuring Hall effect switches [S20].\n🛡️ Cybersecurity experts warn that the massive influx of AI-generated code will leave workers drowning in a sea of security holes that desperately need patching in 2027 [S41].",
+  "sources": [
+    {
+      "id": 1,
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "source": "The Verge"
+    },
+    {
+      "id": 2,
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 3,
+      "title": "Sweetgreen steps up customization with celeb-backed marketing",
+      "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/",
+      "source": "Marketing Dive"
+    },
+    {
+      "id": 4,
+      "title": "News Networks Plan Mix of Festive and Introspective to Ring in 2027",
+      "url": "https://www.adweek.com/tvnewser/here-is-how-the-news-networks-will-ring-in-2027/",
+      "source": "Adweek"
+    },
+    {
+      "id": 5,
+      "title": "How audience segmentation improves campaign results",
+      "url": "https://blog.hubspot.com/marketing/audience-segmentation-campaign-performance",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 6,
+      "title": "AI traffic attribution: How to measure what analytics miss",
+      "url": "https://blog.hubspot.com/marketing/ai-traffic-attribution",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 7,
+      "title": "Trinkets",
+      "url": "https://www.producthunt.com/products/trinkets",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 8,
+      "title": "Andromedus",
+      "url": "https://www.producthunt.com/products/andromedus",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "How Creators Became the Media Business in 2026",
+      "url": "https://www.adweek.com/media/creators-became-media-business-adweek-coverage-2026/",
+      "source": "Adweek"
+    },
+    {
+      "id": 10,
+      "title": "13 Execs on How AI Will Change TV in 2027",
+      "url": "https://www.adweek.com/convergent-tv/how-experts-see-ai-reshaping-the-tv-industry-in-2027/",
+      "source": "Adweek"
+    },
+    {
+      "id": 11,
+      "title": "Here are the biggest moments in AI for publishers across 2026",
+      "url": "https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 12,
+      "title": "With tech as an equalizer, how will independent agencies compete with holdcos in 2027?",
+      "url": "https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 13,
+      "title": "Nuko",
+      "url": "https://www.producthunt.com/products/nuko",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 14,
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 15,
+      "title": "Step Code",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 16,
+      "title": "Rimlet",
+      "url": "https://www.producthunt.com/products/rimlet",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 17,
+      "title": "Stint Browser",
+      "url": "https://www.producthunt.com/products/stint",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 18,
+      "title": "Geulsoe",
+      "url": "https://www.producthunt.com/products/geulsoe",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 19,
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 20,
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "source": "The Verge"
+    },
+    {
+      "id": 21,
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 22,
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 23,
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 24,
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "The Verge"
+    },
+    {
+      "id": 25,
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "source": "The Verge"
+    },
+    {
+      "id": 26,
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge"
+    },
+    {
+      "id": 27,
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge"
+    },
+    {
+      "id": 28,
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge"
+    },
+    {
+      "id": 29,
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source": "The Verge"
+    },
+    {
+      "id": 30,
+      "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+      "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
+      "source": "Wired"
+    },
+    {
+      "id": 31,
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "source": "Wired"
+    },
+    {
+      "id": 32,
+      "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+      "url": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+      "source": "Wired"
+    },
+    {
+      "id": 33,
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge"
+    },
+    {
+      "id": 34,
+      "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+      "url": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
+      "source": "Wired"
+    },
+    {
+      "id": 35,
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "Get Ready for AI in Your Brain",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "source": "Wired"
+    },
+    {
+      "id": 37,
+      "title": "AT&T Review: Reliable Service, No Frills",
+      "url": "https://www.wired.com/review/att-wireless/",
+      "source": "Wired"
+    },
+    {
+      "id": 38,
+      "title": "The Worst Hacks of 2026",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "source": "Wired"
+    },
+    {
+      "id": 39,
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 40,
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 41,
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 44,
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 45,
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "source": "Wired"
+    },
+    {
+      "id": 46,
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 47,
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 48,
+      "title": "Nuko",
+      "url": "https://www.producthunt.com/products/nuko",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 49,
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "source": "Product Hunt"
+    }
+  ]
+}
