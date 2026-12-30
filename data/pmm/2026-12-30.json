@@ -1,0 +1,285 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T20:25:06.436533+00:00",
+  "raw_text": "☕ THE LEAD\nGenerative Engine Optimization (GEO) startups spent 2026 building a cottage industry on the promise that brands couldn't track how AI engines talked about them. Turns out, tech giants are just eating their lunch natively. Google updated Search Console with performance reports showing how AI Mode and Overviews drive traffic, while OpenAI added brand-mention tracking directly to its ChatGPT Business Hub [S12]. It is a classic platform risk wake-up call: if your entire value proposition relies on a data blind spot left by a tech giant, you are building a house of cards on leased land. The winner here is enterprise transparency; the losers are the third-party visibility auditors whose single-feature moats evaporated overnight. The takeaway is brutal and simple—if a tech platform can ship your product feature as a dashboard toggle in their next sprint, you don't have a company, you have a feature waiting to be squashed. [S12]\n\n📣 QUICK HITS\n**OpenAI and Google just pulled the rug out from under GEO startups.**\nNative performance reports and brand mention tracking launched by the big two are rendering third-party AI visibility tools obsolete almost overnight [S12]. [S12]\n\n**Snapchat strikes a massive $350 million child safety settlement.**\nThe platform agreed to steep terms with 39 states, including a mandatory 90-minute daily limit for teens and new controls over algorithmic feeds [S23]. [S23]\n\n**AI referral traffic is eating traditional search's lunch on intent.**\nWhile overall search traffic is dipping due to AI-generated answers, HubSpot data reveals that the traffic that does convert from AI sources boasts significantly higher intent [S4]. [S4]\n\n🎯 THE PMM DESK\n**Positioning AI integration platforms away from connector counts.**\nA recent go-to-market playbook for an AI-native integration platform shifts the category narrative away from legacy metrics like visual canvases and connector tallies [S9]. Instead, PMMs are framing the value around autonomous, self-healing infrastructure backed by deep trust for enterprise buyers and ecosystem partners [S9]. The sharp takeaway is that when feature parity hits a commodity level in a new tech wave, you must elevate the conversation to operational resilience and security to win the category [S9]. [S9]\n\n**Connecting CRM data safely via open standards.**\nHubSpot highlighted the explosive enterprise adoption of the Model Context Protocol, jumping from 33% to 57% usage in annual surveys [S3]. PMMs marketing data infrastructure need to pivot messaging toward native protocol compatibility rather than custom API builds [S3]. The takeaway is that marketers want AI assistants to pull CRM data securely on demand without clumsy manual data copying [S3]. [S3]\n\n🧠 PMM 101\n**The concept:** Category Redefinition\nWhat it is: Category redefinition is the strategic motion of shifting buyer evaluation criteria away from legacy benchmarks toward a new set of values you uniquely own. Instead of fighting incumbents on their turf, you change what the customer cares about entirely.\nWhy it matters: It keeps you out of a losing feature-by-feature bloodbath and forces the market to play your game.\nSee it today: AI integration platform messaging moving away from visual canvases and connector counts toward autonomous, self-healing infrastructure [S9].\nTry it: Rewrite one piece of your product's competitive collateral this week to judge competitors on a metric where your product naturally wins.\n\n🧩 PRODUCT CORNER\n**Google quietly axes another hyped hardware AI feature.**\nGoogle announced it is automatically removing the Camera Coach feature from Pixel 10 and 11 devices, marking the second major AI launch feature scrapped following Daily Hub's removal [S31]. For product managers, it's a stark reminder that shipping flashy AI novelties at launch without sustained utility or performance stability creates painful post-launch churn [S31]. [S31]\n\n🔧 TOOL DROP\n**OpenAI Business Hub** — Native dashboard tracking brand mentions inside ChatGPT responses.\nBest for: Brand marketers and PMMs measuring generative AI footprint · Free tier: Included with platform access · Honest take: Genuinely useful native telemetry that spells doom for third-party wrapper startups [S12]. [S12]\n\n⚡ SPEED ROUND\n📈 Gen Z consumers are actively pushing back against content and ads carrying the glaring telltale markers of generative AI [S13]. [S13]\n💸 Nvidia's heavy financing of early AI neocloud infrastructure is leaving the partner ecosystem facing a potentially tumultuous 2027 [S27]. [S27]\n⚖️ A newly signed federal law now blocks prediction markets like Kalshi from offering contracts tied to war, death, and tragedy [S2]. [S2]\n🔒 Google is currently working with the FBI to investigate a serious cyberattack involving the theft of code from recent Gemini models [S25]. [S25]\n🤖 Meta's internal AI conversations leaked, revealing executive commentary predicting a post-AI workforce where human labor is obsolete [S43]. [S43]",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 2,
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "source": "The Verge"
+    },
+    {
+      "id": 3,
+      "title": "Model Context Protocol: How it connects AI to your CRM",
+      "url": "https://blog.hubspot.com/marketing/model-context-protocol",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 4,
+      "title": "How to measure ChatGPT referral traffic in HubSpot",
+      "url": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic",
+      "source": "HubSpot Marketing"
+    },
+    {
+      "id": 5,
+      "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+      "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+      "source": "Adweek"
+    },
+    {
+      "id": 6,
+      "title": "Here are TVNewser’s Top 5 Stories of 2026",
+      "url": "https://www.adweek.com/tvnewser/here-are-tvnewsers-top-5-stories-of-2026/",
+      "source": "Adweek"
+    },
+    {
+      "id": 7,
+      "title": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 8,
+      "title": "Outpost",
+      "url": "https://www.producthunt.com/products/outpost-7",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "How AI integration platforms  win their category",
+      "url": "https://www.productmarketingalliance.com/how-ai-integration-platforms-win-their-category/",
+      "source": "Product Marketing Alliance"
+    },
+    {
+      "id": 10,
+      "title": "6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More",
+      "url": "https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/",
+      "source": "Adweek"
+    },
+    {
+      "id": 11,
+      "title": "The Biggest Moments in Creator Marketing in 2026, Month by Month",
+      "url": "https://www.adweek.com/social-marketing/biggest-moments-creator-marketing-2026-month-by-month/",
+      "source": "Adweek"
+    },
+    {
+      "id": 12,
+      "title": "OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future",
+      "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 13,
+      "title": "In 2027, the creator economy will redraw lines around AI",
+      "url": "https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 14,
+      "title": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 15,
+      "title": "Wislet",
+      "url": "https://www.producthunt.com/products/wislet",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 16,
+      "title": "workflou",
+      "url": "https://www.producthunt.com/products/workflou",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 17,
+      "title": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 18,
+      "title": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 19,
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 20,
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 21,
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 22,
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 23,
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "source": "The Verge"
+    },
+    {
+      "id": 24,
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 25,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge"
+    },
+    {
+      "id": 26,
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "source": "The Verge"
+    },
+    {
+      "id": 27,
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge"
+    },
+    {
+      "id": 28,
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge"
+    },
+    {
+      "id": 29,
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "source": "Wired"
+    },
+    {
+      "id": 30,
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "source": "Wired"
+    },
+    {
+      "id": 31,
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge"
+    },
+    {
+      "id": 32,
+      "title": "Focal Diva Mezza Utopia Review: A Class of One",
+      "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "source": "Wired"
+    },
+    {
+      "id": 33,
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired"
+    },
+    {
+      "id": 34,
+      "title": "The Year That MAHA Crashed and Burned",
+      "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
+      "source": "Wired"
+    },
+    {
+      "id": 35,
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+      "source": "Wired"
+    },
+    {
+      "id": 37,
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 38,
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 39,
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 40,
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 41,
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge"
+    },
+    {
+      "id": 42,
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge"
+    },
+    {
+      "id": 44,
+      "title": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 45,
+      "title": "workflou",
+      "url": "https://www.producthunt.com/products/workflou",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 46,
+      "title": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "source": "Product Hunt"
+    }
+  ]
+}
