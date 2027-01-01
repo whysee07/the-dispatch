@@ -1,0 +1,465 @@
+{
+  "feed": "brief",
+  "feed_name": "Daily Brief",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T18:15:56.818012+00:00",
+  "raw_text": "Money Talk\n\n- **New York's RAISE Act kicks off strict AI oversight.**\nOpenAI, Anthropic, Google, and Meta are officially facing tighter safety incident reporting requirements as New York's 2025 AI safety law finally goes live [S1].\n- **Trump dials Canada auto tariffs up to 35%.**\nThe White House just slapped a hefty 35% tariff on Canadian passenger vehicles and auto parts, citing vague national security concerns [S4].\n- **The FAA grabs a stake in aviation AI.**\nThe agency struck a deal for a potential 10% equity stake in Air Space Intelligence as part of a push to modernize messy air traffic infrastructure [S5].\n- **UK energy price caps jump by 26%.**\nMillions of households are eating a brutal 26% hike in gas and electricity bills as cold weather sets in, though 20 million homes are getting a £100 band-aid payment [S7].\n\nWorld Lore\n\n- **Pope Leo XIV takes aim at tech and power.**\nIn his New Year's address, the first US Pope warned that neither the relentless worship of power nor accelerating technological progress can actually save us [S22][S31].\n- **Iran standoff dims 2027 global outlook.**\nA collapsed June deal, lingering naval blockades, and fresh US-Iran tensions have analysts sweating over a prolonged conflict that's already messing with holiday travel [S2][S12].\n- **Japan eyes rare earth independence from China.**\nTokyo is aggressively building out its own rare earth supply chain to break Beijing's stranglehold amid escalating security and territorial standoffs [S34].\n\nTech Tea\n\n- **Anthropic admits to a two-year data leak.**\nThe AI lab confessed it \"unintentionally\" funneled user chat titles and location data to third-party fraud platform Sift for over two years [S47].\n- **Google hikes Pixel 11 prices by up to $350.**\nIf you were eyeing the Pixel 11 Pro, prepare to pay up—Google quietly bumped prices across the board, with storage tier bumps hitting wallets hard [S46].\n- **Classic monsters finally enter the public domain.**\nBela Lugosi’s *Dracula* and Boris Karloff’s *Frankenstein* from 1931 are officially free for anyone to remix, sample, or butcher [S48].\n\nCreator Szn\n\n- **Indie marketing agencies hand the keys to AI.**\nSmaller shops are betting big by letting AI agents scale up their client rosters and operations instead of hiring more humans [S57].\n- **Publishers bet on human loyalty over agent ads.**\nC-suite execs from major outlets like the WSJ and The Guardian are plotting their 2027 survival strategies around direct audience trust rather than algorithmic ad tech [S56].\n\nSupply Lines\n\n- **FedEx shuts down regional shipping hubs.**\nFedEx is pulling back its footprint by closing shipping centers in Scottsbluff and North Platte, signaling another round of network optimization [S71].\n- **Amazon launches Prime drone delivery out of Iowa.**\nAmazon Now is turning up the heat on grocery and last-mile delivery, officially kicking off Prime drone delivery operations out of Bondurant, Iowa [S73][S74].\n- **Gofo swoops in to rescue abandoned UniUni packages.**\nFollowing UniUni's bankruptcy, rival Gofo reports it has successfully redelivered 50% of the abandoned packages requested by retailers and cleaned up its own network performance [S61].\n- **C.H. Robinson shrugs off courtroom insurance hits.**\nDespite recent legal nightmares like the *Montgomery* and *Lipe* verdicts, C.H. Robinson says its 2027 insurance renewals came in completely fine without the catastrophic rate hikes everyone feared [S60][S67].\n- **The FMCSA loses its anti-fraud mastermind.**\nKen Riddle—the guy spearheading registration modernization and carrier vetting to fight rampant freight fraud—is reportedly stepping down from the agency [S62].\n- **Forwarders warned on customs liabilities after a $24M BMW hit.**\nLawyers are telling customs brokers and forwarders to stop trusting client assurances blindly and independently verify import data, especially in the wake of BMW's massive $24 million customs settlement [S68].\n- **Washington slaps a 15% tariff on refined copper.**\nThe White House just enacted a 15% levy on imported refined copper to curb foreign reliance, with that tax rate scheduled to double to 30% in 2028 [S65].\n\nSpeed Round\n\n- - The strongest El Niño since 1950 is officially here to mess with global crop yields, freight routes, and shipping costs.\n- - Total Quality Logistics just notched another win in the ongoing broker transparency wars, backing up a favorable appeals court ruling against Pink Cheetah.\n- - Hub Group caught a temporary lifeline from Nasdaq, scoring a conditional extension to file its overdue financial reports and avoid de-listing.\n- - President Trump directed the DOJ to dust off a dormant Red Scare-era law to crack down on ties to Cuba's government.\n- - Subscription cancellations are supposedly getting easier as firms are finally forced to warn customers before automatic renewals hit.\n- - Pimlico Plumbers got caught using a clever legal workaround to deny sick pay and holiday benefits to its engineers for years.",
+  "sources": [
+    {
+      "id": 1,
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 2,
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 3,
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 4,
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 5,
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "source": "CNBC"
+    },
+    {
+      "id": 6,
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 7,
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 8,
+      "title": "Energy bills are soaring - here are four things you can do",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 9,
+      "title": "It's now easier to end a subscription - here's how to do it",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 10,
+      "title": "Why it's getting easier to end your subscriptions",
+      "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
+    },
+    {
+      "id": 11,
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 12,
+      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+      "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 13,
+      "title": "Nuclear plant could be built in south Wales without UK government signoff",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 14,
+      "title": "A role in stone: British teenagers carve out futures in medieval building skills",
+      "url": "https://www.theguardian.com/society/2027/jan/01/british-teenagers-carve-out-futures-in-medieval-building-skills-beverley",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 15,
+      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, tribunal finds",
+      "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+      "source": "Guardian Business"
+    },
+    {
+      "id": 16,
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
+      "source": "Axios"
+    },
+    {
+      "id": 17,
+      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+      "source": "Axios"
+    },
+    {
+      "id": 18,
+      "title": "Sick people face stress test from Medicaid work rules",
+      "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+      "source": "Axios"
+    },
+    {
+      "id": 19,
+      "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+      "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
+      "source": "Axios"
+    },
+    {
+      "id": 20,
+      "title": "Trump names Lee Zeldin as new UN ambassador",
+      "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+      "source": "Axios"
+    },
+    {
+      "id": 21,
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "source": "NPR World"
+    },
+    {
+      "id": 22,
+      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "source": "NPR World"
+    },
+    {
+      "id": 23,
+      "title": "The year ahead: What the world can expect in 2027",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "source": "NPR World"
+    },
+    {
+      "id": 24,
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "source": "NPR World"
+    },
+    {
+      "id": 25,
+      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "source": "NPR World"
+    },
+    {
+      "id": 26,
+      "title": "The Deeper Roots of Trump’s Cuban Folly",
+      "url": "https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 27,
+      "title": "The Most Anticipated Books of the Year",
+      "url": "https://foreignpolicy.com/2027/01/01/books-new-releases-2027-foreign-policy-international-relations-global-affairs-history/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 28,
+      "title": "A World Spinning Out of Control",
+      "url": "https://foreignpolicy.com/2027/01/01/global-risks-crisis-polycrisis-ai-trump/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 29,
+      "title": "Will 2027 Be an AI Inflection Point?",
+      "url": "https://foreignpolicy.com/2027/01/01/ai-regulation-cyber-encryption-nsa-congress-china/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 30,
+      "title": "What in the World?",
+      "url": "https://foreignpolicy.com/2026/12/31/news-quiz-us-venezuela-iran-ukraine-russia-elections-midterms/",
+      "source": "Foreign Policy"
+    },
+    {
+      "id": 31,
+      "title": "Pope Leo calls for peace and salvation in New Year's message",
+      "url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 32,
+      "title": "Europe's crucial elections: What to expect in 2027",
+      "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 33,
+      "title": "Family killed as Israeli strikes on Gaza continue",
+      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 34,
+      "title": "Can Japan break China's grip on rare earths?",
+      "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 35,
+      "title": "New Year's Eve: How the world ushered in 2027",
+      "url": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
+      "source": "DW"
+    },
+    {
+      "id": 36,
+      "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+      "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 37,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "A list of disposable email domains",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "url": "https://www.workatastartup.com/jobs/130666",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 43,
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 44,
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 45,
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 46,
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge"
+    },
+    {
+      "id": 47,
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge"
+    },
+    {
+      "id": 48,
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source": "The Verge"
+    },
+    {
+      "id": 49,
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge"
+    },
+    {
+      "id": 50,
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source": "The Verge"
+    },
+    {
+      "id": 51,
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "source": "Wired"
+    },
+    {
+      "id": 52,
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "source": "Wired"
+    },
+    {
+      "id": 53,
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "source": "Wired"
+    },
+    {
+      "id": 54,
+      "title": "The 17 Best EVs Coming in 2027",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "source": "Wired"
+    },
+    {
+      "id": 55,
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "source": "Wired"
+    },
+    {
+      "id": 56,
+      "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+      "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 57,
+      "title": "Why indie agencies are handing over their operation to AI agents",
+      "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 58,
+      "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
+      "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 59,
+      "title": "Why 2026 was the year of branded entertainment",
+      "url": "https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 60,
+      "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
+      "url": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 61,
+      "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+      "url": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 62,
+      "title": "FMCSA loses key figure in fight against trucking fraud",
+      "url": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 63,
+      "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
+      "url": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 64,
+      "title": "Nasdaq grants Hub Group conditional extension on overdue filings",
+      "url": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 65,
+      "title": "US to install 15% tariff on refined copper starting Jan. 1",
+      "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 66,
+      "title": "Trump hikes tariffs on cars, auto parts from Canada",
+      "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 67,
+      "title": "CH Robinson provides update on 2027 insurance renewal",
+      "url": "https://theloadstar.com/ch-robinson-provides-update-on-2027-insurance-renewal/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 68,
+      "title": "Forwarders warned over customs liability as US enforcement bites",
+      "url": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/",
+      "source": "The Loadstar"
+    },
+    {
+      "id": 69,
+      "title": "Zacks Industry Outlook Highlights United Parcel Service, FedEx and GXO Logistics - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMm01T2lqU2E1R1hYYk9ZdEhjSThTMENtTVV1eHBpVF9TTmpMYWVDdzB2V0VNV1BYYVktXzJBeUNaVHpMb3VBcDhGYVJVMTRKNzdwTFd2aUZ5cnNJWlFUeWt6aW04aFNzT0ZXSFBZaG13VjhRN0F2dG1EaGlFWkVVT1ZKbVZLVW5NQjFCczJ6cS1PbG5NVGJxYVNheWxWNTlvemdmQXpRZnFSeGlTVTFFUW9Sd3hncVRwMDNTUE1aRWREejg0V3RLd1UwOUU3MFZY?oc=5",
+      "source": "UPS News"
+    },
+    {
+      "id": 70,
+      "title": "Zacks Industry Outlook Highlights United Parcel Service, FedEx and GXO Logistics - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeE15eGdmSHZ3TDFGc3FjMWdCZWFsRE9JWU5rdmZCYmtGLVJvUVoyeDZjZ0xOZnZIeXNqSjVNeGVlT3dXaGN0cV9zUTJqNTNrOWxuTjBzYkpxZWJHb1NXOE1LUDZaLWNTbTkwb1hXOEFaWnZqc0huOFNXSEYzaDRxa0lZYWVDTk5vWldjSmVXOUpwTnRUZHJaQzU5VENCZXJNT1JWN0Y2Zkg?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 71,
+      "title": "FedEx Closing Shipping Centers in Scottsbluff, North Platte - North Platte Post",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KbVltY2tpYWpEVE1zSDd3UF83TEljaFpGTkkwVzlDV0hPc0pra2tSX0hpM0NaVWVmd2lnTTlvYWp3Mmc1em5uYmhKdDY3OEVFTUd1TnJaaFlUNTVlN1l6UDEtUmFPQ3Q4MldfRzZlMUhZR0V1RFNMWmZ3?oc=5",
+      "source": "FedEx News"
+    },
+    {
+      "id": 72,
+      "title": "5 ways Amazon is investing in Minnesota - About Amazon",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUTd3M2NJV18xRDRZWWlSbVVvVm1IQ1hWRHlUeDc4d1JSa3BQczR1TkltQ2xsMWFPWXlpVFJZdl9xeUtuUktxajNiTHJKR0JySHM4bmNqbW52MFRTeW9QSUpNZDBFSXVDaE4zdlZlSkp2UDdreTlxSUdnRGh0d3hKUDJ5ZDVRUTFiR01PQVpxQ2taVHRFWWxoemdYekR2YUFBdGk1Q3hENkw?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 73,
+      "title": "Amazon Now steps up battle for consumers’ grocery dollars - Business Record",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWTNCT2E1RXVkT29LTEtINUpHNnY0dkdqVnljVHEzdklENDktNGFMWFpmaHd3Y3JGblhiSTlZNUpjMkFwMV9YZzVrNGhIelYtWXUwUHBKUGJSUVdkY2pjQkN3S01rdkNZQTZkYlB2VnlqR1pvRmE1Z0ZRVkRnVEZFSkMzM0dKSjZiMEJpbU8za0VBdw?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 74,
+      "title": "Amazon Prime drone delivery service has started from Bondurant - The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1lkVUlqVzFPOWR4ZUFxWXl0UW9VaEZETHBvTkpSQmNsSlB5bDlucW9SRWpEcFVmaTZDY3l2VUdOTnZUTWRwTzZXQ3lKQjBHVFFYUVdiYVNaU3N4RU45dWtuLUNuVVdtQ0ZmRW1CS1g2Y0pIVWxKMGlzZXVGd212TV9SQkx1bmlrek9CYkZJNngzN3ZZWU1iY19DY2hHRFNPOXRBYWE0X21TWW5qUnZGMA?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 75,
+      "title": "Banking, mail, courts, what's open on New Year's Day? - Naples Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS2NVU3NkSG1MMXRDdUJyb0RuYVpqQ2RiNUtxS0lteEhRM3lFSkFsQzV0dDZuT2pZRHZOeGhNdUFid0hYR1NidHNOaURVWC0weFRCQVVITTA1Tnd1bVl1aVkzaG5qemNRTGdlck5GZ09lV3FvZE5EZmxjZXNzeXhHanlxOUlyXzBwTFhOeDFKZkhVY2ZZTGNDSzVubWJqSi1OeXhfTURXc0JnWHlLTVdFOXdEZXlNaWE1?oc=5",
+      "source": "Amazon Logistics"
+    },
+    {
+      "id": 76,
+      "title": "The Next Amazon Is Already Here in 2027. And It’s Trading for a Massive Discount - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORTVPbUFoei0yMHN6bzBPTHJNamZMVHd5RUpaem90NkN3T2NpRkphSTBLNi1Gdl83bWt2cHF6RUFXQkppR0RSVXhZb1UxNDczUE5IdVdBeE4zNXFYVThlTGNfX0Q3S09KWTg1TXMyc3dydzYwVFdTUGRHNS1RT2pPX1llbTRzNUJGVTlGb1pGNHM5X2pRdWZ6cEFlRHJnMlhLUnpuSEZCRXFVa2tKdmp5YTU0R2c2eWpTNGFfdjk0TQ?oc=5",
+      "source": "Amazon Logistics"
+    }
+  ]
+}
