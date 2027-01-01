@@ -1,0 +1,124 @@
+{
+  "section": "music",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:36:53.572823+00:00",
+  "genres": [
+    "Rock",
+    "Indie",
+    "Pop",
+    "House",
+    "Indie Indian",
+    "Bollywood",
+    "Desi hip-hop"
+  ],
+  "news": [
+    {
+      "title": "Alicia Keys to Host 2027 Grammys",
+      "source": "Pitchfork",
+      "url": "https://pitchfork.com/story/alicia-keys-to-host-2027-grammys/",
+      "age": "2d"
+    },
+    {
+      "title": "Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’",
+      "source": "NME",
+      "url": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
+      "age": "1d"
+    },
+    {
+      "title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
+      "source": "Rolling Stone",
+      "url": "https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/",
+      "age": "3d"
+    }
+  ],
+  "tracks": [
+    {
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "why": "An effortlessly catchy pop earworm that defined the summer club circuit.",
+      "genre": "Pop",
+      "geo": "world"
+    },
+    {
+      "title": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "why": "A devastatingly sharp West Coast anthem packing an unforgettable cultural punch.",
+      "genre": "Desi hip-hop",
+      "geo": "world"
+    },
+    {
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "why": "A soaring rock ballad highlighting raw vocal power and emotional desperation.",
+      "genre": "Rock",
+      "geo": "world"
+    },
+    {
+      "title": "Obsessed",
+      "artist": "Olivia Rodrigo",
+      "why": "A brilliantly jagged indie-rock crossover about lingering teenage anxieties.",
+      "genre": "Indie",
+      "geo": "world"
+    },
+    {
+      "title": "Tauba Tauba",
+      "artist": "Karan Aujla",
+      "why": "An electrifying Punjabi dance track marrying slick bhangra grooves with modern pop flair.",
+      "genre": "Bollywood",
+      "geo": "india"
+    },
+    {
+      "title": "Kho Gaye Hum Kahan",
+      "artist": "OAFF, Savera, Lothika",
+      "why": "A dreamy, atmospheric indie-indian voyage that feels like a late-night drive through Mumbai.",
+      "genre": "Indie Indian",
+      "geo": "india"
+    }
+  ],
+  "charts": {
+    "global": [
+      {
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter"
+      },
+      {
+        "title": "Birds of a Feather",
+        "artist": "Billie Eilish"
+      },
+      {
+        "title": "Not Like Us",
+        "artist": "Kendrick Lamar"
+      },
+      {
+        "title": "Good Luck, Babe!",
+        "artist": "Chappell Roan"
+      },
+      {
+        "title": "Beautiful Things",
+        "artist": "Benson Boone"
+      }
+    ],
+    "india": [
+      {
+        "title": "Tauba Tauba",
+        "artist": "Karan Aujla"
+      },
+      {
+        "title": "Aasa Kooda",
+        "artist": "Sai Abhyankkar, OfRo"
+      },
+      {
+        "title": "Winning Speech",
+        "artist": "Karan Aujla"
+      },
+      {
+        "title": "Pehle Bhi Main",
+        "artist": "Vishal Mishra, Raj Shekhar"
+      },
+      {
+        "title": "Kho Gaye Hum Kahan",
+        "artist": "OAFF, Savera"
+      }
+    ]
+  }
+}
