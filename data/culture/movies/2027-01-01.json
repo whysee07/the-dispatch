@@ -1,0 +1,46 @@
+{
+  "section": "movies",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T18:34:55.332586+00:00",
+  "tonight": {
+    "title": "Avengers: Doomsday",
+    "meta": "2026 · Science Fiction · 2h 32m · ★ 6.5",
+    "why": "Tonight, we trade our sanity for the divine burden of Paul Atreides' empire in Dune: Part Three. It is a sprawling, ruthless monument to hubris that leaves popcorn in the dust.",
+    "where": [],
+    "geo": "world",
+    "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg"
+  },
+  "releases": [
+    {
+      "title": "Dune: Part Three",
+      "take": "Paul Atreides traded his messiah complex for a crown, proving absolute power makes everyone else look like background extras.",
+      "score": 74,
+      "geo": "world"
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "take": "Haymitch goes from grumpy mentor to teenage survivor, proving Panem's recycling program extends straight to its trauma.",
+      "score": 76,
+      "geo": "world"
+    },
+    {
+      "title": "Digger",
+      "take": "A billionaire tries to fix a catastrophe of his own making, which is just real estate development with extra explosions.",
+      "score": 74,
+      "geo": "world"
+    }
+  ],
+  "critic": {
+    "title": "Spider-Man: Brand New Day",
+    "blurb": "If you see only one epic journey this weekend, make it The Odyssey. It reminds us that no matter how bad your commute gets, at least you aren't dodging mythological monsters just to reach the couch.",
+    "where": ""
+  },
+  "services": [
+    "Netflix",
+    "Prime Video",
+    "Max",
+    "Apple TV+",
+    "JioHotstar",
+    "MUBI"
+  ]
+}
