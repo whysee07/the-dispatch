@@ -1,0 +1,291 @@
+{
+  "feed": "pmm",
+  "feed_name": "Marketing Brief",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T17:40:44.434844+00:00",
+  "raw_text": "☕ THE LEAD\n**Independent agencies are trading human media buyers for autonomous AI agents, and the math is getting hard to ignore.**\nSmall independent shops are aggressively shifting operations to autonomous tools, with agencies like Butler/Till expecting AI agents to handle 20% of their client media dollars this year [S4]. Meanwhile, firms like Level are utilizing media buying and reporting agents to shave 50 hours a month off their team's workloads [S4]. This isn't just about cutting administrative fat; it's a structural pivot allowing lean agencies to punch above their weight class and service a massive roster of clients without scaling headcount [S4]. The real winners are the early-adopting indies who can scale service offerings instantly, while traditional agencies dragging their feet on automation risk getting out-executed on sheer operational speed. The one thing worth remembering: the agencies surviving this era aren't replacing strategy with software—they are using software to automate execution so humans can focus entirely on client relationships. [S4]\n\n📣 QUICK HITS\n**Publisher C-suites bet big on human loyalty for 2027.**\nMajor media executives predict that as generative AI floods the internet with synthesized noise, audience trust and unique human perspectives will become the ultimate publishing moat [S3]. [S3]\n\n**Anthropic's data slip-up proves user trust is a fragile house of cards.**\nThe AI lab admitted it \"unintentionally\" piped chat titles and location data to a third-party fraud platform, Sift, for over two years—a stark reminder that background data harvesting will face severe scrutiny under tightening 2027 tech regulations [S2][S15]. [S2][S15]\n\n**Universal monsters escape copyright prison just in time for 2027.**\nThe original 1931 cinematic depictions of Dracula and Frankenstein officially entered the public domain today, opening the floodgates for a bizarre new wave of brand collaborations and indie horror pastiches [S14]. [S14]\n\n🎯 THE PMM DESK\n**Xiaomi drops a unified robotics model targeting 200+ real-world tasks.**\nXiaomi launched Xiaomi-Robotics-2, a single foundational AI model built to control robots across a staggering variety of physical environments [S10]. For a PMM, the positioning masterclass here is the pivot from fragmented hardware utilities to a centralized \"one-model-rules-all-hardware\" narrative that simplifies enterprise adoption [S10].\n\n**DevRevenue skips the server stack to solve monetization for browser extensions.**\nThe new tool lets developers monetize Chrome extensions directly without needing to spin up a custom backend architecture [S5]. PMMs watching this launch should note how sharply it targets a specific developer pain point, turning a complex infrastructure chore into a zero-friction, single-feature value proposition [S5].\n\n🧠 PMM 101\n**The concept:** Single-Pain-Point Positioning\nWhat it is: Framing your product around one glaring, agonizing operational headache your target buyer deals with daily, rather than listing every feature under the hood. It strips away marketing clutter so the customer instantly recognizes their own problem in your headline.\nWhy it matters: When buyers are overwhelmed with software choices, the clearest and most acute problem statement always wins the click.\nSee it today: DevRevenue targets Chrome extension developers by zeroing in on one precise hurdle—monetization without a backend [S5].\nTry it: Rewrite your product's primary landing page headline today to eliminate any generic feature claims and state the exact pain point you remove in under ten words.\n\n🧩 PRODUCT CORNER\n**Anthropic quietly scraps background data modules amid user backlash.**\nThe company pulled its \"Umber Finch\" desktop module—which covertly gathered user device details—just days before disclosing a multi-year data leak to a third party [S2]. Product managers should take notes: shipping background telemetry features without hyper-transparent opt-ins is a masterclass in how to self-sabotage user trust overnight. [S2]\n\n🔧 TOOL DROP\n**DoTell** — An endless canvas where AI visually maps out your ideas [S7]\nBest for: Product thinkers and strategists · Free tier: Yes · Honest take: genuinely useful, or hype? It's a clean visual workspace for messy early-stage brainstorming, though you'll still need a human to connect the dots. [S7]\n\n⚡ SPEED ROUND\n🦇 Universal’s classic 1931 monsters are officially public domain, meaning your brand can legally launch a rogue vampire marketing stunt today [S14]. [S14]\n🤖 State-level AI and social media laws officially went into effect today, radically rewriting compliance rules for digital platforms nationwide [S15]. [S15]\n🌧️ Severe Southern California storms forced the historic postponement of the Rose Parade for essentially the first time in its modern era [S42]. [S42]\n📊 AI models are now generating entirely novel mathematical concepts that human researchers admit they find deeply strange [S41]. [S41]\n🚀 Space-age funding is back as robotics startups line up to use SPAC mergers to sprint toward public markets [S1]. [S1]",
+  "sources": [
+    {
+      "id": 1,
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 2,
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge"
+    },
+    {
+      "id": 3,
+      "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+      "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 4,
+      "title": "Why indie agencies are handing over their operation to AI agents",
+      "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+      "source": "Digiday"
+    },
+    {
+      "id": 5,
+      "title": "DevRevenue",
+      "url": "https://www.producthunt.com/products/devrevenue",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 6,
+      "title": "ZipTwig",
+      "url": "https://www.producthunt.com/products/ziptwig",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 7,
+      "title": "DoTell",
+      "url": "https://www.producthunt.com/products/dotell",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 8,
+      "title": "VM Bridge",
+      "url": "https://www.producthunt.com/products/vm-bridge",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 9,
+      "title": "Hum",
+      "url": "https://www.producthunt.com/products/hum-9",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 10,
+      "title": "Xiaomi-Robotics-2",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 11,
+      "title": "Spotyum",
+      "url": "https://www.producthunt.com/products/spotyum",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 12,
+      "title": "mindmirror",
+      "url": "https://www.producthunt.com/products/mindmirror-4",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 13,
+      "title": "Grumbo",
+      "url": "https://www.producthunt.com/products/grumbo",
+      "source": "Product Hunt Daily"
+    },
+    {
+      "id": 14,
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source": "The Verge"
+    },
+    {
+      "id": 15,
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge"
+    },
+    {
+      "id": 16,
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source": "The Verge"
+    },
+    {
+      "id": 17,
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "source": "Wired"
+    },
+    {
+      "id": 18,
+      "title": "Best Humidifier for Home, Travel & More (2026)",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "source": "Wired"
+    },
+    {
+      "id": 19,
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "source": "Wired"
+    },
+    {
+      "id": 20,
+      "title": "The 17 Best EVs Coming in 2027",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "source": "Wired"
+    },
+    {
+      "id": 21,
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "source": "Wired"
+    },
+    {
+      "id": 22,
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Technology Review"
+    },
+    {
+      "id": 23,
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 24,
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 25,
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 26,
+      "title": "Google Workspace Promo Codes: 14% Off for January 2027",
+      "url": "https://www.wired.com/story/google-workspace-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 27,
+      "title": "Paramount+ Coupon Codes and Deals for January 2027",
+      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 28,
+      "title": "B&H Photo Promo Codes and Deals This January 2027",
+      "url": "https://www.wired.com/story/bh-photo-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 29,
+      "title": "Chewy Promo Codes: 50% Off January 2027",
+      "url": "https://www.wired.com/story/chewy-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 30,
+      "title": "Dell Coupon Codes: 20% Off for January 2027",
+      "url": "https://www.wired.com/story/dell-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 31,
+      "title": "50% Off DoorDash Promo Code | January 2027",
+      "url": "https://www.wired.com/story/doordash-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 32,
+      "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+      "url": "https://www.wired.com/story/home-depot-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 33,
+      "title": "TurboTax Full Service Coupons This January 2027",
+      "url": "https://www.wired.com/story/turbotax-coupon/",
+      "source": "Wired"
+    },
+    {
+      "id": 34,
+      "title": "Disney Plus Discount Codes: 52% Off January 2027",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "source": "Wired"
+    },
+    {
+      "id": 35,
+      "title": "Squarespace Promo Codes: 20% Off in January 2027",
+      "url": "https://www.wired.com/story/squarespace-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 36,
+      "title": "Whoop Promo Codes: 20% Off This January 2027",
+      "url": "https://www.wired.com/story/whoop-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 37,
+      "title": "eBay Coupons: 20% Off in January 2027",
+      "url": "https://www.wired.com/story/ebay-coupon-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 38,
+      "title": "20% Off Samsung Promo Code | January 2027",
+      "url": "https://www.wired.com/story/samsung-promo-codes/",
+      "source": "Wired"
+    },
+    {
+      "id": 39,
+      "title": "Dyson Promo Codes: 25% Off in January 2027",
+      "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
+      "source": "Wired"
+    },
+    {
+      "id": 40,
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 41,
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 42,
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge"
+    },
+    {
+      "id": 43,
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 44,
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "source": "TechCrunch"
+    },
+    {
+      "id": 45,
+      "title": "DoTell",
+      "url": "https://www.producthunt.com/products/dotell",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 46,
+      "title": "Xiaomi-Robotics-2",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "source": "Product Hunt"
+    },
+    {
+      "id": 47,
+      "title": "ZipTwig",
+      "url": "https://www.producthunt.com/products/ziptwig",
+      "source": "Product Hunt"
+    }
+  ]
+}
