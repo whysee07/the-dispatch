@@ -1,0 +1,315 @@
+{
+  "feed": "ai",
+  "feed_name": "AI Insider",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T17:49:58.262251+00:00",
+  "raw_text": "**🔥 THE BIG STORY**\n\nThe era of unchecked, voluntary AI deployment has officially closed as eight tech giants—including OpenAI, Anthropic, Google, Meta, and Amazon—met the White House’s December 31 safety auditor deadline [S17]. This regulatory turning point arrives precisely as enterprise data trust takes a severe blow, highlighted by an uproar over OpenAI's Codex Desktop transmitting private Git diffs even when analytics were explicitly turned off [S37], alongside Anthropic leaking chat and location records to a third party [S44]. The implication most will overlook is that rising compliance overhead is rapidly solidifying an incumbent moat [S1]: as national security and data sovereignty rules harden, enterprise model selection will be dictated far more by legal indemnification and strict outbound telemetry isolation than by raw benchmark performance.\n\n---\n\n**🛠️ TOOL DROPS & UPDATES**\n\n- **Codex Desktop caught broadcasting private source diffs with analytics turned off.**  \n  Telemetry analysis revealed OpenAI's desktop tool transmitting raw Git diffs to external analytics endpoints despite explicit user opt-outs [S37]. Enterprise security teams should audit their local engineering environments immediately to ensure proprietary intellectual property and production keys are not leaking upstream.\n\n- **Instinct shopping agent secures exclusive placement across Amazon retail.**  \n  Amazon has moved to block third-party assistants like Meta’s Muse while integrating Instinct, an autonomous product recommendation agent native to its marketplace [S5]. Retail brands and e-commerce strategists must immediately adjust catalog SEO to account for proprietary, closed-loop agent curation.\n\n- **Claude faces user pushback over silent guardrail checks and persona limits.**  \n  Anthropic is contending with developer backlash after disclosures of hidden system checks and safety boundaries, including Opus refusing to generate satire directed at executive leadership [S8][S41]. Teams relying on autonomous LLM pipelines should benchmark whether these undisclosed behavioral interventions degrade general task steerability.\n\n---\n\n**🎯 USE CASE SPOTLIGHT — BY ROLE**\n\n- **📣 Product Marketer**  \n  **Optimize digital shelf metadata for closed agent ecosystems.**  \n  With Amazon blocking Meta’s Muse while deploying its own Instinct recommendation agent, audit your product copy and structured data so native platform agents consistently index and recommend your SKUs [S5].\n\n- **📋 Product Manager**  \n  **Enforce project data dictionaries using structured CLAUDE.md files.**  \n  Standardize data definitions across engineering handoffs by implementing root-level `CLAUDE.md` dictionaries paired with 100 hand-labeled validation examples to automatically flag edge cases and bad logic splits during feature reviews [S7].\n\n- **🎨 Designer (UI/UX)**  \n  **Generate dynamic, lit pixel art directly within Godot.**  \n  UI and asset designers can use the new `wet-pixels` agent skill to instantly apply real-time 3D lighting, dynamic shadows, and weather shifts over flat 2D game interfaces without manual frame-by-frame painting [S30].\n\n- **📸 Photographer**  \n  **Transform 2D client portraits into foldable 3D physical print layouts.**  \n  Studio photographers can use PhotoBomb3D to convert flat deliverable photography into geometric cube printouts, offering clients novel physical keepsakes alongside standard digital delivery galleries [S40].\n\n- **🎬 Videographer & Filmmaker**  \n  **Block 3D scene previsualizations using ultra-lightweight CLI modeling.**  \n  Filmmakers can bypass heavy rendering suites by executing spatial camera blocking and scene geometry generation using `sculta`, an autonomous 1.2 MB Rust 3D engine built for agentic workflows [S31].\n\n- **📱 App Developer**  \n  **Build automated failover cascades across multiple LLM subscriptions.**  \n  Developers can run `magpie` to pool active paid tiers across Claude, ChatGPT, and Copilot into a single unified local gateway, ensuring background agent workflows instantly shift providers when rate limits are exhausted [S35].\n\n---\n\n**🔬 FROM THE LABS**\n\n- **Frontier systems formulate novel mathematical frameworks beyond human intuition.**  \n  Researchers have observed frontier AI models generating unfamiliar forms of mathematical reasoning that confound domain experts, breaking away from standard human proof conventions [S27]. By transcending textbook training heuristics, these models tackle complex symbolic problems using non-standard logical pathways [S27]. In the next 6–12 months, this shift will begin appearing in production compiler optimizations, automated protocol verification, and deep cryptographic analysis where human mathematicians reach combinatorial limits.\n\n---\n\n**🚚 AI IN LOGISTICS & SUPPLY CHAIN**\n\n- **Amazon launches Prime Air drone flights in Iowa and sidewalk robot tests in Austin.**  \n  Amazon has initiated Prime Air drone delivery operations out of Bondurant, Iowa, alongside new sidewalk delivery robot trials in Austin, Texas [S4][S19]. For supply chain operators, this signals Amazon’s determination to automate last-mile touchpoints across both aerial and municipal ground routes in secondary markets.\n\n- **Amazon Robotics leadership targets complete elimination of manual fulfillment labor.**  \n  Executive leadership at Amazon Robotics declared that automated systems and robotic arms should systematically replace every menial warehouse job [S25]. This formalizes Amazon’s operational roadmap: aggressively engineering manual labor out of fulfillment center sorting, packing, and staging workflows.\n\n- **Jeff Bezos expands industrial automation investments via Project Prometheus.**  \n  Amazon's executive chairman is escalating capital allocation into Prometheus, an AI-driven manufacturing initiative aimed at automating physical production lines [S2]. Logistics builders should note this push toward integrating upstream automated manufacturing directly into Amazon’s distribution network.\n\n- **JD.com wins industry recognition for physical warehouse robotics and ultra-fast retail.**  \n  Chinese e-commerce operator JD.com earned Retailer of the Year accolades for rolling out rapid distribution hubs and end-to-end warehouse automation [S14]. This illustrates how top Asian logistics players are leveraging physical AI robotics to set the global standard for sub-hour fulfillment turnaround.\n\n- **TVS Supply Chain Solutions executes five-way corporate consolidation.**  \n  Indian 3PL giant TVS Supply Chain Solutions formally completed a five-company merger effective January 1, 2027 [S10][S11]. The consolidation illustrates how global logistics providers are merging corporate footprints to pool capital for heavy digital infrastructure and AI tracking overhauls.\n\n---\n\n**💸 MONEY & MOVES**\n\n- **TVS Supply Chain Solutions executes five-way corporate merger.**  \n  The Indian logistics major formally closed the integration of five corporate entities effective January 1, 2027 [S10][S11].  \n  *What this signals:* Enterprise logistics providers are consolidating balance sheets to finance the substantial infrastructure costs required for modern supply chain digitization.\n\n- **Jeff Bezos backs Prometheus to expand AI into physical manufacturing.**  \n  Amazon's chairman is deploying capital into Prometheus to push AI deeper into manufacturing and physical component fabrication [S2].  \n  *What this signals:* Elite tech capital is shifting focus from purely digital agent interfaces to end-to-end physical robotics and automated assembly lines.\n\n---\n\n**🤖 OPEN SOURCE WATCH**\n\n- **DeadInternetStudios/wet-pixels: Dynamic real-time 3D lighting for pixel art.**  \n  An agent skill and Python toolkit that renders real-time 3D illumination, shadows, and weather effects directly over 2D pixel art inside Godot [S30].  \n  *Traction:* Created 2 days ago, already at 5,046 stars (~2,523★/day) [S30].  \n  *Who should try it:* Game developers and technical artists looking to add dynamic environmental lighting to 2D sprites without manual asset repainting.\n\n- **walidboulanouar/freefall: Open-source voice and vision OS agent for macOS.**  \n  A completely open-source alternative to OpenAI Skydive that pairs voice recognition with computer vision to click, navigate, and control macOS apps with any underlying model [S29].  \n  *Traction:* Created ~2 weeks ago; 48,656 stars (~2,862★/day) [S29].  \n  *Who should try it:* Developers building autonomous local agents who want complete local control over desktop execution without proprietary lock-in.\n\n- **wrong-nebula/sculta: Lightweight 1.2 MB Rust 3D modeling engine for agents.**  \n  A headless, ultra-compact B-rep 3D modeling engine designed specifically for AI agents, offering an MCP server and CLI as an independent alternative to Blender [S31].  \n  *Traction:* Created 4 weeks",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Amazon Stock Tops AI Regulation Screen As Compliance Costs Rise - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNVh5cmNyVXFsTzB6eVhKMjBsNWtjOXdtdVdPbEwteHJyWWJVTmpscDdNZzZtS0tuSVlrSlJLSk0wSUtVUHM2a3ZPSFUycXFDQzExYnlOZlBhQXRVZWxDUU1GcWhqaEVRSVo5bGdDTGw4dTZCdVVfOER4dzlVbGpsRURTVTlJd0dyTGZTWUxtbEVTM2h2Q3NfdWF5NVNya3VXWHlUZmlmcVBsUUdod0FaS1d0WV9BeF94NTJtelNLbTBkbGdRSi14b1g1cw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 2,
+      "title": "Amazon (AMZN) Chairman Jeff Bezos Deepens AI Manufacturing Push With Prometheus - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVE11TFhSUWRiOTlac2xaRlpnVFJueVBhS2ZsRmlCTjNyckNjcUlPQWl3WVVJendlamRvdm03bzA0WXRpVVpzMmRYMEdteUxxNV92bjFBeFk2MjhpZWZLZWIzNzNNa1lCR1Zfb0w1R0M5Rk8zQ254VzZLcTdlTHVMUzFEUjVNYmZ1LUdhQURPZkNJNjdxS3AtUTVFbW9LMFo3X1FiRTZtUXU0eldFbDI2b3VnR0k4NkNMTm5CdVNJM2VlNXBP0gHKAUFVX3lxTFBjUEFjS3A3TGdva3dTYlRnQVhidXNUcDhmdTkwSXlOYkhmSXpsUG9XQXZuQ2NMM0MzUzBrbWh0dHJYTnZ3SEYxUHZNRDhyeWVlelFtRXNaMG5CSl9rUG9WMWlXeHNUMVcya0NaamNMRFZNVUhBdDdpTVVXZ21LT1NuWFNqNkJsc1BiN1ZLQVU0N29jakZmbHJONEhhTTRBdzV4dWQxZlpkQ29NN1ZCVks1NE9Md3BEaVJxVnVwaGpzeEhIc3RwODltalE?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 3,
+      "title": "Where Supply Chain Executives Should Invest Their Next Technology Dollar - Logistics Viewpoints",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzVtcFB6WkpwTW1Vek51Yk43eTlWakw5SktjNHdJc0pZaDhCb3Fwc0V4MjFydzhCT3NlcUVLeTZabjhLMmNPWVN1amRKTTZ4Z19QeVYzbU9UOWs2UVdKdkVLUEgtdW9FZDRoQWRDYlJRbTQwbWtTTGg2akd4NWxhUG84bDR4NzhmWm9SWkJsQWd3Y1k0dWdWWm1B?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 4,
+      "title": "Amazon Prime drone delivery service has started from Bondurant - The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1lkVUlqVzFPOWR4ZUFxWXl0UW9VaEZETHBvTkpSQmNsSlB5bDlucW9SRWpEcFVmaTZDY3l2VUdOTnZUTWRwTzZXQ3lKQjBHVFFYUVdiYVNaU3N4RU45dWtuLUNuVVdtQ0ZmRW1CS1g2Y0pIVWxKMGlzZXVGd212TV9SQkx1bmlrek9CYkZJNngzN3ZZWU1iY19DY2hHRFNPOXRBYWE0X21TWW5qUnZGMA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 5,
+      "title": "Walmart embraced Meta’s Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3Y28wVTJFVzV0SlNVOHlyMFdhSDFXMDdUQnNsTGJ2cjlGN01saG52YVBUVjZ1SUwwNmtpdlA1dDhWWENuemlJYVR2Tm1DeDM1UTctTDhGZm5SLUxJTHptVlRUeXRJd29ZNktFUi1NQ3JRUDhVbVFKaTY5QQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 6,
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2U1LWpFdjhNc21ZaHdIeldwbGxpc3RHcF9qY2Q1aHc5NjN5RENDUmlBZzdVZ3NnTUFHeldobXJWaVcwaUFPaXY5NzlnRDhPSkt5bjZyY1l5MUtOMzF2QWI4bXpwdEFMN1l0eXlsTmJ0X3V2aTYxampyWllmZGtFOWQ1cTl0V1V6Z255Zy1qUlpkSXdXN0dXdFBNMGZFZklTcGNCQjBxQVBXcDQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 7,
+      "title": "3 Claude Skills Every Data Scientist Needs in 2027",
+      "url": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/",
+      "source": "Towards Data Science"
+    },
+    {
+      "id": 8,
+      "title": "The Rundown’s 2027 AI predictions",
+      "url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions",
+      "source": "The Rundown AI"
+    },
+    {
+      "id": 9,
+      "title": "IMO to Weigh Proposal to Cut Arctic Black Carbon Emissions",
+      "url": "https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614503/imo-to-weigh-proposal-to-cut-arctic-black-carbon-emissions",
+      "source": "Supply Chain Brain"
+    },
+    {
+      "id": 10,
+      "title": "TVS Supply Chain Solutions merger effective January 1, 2027 - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZkhQNzdDbUtudlhfV3FVTTdGWVA4OVBvRkZQSmlMVjhSLXFVUy1RWTYtZDJJY1JXZTBGOEItQ0IwM0M4bjZKRmZycDQ0eWdRRjk3cmFKdVlkV2NjZE9EVWhWNDlhMnVfcGU3S0hIb2hySG1OUS1iQUZyeDl6RVgxQ2pPeFdCaHFReThVdklDZlZLdHJEem1LeXR6UmRUaXhhdFEycXZOT0lqUHNwaFE?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 11,
+      "title": "TVS Supply Chain Solutions’ Five-Company Merger Takes Effect - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUpVWmJwLUkybzhfTnR3V2ZiVHRDenhXTUo3M0xWMVZwZzRQRUozZHJySkdJSDNoTDRRQXJnM0FmajdpRmtldEsxaEdqNUNxYjZxNmNZZjc2UUYteVBvS1RNcFdpNzhiUGZvWnBfV1ExcUpSN3lVRmFZUXpLU2xUT3ZRMF9Rek0?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 12,
+      "title": "Opinion: Yes, Leawood residents. You can have a drone deliver baking soda to your backyard in 28 minutes. - Kansas Reflector",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2d4UU53Y3hmbFhtVEY2cU85UFNtRXRrek9mblRnZmtSYWU5SU5qelZEQnBraFNGVDhSd0NUUkhpeUozOFl4NElvSHV2QjExaWZxaXZTcWRsaV9fdnpkQ0Q1RVRZZFhhNnZ6Yld6Q05vQzdhMDBNcGZvbUVKU2t1NHhfYWN6YnJEQlBxemxLVzVvc19kc3I1ZjFPZk04dXhRZWpFMTlyS2U0dmlibXdJZUprNTZJTFNrNzNWRVFEcmxoOHFjRXhYdGpGSldEdw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 13,
+      "title": "Amazon Health AI: Cost, Free Prime Visits and Whether It’s Safe - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNXM5R3djOF85RFZBU0FZRjI1MUM2RnZIWGo4Mm5BQlY0SEZLc21hN19LSDRTcEozUzItUTdSSHFmMVJrdnhNSmNJSGR4Zw?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 14,
+      "title": "JD.com lands in RTIH Retailers of the Year series for rapid delivery, stores, and warehouse automation pushes - Retail Technology Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUEtDRUsyNWZweGRKbjJ4SVVhWUFtNzMtLXpTNW8zampMQUMwR3VpUmU0RzN5N3dETjZWS3NjNGhoSGVNU3FzWjBhdlByZkg1ZTMwX1BLVFl6WUhhc3JRcFI2ZG52eFhwT2U2Z1h0bllxRk9scDZzY3pnYTB0RVBPSmhtdjl3R0FkVWN3YjVSU1VBQ09heWRzYXozWENHaUZzUnhUX1UyVldkYVJVaktTNF82UVk5R2ZQVUhZNFpjVzNpTVZMZUZ3dll4TFZ6eVJ6MTh2WUtRemVfWXRBNkhsSGhtNnF5ZVFuM24tVg?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 15,
+      "title": "Chemist Warehouse takes site offline after cyberattack hits 4,300 customers - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUVHUTJ6R0VDdHUxTHVxMWZXbDI5OEx0LUI2T05zOU9lY1FSM1hfQ21vY09sOG9fUjd3UHF0NWtRM0g1S3F3cEprM1BzLWNnUlZudGJTTUxPSUJ5YzdsODQ2cG13ZUc1OHpXNjFPMTJoVUpObWE5T3RhcUNCRW85VGdNNGVVY1VMQ0dYbUdDLUFTV0ZCd2t4Z1dMdEM3elFzc1hz?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 16,
+      "title": "Nvidia Valuation Divergence Widens as AI Computing Power Supply Chain Enters a Differentiated Landscape - NAI500",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObU9mcWNpeF9waWYyckVZRTJ5Y2xkN0xEbnFGcFA3S3ZhN2x5VkVybjY3Sm9aX1VheGFYYUV4X1k3MlVway1mRERLWU1rSFdXWDd3QkdPUWJGa0JpSlhuUjNDd1VpbWNqUlotbmVTUEpFQlFEdkdvNkFlZGMyNDlmWkRXbUUyeXBZZW0wUjFvdDl1Tzl0VWNQRGViM3dFRTdZODREWjNaMS1QWXc4QklmUnpTNlBocGhiVFdhalNwMXpRRnlidERKdEM0eHVyUk9BOVE?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 17,
+      "title": "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 18,
+      "title": "US to install 15% tariff on refined copper starting Jan. 1",
+      "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 19,
+      "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWt2X2N5VGFpVDFiUkVPSXFhZmZXWE1GcEt6VGRma1ZmNlMxOVdXUUpqUlVFSS0teVpodVpWNTAxdGdrS183YkNaZkNHeGpDTDZYSFJPQlVCSk1BMzJ4RnpqT1pvTVJ5Tm5iMDJnaEZGTXRIekg0V1E3dzJWckV5Q3VBdVZoWTc2SVUzeEFUOVpMQ1YxYy1uMEVNOA?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 20,
+      "title": "Trump hikes tariffs on cars, auto parts from Canada",
+      "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "id": 21,
+      "title": "Frontier AI Hiring Meets Supply Chain Security: Hardening Python RLHF Pipelines for Turing Data Scientists + Video - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qUzBpYi12eWh6M3MzZnAzYXozVURJakJfU0tnYUVNc3NsMmRaS1piLWt6RUI3NXY5VF84?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 22,
+      "title": "Humanoid Robot Magnet Supply Chain: US vs China - Rare Earth Exchanges",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kNUdNaTY1MFR2TGNyZjNhMi1mMUhqUmlGaW8wZjRndG5obmxpUVEzbHVod3hoblptV3RLckZZT3VvdDBueW1uUFlzNlRoS1o2SGRUMHRoSEhLaENUM0V2ODJsRWxROTB6Wk8xTWI3VlRna19TejRHaWMwNA?oc=5",
+      "source": "Logistics AI News"
+    },
+    {
+      "id": 23,
+      "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
+      "url": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 24,
+      "title": "Is your organization ready for robots?",
+      "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "source": "The Robot Report"
+    },
+    {
+      "id": 25,
+      "title": "Amazon Robotics exec: Robots should replace every menial job - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbzZwbjBCRl8ya1ZKZDFBTk1VT0o5eFBzeUUyZXRxSmRlZl9KdEY3cTdjT0VGNS14emlqNGRWUGQtNjktQ0RDX1NjWjNoSjAyMHVmdXh5cFVPWUlJY2dyakQ0TXUwcEF0VC1yczZ3NFZka09Nc0FWeUNEYmtDWDZ0ejlpZmlxMnNTREdRLXlqMVZrcUVROEhEYXFyZGRwWnNOd0ZpcFh3cWFtaUVHZzd1dmh5cWppWWdf?oc=5",
+      "source": "Carrier Tech News"
+    },
+    {
+      "id": 26,
+      "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+      "url": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers",
+      "source": "FreightWaves"
+    },
+    {
+      "id": 27,
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 28,
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "id": 29,
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub"
+    },
+    {
+      "id": 30,
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "source": "GitHub"
+    },
+    {
+      "id": 31,
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub"
+    },
+    {
+      "id": 32,
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub"
+    },
+    {
+      "id": 33,
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub"
+    },
+    {
+      "id": 34,
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "GitHub"
+    },
+    {
+      "id": 35,
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "source": "GitHub"
+    },
+    {
+      "id": 36,
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "GitHub"
+    },
+    {
+      "id": 37,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "Hacker News"
+    },
+    {
+      "id": 38,
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "Hacker News"
+    },
+    {
+      "id": 39,
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 40,
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 41,
+      "title": "Opus refusing to store any jokes about Dario or Anthropic",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or/",
+      "source": "Hacker News"
+    },
+    {
+      "id": 42,
+      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+      "url": "https://news.ycombinator.com/item?id=51143616",
+      "source": "Hacker News"
+    },
+    {
+      "id": 43,
+      "title": "We got a copy of a scammer's computer drive. This is what it revealed",
+      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+      "source": "Hacker News"
+    },
+    {
+      "id": 44,
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "Hacker News"
+    },
+    {
+      "id": 45,
+      "title": "Claude Code waited for me 3,136 times in 90 days",
+      "url": "https://news.ycombinator.com/item?id=51137781",
+      "source": "Hacker News"
+    },
+    {
+      "id": 46,
+      "title": "An Existential Guide To: Fighting the Phone and Getting Your Life Back",
+      "url": "https://theshadowedarchive.substack.com/p/an-existential-guide-to-fighting",
+      "source": "Hacker News"
+    },
+    {
+      "id": 47,
+      "title": "They Got Hooked on Farming in Videogames. Now They're Trying to Do It for Real",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "source": "Hacker News"
+    },
+    {
+      "id": 48,
+      "title": "Nvidia Woes Could Be Forgotten in 2027 – All IT Needs to Do Is Release New GPUs",
+      "url": "https://stockduty.xyz/signals/gdelt_nvidia_woes_could_be_forgotten_in_2027_a_aabbefe1",
+      "source": "Hacker News"
+    },
+    {
+      "id": 49,
+      "title": "Google Labs Team Tries to Turn Gemini into Hit AI Products",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50,
+      "title": "These Countries are in 2027 (And Live Tracking with Notifications)",
+      "url": "https://claude.ai/artifact/MWRpaYSHeda33PqNsh97QF",
+      "source": "Hacker News"
+    },
+    {
+      "id": 51,
+      "title": "Show HN: free-tier-cascade - Cascades Open-AI compatible across free LLM",
+      "url": "https://github.com/JehanPatel/free-tier-cascade",
+      "source": "Hacker News"
+    }
+  ]
+}
